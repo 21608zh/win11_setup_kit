@@ -1,0 +1,71 @@
+<Window x:Class="SetupKit.App.MigrationWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Width="742" Height="770" MinWidth="580" MinHeight="490" WindowStartupLocation="CenterOwner"
+ FontFamily="Segoe UI Variable Text, Microsoft YaHei UI" FontSize="14" UseLayoutRounding="True"
+ Background="{DynamicResource Canvas}" Foreground="{DynamicResource Ink}" ShowInTaskbar="False">
+ <Border Padding="24,18" Background="{DynamicResource Canvas}">
+ <Grid>
+  <Grid.RowDefinitions>
+   <RowDefinition Height="Auto"/>
+   <RowDefinition/>
+   <RowDefinition Height="Auto"/>
+  </Grid.RowDefinitions>
+  <StackPanel Margin="0,0,0,14">
+   <TextBlock x:Name="Heading" FontSize="24" FontWeight="SemiBold"/>
+   <TextBlock x:Name="Current" MaxHeight="48" TextWrapping="Wrap" ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}" Margin="0,6,0,0"/>
+  </StackPanel>
+  <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+   <StackPanel>
+    <Border Style="{StaticResource Panel}" x:Name="Inputs">
+     <StackPanel>
+      <WrapPanel>
+       <RadioButton x:Name="Link" Content="{DynamicResource Ui.Link}" IsChecked="True" Margin="0,0,25,0" Checked="Changed"/>
+       <RadioButton x:Name="Copy" Content="{DynamicResource Ui.Copy}" Checked="Changed"/>
+      </WrapPanel>
+      <TextBlock x:Name="Help" Style="{StaticResource Quiet}" Margin="0,6,0,16"/>
+      <TextBlock Text="{DynamicResource Ui.Destination}" FontWeight="SemiBold"/>
+      <DockPanel Margin="0,6,0,0">
+       <Button DockPanel.Dock="Right" Margin="8,0,0,0" Content="{DynamicResource Ui.Browse}" Click="Browse"/>
+       <TextBox x:Name="Destination" MaxLength="32767" AutomationProperties.Name="{DynamicResource Ui.Destination}" TextChanged="Changed" VerticalContentAlignment="Center"/>
+      </DockPanel>
+     </StackPanel>
+    </Border>
+    <Border x:Name="History" Style="{StaticResource Panel}" Visibility="Collapsed">
+     <StackPanel>
+      <TextBlock x:Name="Previous" Style="{StaticResource Quiet}"/>
+      <WrapPanel Margin="0,6,0,0">
+       <Button x:Name="Resume" Click="Recover" Margin="0,0,8,0" Content="{DynamicResource Ui.Resume}"/>
+       <Button x:Name="Back" Click="Recover" Margin="0,0,8,0" Content="{DynamicResource Ui.Back}"/>
+       <Button x:Name="ReturnFiles" Click="Recover" Margin="0,0,8,0" Content="{DynamicResource Ui.Return}"/>
+       <Button Click="ViewLog" Content="{DynamicResource Ui.Report}" Style="{StaticResource Action}"/>
+      </WrapPanel>
+     </StackPanel>
+    </Border>
+    <Border Style="{StaticResource Panel}" x:Name="Details" Visibility="Collapsed">
+     <StackPanel>
+      <TextBlock Text="{DynamicResource Ui.Review}" FontWeight="SemiBold"/>
+      <TextBlock x:Name="From" TextWrapping="Wrap" Margin="0,8,0,4"/>
+      <TextBlock x:Name="To" TextWrapping="Wrap"/>
+      <TextBlock x:Name="Summary" Margin="0,10,0,6" Foreground="{DynamicResource Blue}" TextWrapping="Wrap"/>
+      <ListBox x:Name="Files" Height="140" FontSize="13" ScrollViewer.HorizontalScrollBarVisibility="Auto"/>
+     </StackPanel>
+    </Border>
+   </StackPanel>
+  </ScrollViewer>
+  <StackPanel Grid.Row="2" Margin="0,10,0,0">
+   <ProgressBar x:Name="Progress" Height="4" Visibility="Collapsed" Margin="0,0,0,6"/>
+   <TextBlock x:Name="Status" TextWrapping="Wrap" MaxHeight="82" ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}"/>
+   <CheckBox x:Name="Consent" Visibility="Collapsed" Margin="0,5,0,0" Checked="Accept" Unchecked="Accept">
+    <TextBlock TextWrapping="Wrap" Text="{DynamicResource Ui.Consent}"/>
+   </CheckBox>
+   <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+    <Button x:Name="Cancel" Click="CloseOrStop" Content="{DynamicResource Ui.CloseMove}" MinWidth="90"/>
+    <Button x:Name="PreviewButton" Margin="8,0,0,0" MinWidth="112" Click="PreviewClick" Content="{DynamicResource Ui.Preview}"/>
+    <Button x:Name="ApplyButton" Margin="8,0,0,0" Click="ApplyClick" Content="{DynamicResource Ui.Go}"
+            Style="{StaticResource Primary}" Padding="20,8" Visibility="Collapsed"/>
+   </StackPanel>
+  </StackPanel>
+ </Grid>
+ </Border>
+</Window>

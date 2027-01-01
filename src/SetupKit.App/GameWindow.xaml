@@ -1,0 +1,59 @@
+<Window x:Class="SetupKit.App.GameWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Width="660" Height="575" MinWidth="500" MinHeight="420" WindowStartupLocation="CenterOwner"
+ ShowInTaskbar="False" FontFamily="Segoe UI Variable Text, Microsoft YaHei UI" FontSize="14"
+ Foreground="{DynamicResource Ink}" Background="{DynamicResource Canvas}">
+ <DockPanel Margin="20">
+  <StackPanel DockPanel.Dock="Bottom">
+   <TextBlock Text="{DynamicResource Ui.GameLocal}" Style="{StaticResource Quiet}" Margin="0,10"/>
+   <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+    <Button IsCancel="True" Content="{DynamicResource Ui.CloseRestore}" MinWidth="90" Margin="0,0,10,0"/>
+    <Button x:Name="SaveButton" Click="Save" Style="{StaticResource Primary}" Padding="18,8"
+            Content="{DynamicResource Ui.GameSave}" IsEnabled="False"/>
+   </StackPanel>
+  </StackPanel>
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+   <StackPanel>
+    <TextBlock Text="{Binding Title,RelativeSource={RelativeSource AncestorType=Window}}" FontSize="21" FontWeight="SemiBold" TextWrapping="Wrap"/>
+    <TextBlock Text="{DynamicResource Ui.GameHint}" Style="{StaticResource Quiet}" Margin="0,6,0,12"/>
+    <DockPanel>
+     <Button Click="Browse" DockPanel.Dock="Right" Content="{DynamicResource Ui.GameBrowse}" Margin="8,0,0,0"/>
+     <ComboBox x:Name="Library" SelectionChanged="SelectGame" DisplayMemberPath="File"
+               AutomationProperties.Name="{DynamicResource Ui.GameBrowse}"/>
+    </DockPanel>
+    <TextBlock x:Name="Location" FontSize="13" TextWrapping="Wrap" Foreground="{DynamicResource Blue}" Margin="0,6,0,0"/>
+    <Button x:Name="Relink" Content="{DynamicResource Ui.GameRelink}" HorizontalAlignment="Left" Margin="0,6,0,0"
+            Visibility="Collapsed" Click="Browse"/>
+    <Border Style="{StaticResource Panel}" Margin="0,12,0,0">
+     <StackPanel>
+      <StackPanel x:Name="GraphicsPanel">
+       <TextBlock x:Name="AdapterStatus" TextWrapping="Wrap"/>
+       <TextBlock x:Name="Names" Margin="0,8" Style="{StaticResource Quiet}"/>
+       <ComboBox x:Name="Preference" MinWidth="220" HorizontalAlignment="Left" Visibility="Collapsed"
+                 AutomationProperties.Name="{DynamicResource Ui.GamePreference}">
+        <ComboBoxItem Content="{DynamicResource Ui.GpuSystem}"/>
+        <ComboBoxItem Content="{DynamicResource Ui.GpuSaving}"/>
+        <ComboBoxItem Content="{DynamicResource Ui.GpuPerformance}"/>
+       </ComboBox>
+      </StackPanel>
+      <StackPanel x:Name="WindowPanel">
+       <TextBlock Text="{DynamicResource Ui.GameException}" FontWeight="SemiBold" Margin="0,0,0,6"/>
+       <ComboBox x:Name="ExceptionPicker" AutomationProperties.Name="{DynamicResource Ui.GameException}">
+        <ComboBoxItem Content="{DynamicResource Ui.GameDefault}"/>
+        <ComboBoxItem Content="{DynamicResource Ui.GameExclude}"/>
+       </ComboBox>
+       <TextBlock Text="{DynamicResource Ui.GameBefore}" Margin="0,10,0,4"/>
+       <TextBox x:Name="Before" MaxLength="500" Height="54" TextWrapping="Wrap" AcceptsReturn="True"
+                VerticalScrollBarVisibility="Auto" AutomationProperties.Name="{DynamicResource Ui.GameBefore}"/>
+       <TextBlock Text="{DynamicResource Ui.GameAfter}" Margin="0,10,0,4"/>
+       <TextBox x:Name="After" MaxLength="500" Height="54" TextWrapping="Wrap" AcceptsReturn="True"
+                VerticalScrollBarVisibility="Auto" AutomationProperties.Name="{DynamicResource Ui.GameAfter}"/>
+      </StackPanel>
+     </StackPanel>
+    </Border>
+    <TextBlock x:Name="ErrorText" Foreground="{DynamicResource Blue}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+   </StackPanel>
+  </ScrollViewer>
+ </DockPanel>
+</Window>
