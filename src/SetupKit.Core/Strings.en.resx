@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Ui.AllPage" xml:space="preserve"><value>All settings</value></data>
+  <data name="Ui.ListPage" xml:space="preserve"><value>My checklist</value></data>
+  <data name="Ui.HistoryPage" xml:space="preserve"><value>Change history</value></data>
+  <data name="Ui.Categories" xml:space="preserve"><value>Categories</value></data>
+  <data name="Ui.PowerPage" xml:space="preserve"><value>Power and input</value></data>
+  <data name="Ui.DesktopPage" xml:space="preserve"><value>Desktop and alerts</value></data>
+  <data name="Ui.FilesPage" xml:space="preserve"><value>Files and apps</value></data>
+  <data name="Ui.Import" xml:space="preserve"><value>Import checklist</value></data>
+  <data name="Ui.Export" xml:space="preserve"><value>Export checklist</value></data>
+  <data name="Ui.Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Ui.Theme" xml:space="preserve"><value>Theme</value></data>
+  <data name="Ui.Light" xml:space="preserve"><value>Light</value></data>
+  <data name="Ui.Dark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Ui.Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Ui.Reload" xml:space="preserve"><value>Refresh system settings (F5)</value></data>
+  <data name="Ui.Search" xml:space="preserve"><value>Search settings</value></data>
+  <data name="Ui.Placeholder" xml:space="preserve"><value>Search settings or keywords</value></data>
+  <data name="Ui.Done" xml:space="preserve"><value>Done</value></data>
+  <data name="Ui.OptionTip" xml:space="preserve"><value>Choosing a value adds it to your checklist. Preview and confirm to apply.</value></data>
+  <data name="Ui.OpenSettings" xml:space="preserve"><value>Open Settings</value></data>
+  <data name="Ui.ViewPaths" xml:space="preserve"><value>View or migrate</value></data>
+  <data name="Ui.Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Ui.Confirmed" xml:space="preserve"><value>I’ve checked this setting</value></data>
+  <data name="Ui.OpenWindows" xml:space="preserve"><value>View in Windows Settings ↗</value></data>
+  <data name="Ui.Preview" xml:space="preserve"><value>Preview</value></data>
+  <data name="Ui.Undo" xml:space="preserve"><value>Undo</value></data>
+  <data name="bestEfficiency" xml:space="preserve"><value>Best power efficiency</value></data>
+  <data name="balanced" xml:space="preserve"><value>Balanced</value></data>
+  <data name="bestPerformance" xml:space="preserve"><value>Best performance</value></data>
+  <data name="on" xml:space="preserve"><value>On</value></data>
+  <data name="off" xml:space="preserve"><value>Off</value></data>
+  <data name="Toggle" xml:space="preserve"><value>Show or hide details for {0}</value></data>
+  <data name="AlreadyRunning" xml:space="preserve"><value>Win11 Setup Kit is already running. Switch to the existing window.</value></data>
+  <data name="SavePreferences" xml:space="preserve"><value>Could not save language and theme.</value></data>
+  <data name="BadPreferences" xml:space="preserve"><value>Could not read display preferences. Using defaults.</value></data>
+  <data name="DefaultName" xml:space="preserve"><value>My setup checklist</value></data>
+  <data name="SessionError" xml:space="preserve"><value>The local checklist could not be read. Autosave is paused. Export your checklist and check the local file.</value></data>
+  <data name="Skipped" xml:space="preserve"><value>Skipped unreadable history entries ({0}).</value></data>
+  <data name="ReadHistory" xml:space="preserve"><value>Could not load history. {0}</value></data>
+  <data name="HistoryHint" xml:space="preserve"><value>Only changes made by this app are recorded. Current values are checked before undoing.</value></data>
+  <data name="ListHint" xml:space="preserve"><value>Expand manual items to mark them done.</value></data>
+  <data name="Intro" xml:space="preserve"><value>Choose a value or tick the box to add a setting to your checklist.</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>No changes yet.</value></data>
+  <data name="NoMatches" xml:space="preserve"><value>No settings found. Try another keyword.</value></data>
+  <data name="NoList" xml:space="preserve"><value>Your checklist is empty. Select items in All settings or import a checklist.</value></data>
+  <data name="HistoryCount" xml:space="preserve"><value>Local changes · {0}</value></data>
+  <data name="Progress" xml:space="preserve"><value>My checklist   {0} of {1} complete</value></data>
+  <data name="UndoHint" xml:space="preserve"><value>Settings changed since the last update will be skipped.</value></data>
+  <data name="AutosaveHint" xml:space="preserve"><value>Your selections are saved on this device.</value></data>
+  <data name="PendingCount" xml:space="preserve"><value>All categories · {0} to apply, {1} to check manually</value></data>
+  <data name="UndoBatch" xml:space="preserve"><value>Undo last batch</value></data>
+  <data name="AutosaveError" xml:space="preserve"><value>Could not save your checklist. {0}</value></data>
+  <data name="FileType" xml:space="preserve"><value>Setup checklist (*.json)</value></data>
+  <data name="NoItems" xml:space="preserve"><value>No supported items were found in this checklist.</value></data>
+  <data name="ImportConfirm" xml:space="preserve"><value>“{0}” contains {1} items. Unknown items skipped: {2}.&#10;&#10;Replace your checklist and reset manual confirmations? Windows settings will stay unchanged.</value></data>
+  <data name="ImportError" xml:space="preserve"><value>Could not import the checklist.</value></data>
+  <data name="PickFirst" xml:space="preserve"><value>Add settings to your checklist first.</value></data>
+  <data name="PathsTitle" xml:space="preserve"><value>Include personal paths?</value></data>
+  <data name="PathsConfirm" xml:space="preserve"><value>Paths may include your username. Export folder locations as hints and keep existing hints?&#10;&#10;Choose No to include only the reminder. Files are never exported.</value></data>
+  <data name="ExportTitle" xml:space="preserve"><value>Save the checklist somewhere accessible after reinstalling Windows</value></data>
+  <data name="ExportError" xml:space="preserve"><value>Export failed.</value></data>
+  <data name="ApplyTitle" xml:space="preserve"><value>Apply changes ({0})?</value></data>
+  <data name="ApplyHint" xml:space="preserve"><value>This includes selections from all categories. Original values will be saved first. Manual items and files will stay unchanged.</value></data>
+  <data name="UndoTitle" xml:space="preserve"><value>Undo changes?</value></data>
+  <data name="UndoConfirm" xml:space="preserve"><value>Settings changed since the last update will be skipped. Your checklist targets will stay the same.</value></data>
+  <data name="Results" xml:space="preserve"><value>Results</value></data>
+  <data name="MatchPath" xml:space="preserve"><value>Matches the checklist path</value></data>
+  <data name="SuggestedPath" xml:space="preserve"><value>Suggested path  {0}</value></data>
+  <data name="Remove" xml:space="preserve"><value>Remove from checklist</value></data>
+  <data name="Add" xml:space="preserve"><value>Add to checklist</value></data>
+  <data name="Current" xml:space="preserve"><value>Current · {0}</value></data>
+  <data name="CheckPaths" xml:space="preserve"><value>Check paths</value></data>
+  <data name="Manual" xml:space="preserve"><value>Check manually</value></data>
+  <data name="Goal" xml:space="preserve"><value>Target: {0}</value></data>
+  <data name="Unreadable" xml:space="preserve"><value>Unavailable</value></data>
+  <data name="Applied" xml:space="preserve"><value>Applied</value></data>
+  <data name="Restored" xml:space="preserve"><value>Undone</value></data>
+  <data name="Failed" xml:space="preserve"><value>Not applied</value></data>
+  <data name="Unclear" xml:space="preserve"><value>Needs review</value></data>
+  <data name="SizeLimit" xml:space="preserve"><value>The checklist exceeds 64 KB.</value></data>
+  <data name="VersionError" xml:space="preserve"><value>Unsupported checklist version. Use version 1.</value></data>
+  <data name="InvalidTarget" xml:space="preserve"><value>Invalid value for {0}</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>Duplicate checklist item.</value></data>
+  <data name="Unsupported" xml:space="preserve"><value>Unsupported field: {0}</value></data>
+  <data name="InvalidText" xml:space="preserve"><value>The checklist contains empty, oversized or invalid text.</value></data>
+  <data name="InvalidChange" xml:space="preserve"><value>Invalid change.</value></data>
+  <data name="BatchDone" xml:space="preserve"><value>This batch was already processed.</value></data>
+  <data name="NothingToUndo" xml:space="preserve"><value>There is no change to undo.</value></data>
+  <data name="Conflict" xml:space="preserve"><value>The value has changed. Skipped to avoid overwriting it. Refresh and try again.</value></data>
+  <data name="SavedOriginal" xml:space="preserve"><value>Original value saved</value></data>
+  <data name="Restoring" xml:space="preserve"><value>Restoring original value</value></data>
+  <data name="UndoFailed" xml:space="preserve"><value>Undo failed. Please try again. </value></data>
+  <data name="Verified" xml:space="preserve"><value>Verified</value></data>
+  <data name="Recovered" xml:space="preserve"><value>Original value restored</value></data>
+  <data name="Rejected" xml:space="preserve"><value>Windows did not accept this change</value></data>
+  <data name="Unexpected" xml:space="preserve"><value>Unexpected value. Check Windows Settings.</value></data>
+  <data name="CannotRead" xml:space="preserve"><value>Could not verify the value. Refresh later. </value></data>
+  <data name="Windows11" xml:space="preserve"><value>Windows 11 required</value></data>
+  <data name="UnknownMouse" xml:space="preserve"><value>Unknown mouse acceleration settings</value></data>
+  <data name="BatteryError" xml:space="preserve"><value>Could not detect a battery</value></data>
+  <data name="NoBattery" xml:space="preserve"><value>No battery detected</value></data>
+  <data name="UnsupportedMode" xml:space="preserve"><value>Unsupported power mode</value></data>
+  <data name="ManualPower" xml:space="preserve"><value>Set the power mode manually on this device</value></data>
+  <data name="MissingFolder" xml:space="preserve"><value>The folder does not exist or the drive is unavailable.</value></data>
+  <data name="Desktop" xml:space="preserve"><value>Desktop</value></data>
+  <data name="Documents" xml:space="preserve"><value>Documents</value></data>
+  <data name="Downloads" xml:space="preserve"><value>Downloads</value></data>
+  <data name="Music" xml:space="preserve"><value>Music</value></data>
+  <data name="Pictures" xml:space="preserve"><value>Pictures</value></data>
+  <data name="Videos" xml:space="preserve"><value>Videos</value></data>
+  <data name="power.acMode.Title" xml:space="preserve"><value>Plugged in</value></data>
+  <data name="power.acMode.Hint" xml:space="preserve"><value>Best performance may increase heat and fan noise.</value></data>
+  <data name="power.acMode.Keywords" xml:space="preserve"><value>AC power mode power plan high performance mains</value></data>
+  <data name="power.acMode.Steps" xml:space="preserve"><value>System → Power &amp; battery → Power mode. This changes the plugged-in preference only. A custom power plan may restrict the available modes.</value></data>
+  <data name="power.dcMode.Title" xml:space="preserve"><value>On battery</value></data>
+  <data name="power.dcMode.Hint" xml:space="preserve"><value>Set a separate preference for battery use.</value></data>
+  <data name="power.dcMode.Keywords" xml:space="preserve"><value>DC power mode battery life energy saver</value></data>
+  <data name="power.dcMode.Steps" xml:space="preserve"><value>System → Power &amp; battery → Power mode. Choose a mode for battery use. Skip this on devices without a battery.</value></data>
+  <data name="mouse.enhancePointerPrecision.Title" xml:space="preserve"><value>Enhance pointer precision</value></data>
+  <data name="mouse.enhancePointerPrecision.Hint" xml:space="preserve"><value>Turn off mouse acceleration without changing pointer speed.</value></data>
+  <data name="mouse.enhancePointerPrecision.Keywords" xml:space="preserve"><value>mouse acceleration sensitivity gaming FPS DPI mouse precision</value></data>
+  <data name="mouse.enhancePointerPrecision.Steps" xml:space="preserve"><value>Bluetooth &amp; devices → Mouse → Enhance pointer precision. You can also use Pointer Options under Additional mouse settings.</value></data>
+  <data name="start.reviewRecommendations.Title" xml:space="preserve"><value>Start menu recommendations</value></data>
+  <data name="start.reviewRecommendations.Hint" xml:space="preserve"><value>Review suggestions, recently added apps and recent files.</value></data>
+  <data name="start.reviewRecommendations.Keywords" xml:space="preserve"><value>recommended start menu ads recommendations tips</value></data>
+  <data name="start.reviewRecommendations.Steps" xml:space="preserve"><value>Personalization → Start. Review app recommendations and tips. You can keep recent files visible. Options vary by Windows version.</value></data>
+  <data name="widgets.hideTaskbarEntry.Title" xml:space="preserve"><value>Taskbar widgets</value></data>
+  <data name="widgets.hideTaskbarEntry.Hint" xml:space="preserve"><value>Hide weather and news or manage feed alerts.</value></data>
+  <data name="widgets.hideTaskbarEntry.Keywords" xml:space="preserve"><value>widgets news weather feed popups taskbar</value></data>
+  <data name="widgets.hideTaskbarEntry.Steps" xml:space="preserve"><value>Personalization → Taskbar → Taskbar items. Turn off Widgets to hide the button. To keep the weather, manage notifications in the Widgets panel.</value></data>
+  <data name="notifications.reviewWindowsTips.Title" xml:space="preserve"><value>Windows welcome and tips</value></data>
+  <data name="notifications.reviewWindowsTips.Hint" xml:space="preserve"><value>Reduce welcome screens and suggestions after updates.</value></data>
+  <data name="notifications.reviewWindowsTips.Keywords" xml:space="preserve"><value>notifications suggestions tips tricks ads welcome experience</value></data>
+  <data name="notifications.reviewWindowsTips.Steps" xml:space="preserve"><value>System → Notifications → Additional settings. Review the welcome experience, device setup suggestions and Windows tips.</value></data>
+  <data name="notifications.apps.Title" xml:space="preserve"><value>App notifications</value></data>
+  <data name="notifications.apps.Hint" xml:space="preserve"><value>Manage pop-ups by sender.</value></data>
+  <data name="notifications.apps.Keywords" xml:space="preserve"><value>notification toast popups ads browser push alerts</value></data>
+  <data name="notifications.apps.Steps" xml:space="preserve"><value>System → Notifications. Turn off notifications for individual apps. For websites, check site permissions in your browser.</value></data>
+  <data name="folders.review.Title" xml:space="preserve"><value>Personal folders</value></data>
+  <data name="folders.review.Hint" xml:space="preserve"><value>Check six locations. Migrate Downloads and Music individually.</value></data>
+  <data name="folders.review.Keywords" xml:space="preserve"><value>desktop documents downloads music pictures videos move relocate disk storage user folders D drive folder migration migrate redirect relink copy restore path</value></data>
+  <data name="folders.review.Steps" xml:space="preserve"><value>Back up first. Use Migrate for Downloads or Music. For other folders, open one, press Alt + ↑ and use Properties → Location. Imported paths are hints only. Batch actions never migrate files.</value></data>
+  <data name="gaming.mode.Title" xml:space="preserve"><value>Game Mode</value></data>
+  <data name="gaming.mode.Hint" xml:space="preserve"><value>Review the Windows gaming preference.</value></data>
+  <data name="gaming.mode.Keywords" xml:space="preserve"><value>game mode gaming FPS performance</value></data>
+  <data name="gaming.mode.Steps" xml:space="preserve"><value>Gaming → Game Mode. Choose the setting that works best for your games.</value></data>
+  <data name="apps.startup.Title" xml:space="preserve"><value>Startup apps</value></data>
+  <data name="apps.startup.Hint" xml:space="preserve"><value>Choose which apps run when you sign in.</value></data>
+  <data name="apps.startup.Keywords" xml:space="preserve"><value>startup boot autostart login launch start up</value></data>
+  <data name="apps.startup.Steps" xml:space="preserve"><value>Apps → Startup. Check startup impact and keep the drivers, input utilities and sync apps you need.</value></data>
+  <data name="Ui.SoundPage" xml:space="preserve"><value>System sounds</value></data>
+  <data name="Ui.GamingPage" xml:space="preserve"><value>Gaming and display</value></data>
+  <data name="Ui.PresetsPage" xml:space="preserve"><value>Presets</value></data>
+  <data name="Ui.LoadPreset" xml:space="preserve"><value>Load checklist</value></data>
+  <data name="Ui.SavePreset" xml:space="preserve"><value>Save current checklist</value></data>
+  <data name="Ui.ResetPreset" xml:space="preserve"><value>Reset preset</value></data>
+  <data name="Ui.PresetIntro" xml:space="preserve"><value>Load a checklist, then edit it in All settings. Nothing changes until you confirm the preview.</value></data>
+  <data name="Ui.PresetHelp" xml:space="preserve"><value>After editing, return here and save your checklist to a preset.</value></data>
+  <data name="Scene.Everyday" xml:space="preserve"><value>Everyday setup</value></data>
+  <data name="Scene.Gaming" xml:space="preserve"><value>Gaming</value></data>
+  <data name="Scene.Quiet" xml:space="preserve"><value>Quiet workspace</value></data>
+  <data name="Scene.Laptop" xml:space="preserve"><value>Laptop battery life</value></data>
+  <data name="PresetInvalid" xml:space="preserve"><value>Saved preset unreadable · Showing defaults</value></data>
+  <data name="PresetCustom" xml:space="preserve"><value>Customized</value></data>
+  <data name="PresetBuiltIn" xml:space="preserve"><value>Built-in</value></data>
+  <data name="PresetReplace" xml:space="preserve"><value>Loading “{0}” replaces your checklist and resets manual confirmations. Export your current checklist first if you want to keep it. Continue?</value></data>
+  <data name="PresetOverwrite" xml:space="preserve"><value>Save {0} items to “{1}”? This replaces any previous customization. You can restore the built-in preset at any time.</value></data>
+  <data name="PresetReset" xml:space="preserve"><value>Restore the built-in “{0}” preset? This removes your custom version and keeps the current checklist unchanged.</value></data>
+  <data name="SoundUnavailable" xml:space="preserve"><value>This sound scheme requires manual setup. Open the Sound control panel.</value></data>
+  <data name="ShellUnavailable" xml:space="preserve"><value>Change this manually in File Explorer Options.</value></data>
+  <data name="Frequency" xml:space="preserve"><value>Current display mode: approximately {0} Hz.</value></data>
+  <data name="sound.warning.Title" xml:space="preserve"><value>Windows warning sound</value></data>
+  <data name="sound.warning.Hint" xml:space="preserve"><value>Silence the Exclamation sound without hiding warnings or muting other notifications.</value></data>
+  <data name="sound.warning.Keywords" xml:space="preserve"><value>mute Windows system warning sound alert beep exclamation system sounds disable startup dialog</value></data>
+  <data name="sound.warning.Steps" xml:space="preserve"><value>Sound Control Panel → Sounds → Program Events → Exclamation. Choose (None) to mute it. Apps may play their own sounds. Turning it on uses the event default. Use Change history to restore your custom sound. Some apps need to reopen. For permission dialogs, see User Account Control sound.</value></data>
+  <data name="sound.uac.Title" xml:space="preserve"><value>User Account Control sound</value></data>
+  <data name="sound.uac.Hint" xml:space="preserve"><value>Adjust the sound for administrator approval prompts when launching apps.</value></data>
+  <data name="sound.uac.Keywords" xml:space="preserve"><value>UAC admin elevation warning sound launch software startup permission prompt beep mute user account control</value></data>
+  <data name="sound.uac.Steps" xml:space="preserve"><value>Sound Control Panel → Sounds → Program Events → Windows User Account Control. Choose (None) to silence only this event. Approval is still required. On uses the default sound. Undo in Change history restores the original. Secure desktop or organization policies may affect playback.</value></data>
+  <data name="explorer.extensions.Title" xml:space="preserve"><value>Show file extensions</value></data>
+  <data name="explorer.extensions.Hint" xml:space="preserve"><value>Show filename extensions to identify file types.</value></data>
+  <data name="explorer.extensions.Keywords" xml:space="preserve"><value>filename file name extensions suffix explorer known file types</value></data>
+  <data name="explorer.extensions.Steps" xml:space="preserve"><value>File Explorer Options → View. Clear “Hide extensions for known file types” to show extensions. Refresh any open Explorer windows if needed.</value></data>
+  <data name="explorer.hidden.Title" xml:space="preserve"><value>Show hidden files</value></data>
+  <data name="explorer.hidden.Hint" xml:space="preserve"><value>Show hidden items without changing the protected system files option.</value></data>
+  <data name="explorer.hidden.Keywords" xml:space="preserve"><value>hidden files folders items explorer visibility show hide</value></data>
+  <data name="explorer.hidden.Steps" xml:space="preserve"><value>File Explorer Options → View → Hidden files and folders. Choose whether to show hidden items. Avoid deleting unfamiliar files. Refresh open windows if needed.</value></data>
+  <data name="apps.defaults.Title" xml:space="preserve"><value>Default apps</value></data>
+  <data name="apps.defaults.Hint" xml:space="preserve"><value>Review your browser and the apps for photos, videos and PDFs.</value></data>
+  <data name="apps.defaults.Keywords" xml:space="preserve"><value>default apps applications browser file associations open with photo viewer player</value></data>
+  <data name="apps.defaults.Steps" xml:space="preserve"><value>Apps → Default apps. Search for an app, file extension or link type such as .pdf, .jpg or HTTPS. Choose your default for each type, then return to mark this done.</value></data>
+  <data name="display.refreshRate.Title" xml:space="preserve"><value>Display refresh rate</value></data>
+  <data name="display.refreshRate.Hint" xml:space="preserve"><value>Check the refresh rate for each monitor in Advanced display.</value></data>
+  <data name="display.refreshRate.Keywords" xml:space="preserve"><value>display refresh rate monitor screen frequency high refresh Hz 60Hz 120Hz 144Hz 165Hz 240Hz dynamic DRR</value></data>
+  <data name="display.refreshRate.Steps" xml:space="preserve"><value>System → Display → Advanced display. Select a monitor and a supported refresh rate. The reading here is a rounded value for the default device. Check Windows for multiple monitors and dynamic refresh rates.</value></data>
+  <data name="gaming.captures.Title" xml:space="preserve"><value>Game recording</value></data>
+  <data name="gaming.captures.Hint" xml:space="preserve"><value>Review background recording, audio and capture quality.</value></data>
+  <data name="gaming.captures.Keywords" xml:space="preserve"><value>game recording captures Xbox game bar DVR background recording screen record what happened replay</value></data>
+  <data name="gaming.captures.Steps" xml:space="preserve"><value>Gaming → Captures. Review Record what happened, maximum length, audio and frame rate. Turn off background recording if you do not use instant replays.</value></data>
+  <data name="storage.sense.Title" xml:space="preserve"><value>Storage Sense</value></data>
+  <data name="storage.sense.Hint" xml:space="preserve"><value>Review cleanup schedules and file retention.</value></data>
+  <data name="storage.sense.Keywords" xml:space="preserve"><value>storage sense disk cleanup temporary files recycle bin downloads retention space</value></data>
+  <data name="storage.sense.Steps" xml:space="preserve"><value>System → Storage → Storage Sense. Review the Recycle Bin, Downloads and cloud content rules before enabling it. Choose Never for Downloads to keep your files. This tool never runs cleanup.</value></data>
+  <data name="Ui.Migrate" xml:space="preserve"><value>Migrate…</value></data>
+  <data name="Ui.Wizard" xml:space="preserve"><value>Folder migration</value></data>
+  <data name="Ui.Link" xml:space="preserve"><value>Link an existing folder</value></data>
+  <data name="Ui.Copy" xml:space="preserve"><value>Copy and redirect</value></data>
+  <data name="Ui.Destination" xml:space="preserve"><value>Destination folder</value></data>
+  <data name="Ui.Browse" xml:space="preserve"><value>Browse…</value></data>
+  <data name="Ui.Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Ui.CloseMove" xml:space="preserve"><value>Close</value></data>
+  <data name="Ui.Go" xml:space="preserve"><value>Switch location…</value></data>
+  <data name="Ui.Resume" xml:space="preserve"><value>Resume</value></data>
+  <data name="Ui.Back" xml:space="preserve"><value>Restore path only</value></data>
+  <data name="Ui.Return" xml:space="preserve"><value>Copy back and restore</value></data>
+  <data name="Ui.Report" xml:space="preserve"><value>View log</value></data>
+  <data name="Ui.Review" xml:space="preserve"><value>Review files</value></data>
+  <data name="Ui.Consent" xml:space="preserve"><value>I checked the drives and paths. Neither folder is synced or managed by an organization.</value></data>
+  <data name="Move.Disk" xml:space="preserve"><value>Use a local fixed NTFS volume. Network, mapped and removable drives are unsupported.</value></data>
+  <data name="Move.Path" xml:space="preserve"><value>Use the full path to a dedicated subfolder. Drive roots, aliases and special names are unsupported.</value></data>
+  <data name="Move.Sync" xml:space="preserve"><value>A sync folder was detected or its status is unclear. Check backup settings and choose an unsynced location.</value></data>
+  <data name="Move.Link" xml:space="preserve"><value>Stopped at a link, cloud placeholder, offline or encrypted item.</value></data>
+  <data name="Move.Policy" xml:space="preserve"><value>Windows policy, managed redirection or permissions prevent this change. Contact your administrator.</value></data>
+  <data name="Move.Overlap" xml:space="preserve"><value>Folders overlap or another personal or system location could not be ruled out. Choose a separate folder.</value></data>
+  <data name="Move.Conflict" xml:space="preserve"><value>Resolve name conflicts manually and preview again.</value></data>
+  <data name="Move.Verify" xml:space="preserve"><value>Verification failed. Stopped at</value></data>
+  <data name="Move.Changed" xml:space="preserve"><value>A path, drive or file changed, or space is insufficient. Check and preview again.</value></data>
+  <data name="Move.Uncertain" xml:space="preserve"><value>Could not confirm redirection. Check the actual location in Windows first.</value></data>
+  <data name="Move.From" xml:space="preserve"><value>Current location   {0}</value></data>
+  <data name="Move.LinkHelp" xml:space="preserve"><value>Point Windows to an existing folder. Files at the old location stay there and can be handled separately.</value></data>
+  <data name="Move.CopyHelp" xml:space="preserve"><value>Enter a new or existing folder, e.g. D:\UserData\Downloads. Verify copies before switching. Originals are kept and existing files are never overwritten.</value></data>
+  <data name="Move.Scanning" xml:space="preserve"><value>Checking folders and file contents…</value></data>
+  <data name="Move.Working" xml:space="preserve"><value>Rechecking, processing files and verifying the location…</value></data>
+  <data name="Move.Stop" xml:space="preserve"><value>Stopping after the current file operation…</value></data>
+  <data name="Move.Cancelled" xml:space="preserve"><value>Stopped. Originals and finished copies remain. Preview again to continue.</value></data>
+  <data name="Move.Success" xml:space="preserve"><value>Windows location verified. Originals were kept. Review them before any cleanup.</value></data>
+  <data name="Move.Drive" xml:space="preserve"><value>{0}  ·  {1}  ·  Vol. {2}  ·  Files: {3}, {4}  ·  {5} free</value></data>
+  <data name="Move.NoLabel" xml:space="preserve"><value>Unlabeled</value></data>
+  <data name="Move.Stats" xml:space="preserve"><value>{0} to copy ({1})   ·   {2} identical   ·   {3} conflicts</value></data>
+  <data name="Move.Keep" xml:space="preserve"><value>{0} source files will stay in the old folder. No files will be copied.</value></data>
+  <data name="Move.Space" xml:space="preserve"><value>Insufficient free space on the destination drive.</value></data>
+  <data name="Move.Question" xml:space="preserve"><value>Switch the location of {0}? Close apps using these files and make a backup first.</value></data>
+  <data name="Move.History" xml:space="preserve"><value>Last operation   {0} → {1}</value></data>
+  <data name="Move.Count" xml:space="preserve"><value>{0} copied, {1} pending, {2} identical. Preview again for current results.</value></data>
+  <data name="Move.Left" xml:space="preserve"><value>Source</value></data>
+  <data name="Move.Right" xml:space="preserve"><value>Target</value></data>
+  <data name="Move.Pending" xml:space="preserve"><value>Pending</value></data>
+  <data name="Move.Same" xml:space="preserve"><value>Identical</value></data>
+  <data name="Move.Clash" xml:space="preserve"><value>Conflict</value></data>
+  <data name="Move.Error" xml:space="preserve"><value>Operation incomplete. Check the drives, permissions and open files.</value></data>
+  <data name="Move.Log" xml:space="preserve"><value>Local operation log</value></data>
+  <data name="Move.Preparing" xml:space="preserve"><value>Incomplete</value></data>
+  <data name="Move.Switching" xml:space="preserve"><value>Switch unconfirmed</value></data>
+  <data name="Move.Complete" xml:space="preserve"><value>Completed</value></data>
+  <data name="Move.Copied" xml:space="preserve"><value>Copied</value></data>
+  <data name="Move.Retained" xml:space="preserve"><value>Kept in place</value></data>
+  <data name="Ui.BackupPage" xml:space="preserve"><value>Before reinstall</value></data>
+  <data name="Ui.BackupIntro" xml:space="preserve"><value>Check your backups, export drivers and apps, then verify the files on the backup drive.</value></data>
+  <data name="Ui.B01" xml:space="preserve"><value>Backup checklist</value></data>
+  <data name="Ui.B01Hint" xml:space="preserve"><value>Confirm each backup separately. Checking a box records progress without copying personal data.</value></data>
+  <data name="B01.Search" xml:space="preserve"><value>personal files game saves browser data apps driver backup windows backup partition checklist</value></data>
+  <data name="Ui.B02" xml:space="preserve"><value>BitLocker recovery key</value></data>
+  <data name="Ui.B02Hint" xml:space="preserve"><value>Make sure you can find the key from another device. For work devices, contact your administrator. Only the check status is saved.</value></data>
+  <data name="B02.Search" xml:space="preserve"><value>encryption unlock disk recovery key backup</value></data>
+  <data name="Ui.D01" xml:space="preserve"><value>Device problems</value></data>
+  <data name="Ui.D01Hint" xml:space="preserve"><value>Read device classes, problem codes and driver versions offline. Code 28 means a driver is missing. Other problems need separate checks.</value></data>
+  <data name="D01.Search" xml:space="preserve"><value>hardware missing driver device manager error code 28 disconnected driver version</value></data>
+  <data name="Ui.D02" xml:space="preserve"><value>Third-party driver backup</value></data>
+  <data name="Ui.D02Hint" xml:space="preserve"><value>Scan first, then export selected packages or all drivers. Check network and Bluetooth first. Back up vendor utilities separately.</value></data>
+  <data name="D02.Search" xml:space="preserve"><value>Ethernet network adapter Wi-Fi wifi wireless Bluetooth INF PnPUtil export drivers offline backup</value></data>
+  <data name="Ui.A01" xml:space="preserve"><value>Installed apps</value></data>
+  <data name="Ui.A01Hint" xml:space="preserve"><value>Compare WinGet with local uninstall entries. Unmatched and portable apps stay on the manual list. No installers, licenses, sign-ins or app data are saved.</value></data>
+  <data name="A01.Search" xml:space="preserve"><value>installed software inventory export apps list WinGet portable programs manual install</value></data>
+  <data name="Ui.PrepareDrive" xml:space="preserve"><value>Backup location</value></data>
+  <data name="Ui.SystemDisk" xml:space="preserve"><value>Reinstall partition</value></data>
+  <data name="Ui.PickBackup" xml:space="preserve"><value>Choose folder</value></data>
+  <data name="Ui.OpenBundle" xml:space="preserve"><value>Open offline list</value></data>
+  <data name="Ui.WriteBundle" xml:space="preserve"><value>Save list</value></data>
+  <data name="Ui.CloseBundle" xml:space="preserve"><value>Back to this PC</value></data>
+  <data name="Ui.Personal" xml:space="preserve"><value>Personal files</value></data>
+  <data name="Ui.GamesSave" xml:space="preserve"><value>Game saves</value></data>
+  <data name="Ui.BrowserData" xml:space="preserve"><value>Browser data</value></data>
+  <data name="Ui.SoftwareList" xml:space="preserve"><value>App list</value></data>
+  <data name="Ui.DriverList" xml:space="preserve"><value>Drivers</value></data>
+  <data name="Ui.WindowsBackup" xml:space="preserve"><value>Windows Backup guide</value></data>
+  <data name="Ui.KeyGuide" xml:space="preserve"><value>Microsoft guide</value></data>
+  <data name="Ui.KeyPending" xml:space="preserve"><value>To check</value></data>
+  <data name="Ui.KeyDone" xml:space="preserve"><value>Checked</value></data>
+  <data name="Ui.KeyNA" xml:space="preserve"><value>Not applicable</value></data>
+  <data name="Ui.PnpScan" xml:space="preserve"><value>Scan devices</value></data>
+  <data name="Ui.PnpOpen" xml:space="preserve"><value>Device Manager</value></data>
+  <data name="Ui.PnpAll" xml:space="preserve"><value>Include healthy devices</value></data>
+  <data name="Ui.ExportSome" xml:space="preserve"><value>Export selected</value></data>
+  <data name="Ui.ExportEvery" xml:space="preserve"><value>Export all third-party drivers</value></data>
+  <data name="Ui.AppScan" xml:space="preserve"><value>Export app list</value></data>
+  <data name="Ui.PortableName" xml:space="preserve"><value>Portable app name</value></data>
+  <data name="Ui.PortableAdd" xml:space="preserve"><value>Add</value></data>
+  <data name="Ui.ManualOnly" xml:space="preserve"><value>Manual only</value></data>
+  <data name="Ui.CancelBackup" xml:space="preserve"><value>Stop</value></data>
+  <data name="Backup.Blank" xml:space="preserve"><value>A new subfolder will be created. Keep the manifest and Drivers folder together.</value></data>
+  <data name="Backup.Risk" xml:space="preserve"><value>The backup is on the reinstall partition and could be erased. Choose a different drive.</value></data>
+  <data name="Backup.Offline" xml:space="preserve"><value>Offline · Read only</value></data>
+  <data name="Backup.Saved" xml:space="preserve"><value>List saved. Reopen it from the backup folder to verify.</value></data>
+  <data name="Backup.Unsaved" xml:space="preserve"><value>Changes have not been exported. Save the list.</value></data>
+  <data name="Backup.Invalid" xml:space="preserve"><value>Cannot read this backup. Check the format, drive or folder links.</value></data>
+  <data name="Backup.Disk" xml:space="preserve"><value>Choose a local or removable drive with free space.</value></data>
+  <data name="Backup.ScanError" xml:space="preserve"><value>Unable to read devices. Check Device Manager.</value></data>
+  <data name="Backup.ExportConfirm" xml:space="preserve"><value>PnPUtil may ask for administrator approval for each export. Stopping waits for the current export. The list includes device models and hardware IDs.</value></data>
+  <data name="Backup.AppConfirm" xml:space="preserve"><value>The list includes app names and versions. WinGet may contact configured sources. Continue?</value></data>
+  <data name="Backup.Working" xml:space="preserve"><value>Working…</value></data>
+  <data name="Backup.Stopping" xml:space="preserve"><value>Waiting for the current operation…</value></data>
+  <data name="Backup.Cancel" xml:space="preserve"><value>Stopped. Check the files already created.</value></data>
+  <data name="Backup.Error" xml:space="preserve"><value>Operation incomplete. Check permissions, free space and paths.</value></data>
+  <data name="Backup.Refresh" xml:space="preserve"><value>Changing folders requires a new driver export. The previous folder will remain. Continue?</value></data>
+  <data name="Backup.Healthy" xml:space="preserve"><value>Healthy</value></data>
+  <data name="Backup.Disconnected" xml:space="preserve"><value>Disconnected</value></data>
+  <data name="Backup.UnknownDevice" xml:space="preserve"><value>Unreadable</value></data>
+  <data name="Backup.MissingDriver" xml:space="preserve"><value>Missing driver</value></data>
+  <data name="Backup.Problem" xml:space="preserve"><value>Other problem</value></data>
+  <data name="Backup.Ethernet" xml:space="preserve"><value>Ethernet</value></data>
+  <data name="Backup.Wireless" xml:space="preserve"><value>Wi-Fi</value></data>
+  <data name="Backup.Network" xml:space="preserve"><value>Network</value></data>
+  <data name="Backup.Bluetooth" xml:space="preserve"><value>Bluetooth</value></data>
+  <data name="Backup.Other" xml:space="preserve"><value>Other device</value></data>
+  <data name="Backup.Code" xml:space="preserve"><value>Code</value></data>
+  <data name="Backup.Detected" xml:space="preserve"><value>{0} devices · {1} missing drivers · {2} other issues · {3} disconnected · {4} unreadable</value></data>
+  <data name="Backup.None" xml:space="preserve"><value>Scan devices first.</value></data>
+  <data name="Backup.DriverCount" xml:space="preserve"><value>{0} · {1} verified INFs · Network and Bluetooth matches {2}/{3} · {4} failed checks</value></data>
+  <data name="Backup.Good" xml:space="preserve"><value>INF verified</value></data>
+  <data name="Backup.Bad" xml:space="preserve"><value>Read or verification failed</value></data>
+  <data name="Backup.Missing" xml:space="preserve"><value>Not backed up</value></data>
+  <data name="Backup.NoOEM" xml:space="preserve"><value>No matching third-party package</value></data>
+  <data name="Backup.Unassigned" xml:space="preserve"><value>No linked device</value></data>
+  <data name="Backup.ExportErrors" xml:space="preserve"><value>Export issue, review</value></data>
+  <data name="Backup.WingetMissing" xml:space="preserve"><value>WinGet unavailable or export failed. Local entries were kept.</value></data>
+  <data name="Backup.Partial" xml:space="preserve"><value>Some app information could not be read.</value></data>
+  <data name="Backup.AppStats" xml:space="preserve"><value>WinGet entries {0} · Manual installs {1}</value></data>
+  <data name="Backup.Manual" xml:space="preserve"><value>Manual</value></data>
+  <data name="Backup.Portable" xml:space="preserve"><value>Portable</value></data>
+  <data name="Backup.NoApps" xml:space="preserve"><value>Local apps have not been exported.</value></data>
+  <data name="Backup.Progress" xml:space="preserve"><value>{0} of 5 checked</value></data>
+  <data name="Backup.NoResults" xml:space="preserve"><value>No matching checks</value></data>
+  <data name="Backup.Recheck" xml:space="preserve"><value>List reopened and INF verification completed.</value></data>
+  <data name="Ui.PortableRemove" xml:space="preserve"><value>Remove portable entry</value></data>
+  <data name="Ui.SetupPage" xml:space="preserve"><value>After reinstall</value></data>
+  <data name="Ui.SetupIntro" xml:space="preserve"><value>Check drivers and runtimes, combine app lists and restore software.</value></data>
+  <data name="Ui.D03" xml:space="preserve"><value>Windows Update drivers</value></data>
+  <data name="Ui.D03Hint" xml:space="preserve"><value>A device issue does not always have an optional update. Choose updates in Windows. Devices are scanned again on return. If needed, use Advanced options → Optional updates.</value></data>
+  <data name="D03.Search" xml:space="preserve"><value>optional updates optional drivers advanced options missing Wi-Fi driver missing wifi driver scan devices</value></data>
+  <data name="Ui.D04" xml:space="preserve"><value>Official drivers by model</value></data>
+  <data name="Ui.D04Hint" xml:space="preserve"><value>Check the PC maker first, then graphics and chipset vendors. Links open official sites without sending your model or serial number.</value></data>
+  <data name="D04.Search" xml:space="preserve"><value>official drivers OEM manufacturer model GPU graphics cards dual Intel AMD NVIDIA Lenovo Dell HP ASUS Acer MSI Surface missing Wi-Fi driver</value></data>
+  <data name="Ui.A02" xml:space="preserve"><value>Restore apps with WinGet</value></data>
+  <data name="Ui.A02Hint" xml:space="preserve"><value>Open SetupKit-backup.json from v0.4.0 or later. Loading is local. Checking contacts configured sources. Installed apps are skipped. Agreements and version changes are never accepted automatically.</value></data>
+  <data name="A02.Search" xml:space="preserve"><value>restore apps reinstall software application recovery install missing apps retry package manager batch installation</value></data>
+  <data name="Ui.OpenOptional" xml:space="preserve"><value>Optional updates</value></data>
+  <data name="Ui.OpenAdvanced" xml:space="preserve"><value>Advanced options</value></data>
+  <data name="Ui.DetectComputer" xml:space="preserve"><value>Detect PC</value></data>
+  <data name="Ui.CopyModel" xml:space="preserve"><value>Copy model</value></data>
+  <data name="Ui.PcSupport" xml:space="preserve"><value>PC support</value></data>
+  <data name="Ui.LoadRestore" xml:space="preserve"><value>Open backup</value></data>
+  <data name="Ui.CheckRestore" xml:space="preserve"><value>Check apps</value></data>
+  <data name="Ui.InstallSelected" xml:space="preserve"><value>Install selected</value></data>
+  <data name="Ui.RetryRestore" xml:space="preserve"><value>Retry</value></data>
+  <data name="Ui.ConfirmRestore" xml:space="preserve"><value>Confirm installation</value></data>
+  <data name="Ui.CloseRestore" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Setup.Scanning" xml:space="preserve"><value>Scanning devices…</value></data>
+  <data name="Setup.Detecting" xml:space="preserve"><value>Detecting the PC and graphics adapters…</value></data>
+  <data name="Setup.Loading" xml:space="preserve"><value>Reading backup…</value></data>
+  <data name="Setup.Checking" xml:space="preserve"><value>Checking packages and sources…</value></data>
+  <data name="Setup.Installing" xml:space="preserve"><value>Installing and checking results…</value></data>
+  <data name="Setup.Stopping" xml:space="preserve"><value>Stopping after the current installer and verification finish.</value></data>
+  <data name="Setup.Stopped" xml:space="preserve"><value>Stopped. Check remaining items again when ready.</value></data>
+  <data name="Setup.Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Setup.UnknownBrand" xml:space="preserve"><value>No matching PC support page. Copy the model and look it up on the manufacturer’s support or downloads page.</value></data>
+  <data name="Setup.Model" xml:space="preserve"><value>PC and model</value></data>
+  <data name="Setup.Graphics" xml:space="preserve"><value>Graphics</value></data>
+  <data name="Setup.Copied" xml:space="preserve"><value>Model copied.</value></data>
+  <data name="Setup.JumpFailed" xml:space="preserve"><value>Could not open the page. Use Windows Settings or your browser.</value></data>
+  <data name="Setup.DetectFailed" xml:space="preserve"><value>Could not read the model. Check Settings → System → About.</value></data>
+  <data name="Setup.ClipboardError" xml:space="preserve"><value>Could not write to the clipboard. Try again.</value></data>
+  <data name="Setup.Baseline" xml:space="preserve"><value>Backup contains {0} devices with {1} issues. Scan again for current status.</value></data>
+  <data name="Setup.Loaded" xml:space="preserve"><value>{0}  ·  {1} apps</value></data>
+  <data name="Setup.Empty" xml:space="preserve"><value>No apps in this backup. Export an app list under Before reinstall.</value></data>
+  <data name="Setup.Pending" xml:space="preserve"><value>Not checked</value></data>
+  <data name="Setup.Manual" xml:space="preserve"><value>Manual</value></data>
+  <data name="Setup.Conflict" xml:space="preserve"><value>Conflicting versions, review manually</value></data>
+  <data name="Setup.Installed" xml:space="preserve"><value>Installed, skipped</value></data>
+  <data name="Setup.Ready" xml:space="preserve"><value>Ready to install</value></data>
+  <data name="Setup.Unmatched" xml:space="preserve"><value>No matching package</value></data>
+  <data name="Setup.VersionMissing" xml:space="preserve"><value>Requested version unavailable, skipped</value></data>
+  <data name="Setup.MissingWinGet" xml:space="preserve"><value>WinGet unavailable. Check App Installer and its execution alias.</value></data>
+  <data name="Setup.Offline" xml:space="preserve"><value>Offline. Connect and check again.</value></data>
+  <data name="Setup.SourceError" xml:space="preserve"><value>Source unavailable. Check configured sources.</value></data>
+  <data name="Setup.Agreement" xml:space="preserve"><value>Review the agreement in WinGet and check again.</value></data>
+  <data name="Setup.CheckFailed" xml:space="preserve"><value>Check failed. Check network and sources.</value></data>
+  <data name="Setup.Failed" xml:space="preserve"><value>Install failed</value></data>
+  <data name="Setup.Unverified" xml:space="preserve"><value>Install unconfirmed. Check before retrying.</value></data>
+  <data name="Setup.Restored" xml:space="preserve"><value>Installed and verified</value></data>
+  <data name="Setup.Latest" xml:space="preserve"><value>No version specified, use latest available</value></data>
+  <data name="Setup.Review" xml:space="preserve"><value>Only these packages will be installed. Check each ID, version and source. Installers may request administrator approval.</value></data>
+  <data name="Setup.Total" xml:space="preserve"><value>Installed {0} · Ready {1} · Other or unresolved {2} · Selected {3}</value></data>
+  <data name="Setup.Checked" xml:space="preserve"><value>Checked. Select the apps you need and confirm installation.</value></data>
+  <data name="Setup.Finished" xml:space="preserve"><value>Installation results checked. Retry failed or unverified items individually.</value></data>
+  <data name="Setup.Invalid" xml:space="preserve"><value>Could not read this file. Choose SetupKit-backup.json from Before reinstall.</value></data>
+  <data name="Setup.FailedOperation" xml:space="preserve"><value>Operation failed. Check permissions and sources.</value></data>
+  <data name="Ui.DriversPage" xml:space="preserve"><value>Driver recovery</value></data>
+  <data name="Ui.DriversIntro" xml:space="preserve"><value>Prepare recovery options, compare drivers and check offline network backups.</value></data>
+  <data name="Ui.B03" xml:space="preserve"><value>Prepare for driver changes</value></data>
+  <data name="Ui.B03Hint" xml:space="preserve"><value>Back up personal files separately. In System Protection, select the Windows drive. Use Configure to enable protection if needed, then Create to make a restore point. It can undo system changes but cannot restore a formatted system.</value></data>
+  <data name="B03.Search" xml:space="preserve"><value>system protection create restore point backup personal files system restore</value></data>
+  <data name="Ui.D06" xml:space="preserve"><value>Compare and roll back drivers</value></data>
+  <data name="Ui.D06Hint" xml:space="preserve"><value>Save a snapshot before the update. Compare again after the update or restart. In Device Manager, open Properties → Driver → Roll Back Driver. If unavailable, look for a previous version from the manufacturer. Keep the current driver installed.</value></data>
+  <data name="D06.Search" xml:space="preserve"><value>compare driver rollback roll back previous version provider device manager black screen no audio problem code</value></data>
+  <data name="Ui.D05" xml:space="preserve"><value>Offline network driver recovery</value></data>
+  <data name="Ui.D05Hint" xml:space="preserve"><value>Open SetupKit-backup.json on the backup drive. Only PCI or USB network adapters are eligible. Check architecture, hardware ID, INF, catalog signature and compatibility. No automatic restart.</value></data>
+  <data name="D05.Search" xml:space="preserve"><value>USB missing Wi-Fi driver missing wifi driver network adapter ethernet wireless offline driver install restore network drivers hardware ID signature INF</value></data>
+  <data name="Ui.Protection" xml:space="preserve"><value>System Protection</value></data>
+  <data name="Ui.CaptureDrivers" xml:space="preserve"><value>Save snapshot</value></data>
+  <data name="Ui.CompareDrivers" xml:space="preserve"><value>Scan and compare</value></data>
+  <data name="Ui.ChangedOnly" xml:space="preserve"><value>Changes only</value></data>
+  <data name="Ui.FindOEM" xml:space="preserve"><value>Find official drivers</value></data>
+  <data name="Ui.InspectDrivers" xml:space="preserve"><value>Check backup</value></data>
+  <data name="Ui.TrustDriver" xml:space="preserve"><value>I trust this backup and checked the selected device and recovery options.</value></data>
+  <data name="Ui.SubmitDriver" xml:space="preserve"><value>Install selected driver…</value></data>
+  <data name="Driver.Validation" xml:space="preserve"><value>Verification only. Live installation is reserved for validation on a recoverable test PC.</value></data>
+  <data name="Driver.TestMode" xml:space="preserve"><value>Validation mode. Submit drivers only on an authorized, recoverable test PC.</value></data>
+  <data name="Driver.Blocked" xml:space="preserve"><value>Select a verified network driver, confirm its source and review the installation.</value></data>
+  <data name="Driver.Changed" xml:space="preserve"><value>Files, devices or signatures changed. Check the backup again.</value></data>
+  <data name="Driver.Before" xml:space="preserve"><value>Before</value></data>
+  <data name="Driver.After" xml:space="preserve"><value>After</value></data>
+  <data name="Driver.Provider" xml:space="preserve"><value>Provider</value></data>
+  <data name="Driver.Version" xml:space="preserve"><value>Version</value></data>
+  <data name="Driver.Missing" xml:space="preserve"><value>Not detected</value></data>
+  <data name="Driver.Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Driver.Captured" xml:space="preserve"><value>Snapshot of {0} devices · {1}</value></data>
+  <data name="Driver.Compared" xml:space="preserve"><value>{0} devices changed · {1} → {2}</value></data>
+  <data name="Driver.Replace" xml:space="preserve"><value>Replace the last local comparison with this snapshot?</value></data>
+  <data name="Driver.Working" xml:space="preserve"><value>Reading devices and drivers…</value></data>
+  <data name="Driver.Inspecting" xml:space="preserve"><value>Matching hardware and verifying network drivers…</value></data>
+  <data name="Driver.Installing" xml:space="preserve"><value>Rechecking, submitting and verifying. Wait for Windows to finish.</value></data>
+  <data name="Driver.Canceled" xml:space="preserve"><value>Check stopped.</value></data>
+  <data name="Driver.Error" xml:space="preserve"><value>Could not complete the operation. Check the backup, drive, permissions and device status.</value></data>
+  <data name="Driver.Corrupt" xml:space="preserve"><value>The local comparison is unreadable. Save a new snapshot.</value></data>
+  <data name="Driver.NotFound" xml:space="preserve"><value>No third-party packages for PCI or USB network adapters were linked. Check the backup or visit the manufacturer.</value></data>
+  <data name="Driver.Checked" xml:space="preserve"><value>{0} of {1} verified · Backup {2} · Local {3}</value></data>
+  <data name="Driver.Signatory" xml:space="preserve"><value>Signer</value></data>
+  <data name="Driver.None" xml:space="preserve"><value>Verified</value></data>
+  <data name="Driver.Hardware" xml:space="preserve"><value>Hardware ID mismatch or device disconnected</value></data>
+  <data name="Driver.Architecture" xml:space="preserve"><value>Backup architecture mismatch</value></data>
+  <data name="Driver.Class" xml:space="preserve"><value>Unsupported device or non-network INF</value></data>
+  <data name="Driver.Integrity" xml:space="preserve"><value>Missing INF, unsafe path or hash mismatch</value></data>
+  <data name="Driver.Signature" xml:space="preserve"><value>Missing or invalid catalog signature</value></data>
+  <data name="Driver.Incompatible" xml:space="preserve"><value>No compatible driver for this device</value></data>
+  <data name="Driver.Unreadable" xml:space="preserve"><value>Cannot inspect this device or package</value></data>
+  <data name="Driver.Review" xml:space="preserve"><value>Submit only this INF? Windows ranks drivers and may update all matching devices, temporarily interrupting connectivity. This saves a new snapshot and requests administrator approval. No forced replacement or automatic restart.</value></data>
+  <data name="Driver.Pending" xml:space="preserve"><value>Submission status unknown. Scan again.</value></data>
+  <data name="Driver.Staged" xml:space="preserve"><value>Staged, device binding not confirmed</value></data>
+  <data name="Driver.Active" xml:space="preserve"><value>Active. Verify connectivity separately.</value></data>
+  <data name="Driver.Restart" xml:space="preserve"><value>Restart required. Restart manually and compare again.</value></data>
+  <data name="Driver.NotAdopted" xml:space="preserve"><value>Not adopted. Windows did not select this driver.</value></data>
+  <data name="Driver.Failed" xml:space="preserve"><value>Install failed. Check permissions and package.</value></data>
+  <data name="Driver.Cancelled" xml:space="preserve"><value>Administrator approval canceled. No installation ran.</value></data>
+  <data name="Driver.Unconfirmed" xml:space="preserve"><value>Result unconfirmed. Scan and compare again.</value></data>
+  <data name="Ui.PrivacyPage" xml:space="preserve"><value>Privacy and clipboard</value></data>
+  <data name="Ui.GuideGoal" xml:space="preserve"><value>Checklist target</value></data>
+  <data name="Ui.GuideExplain" xml:space="preserve"><value>This saves a reminder. Make the change in Windows and confirm it here.</value></data>
+  <data name="Ui.GuideBackground" xml:space="preserve"><value>Current lock screen background</value></data>
+  <data name="Ui.GuideTime" xml:space="preserve"><value>Hours (HH:mm)</value></data>
+  <data name="Ui.GuideFrom" xml:space="preserve"><value>Start time</value></data>
+  <data name="Ui.GuideTo" xml:space="preserve"><value>End time</value></data>
+  <data name="Ui.GuideSave" xml:space="preserve"><value>Save hours</value></data>
+  <data name="Ui.GuideInvalid" xml:space="preserve"><value>Enter two different times, for example 22:00 and 07:00.</value></data>
+  <data name="Ui.GuidePending" xml:space="preserve"><value>Awaiting confirmation</value></data>
+  <data name="Guide.Review" xml:space="preserve"><value>Reminder only</value></data>
+  <data name="Guide.Unknown" xml:space="preserve"><value>Not checked yet</value></data>
+  <data name="Guide.Hide" xml:space="preserve"><value>Hide</value></data>
+  <data name="Guide.Icon" xml:space="preserve"><value>Search icon only</value></data>
+  <data name="Guide.Label" xml:space="preserve"><value>Search icon and label</value></data>
+  <data name="Guide.Box" xml:space="preserve"><value>Search box</value></data>
+  <data name="Guide.Left" xml:space="preserve"><value>Left</value></data>
+  <data name="Guide.Center" xml:space="preserve"><value>Center</value></data>
+  <data name="Guide.Spotlight" xml:space="preserve"><value>Windows spotlight</value></data>
+  <data name="Guide.Picture" xml:space="preserve"><value>Picture</value></data>
+  <data name="Guide.Slideshow" xml:space="preserve"><value>Slideshow</value></data>
+  <data name="Guide.NoCards" xml:space="preserve"><value>None</value></data>
+  <data name="Guide.PickCards" xml:space="preserve"><value>Choose what to show</value></data>
+  <data name="Guide.ThisPC" xml:space="preserve"><value>This PC</value></data>
+  <data name="Guide.Home" xml:space="preserve"><value>Home</value></data>
+  <data name="Guide.ManualSync" xml:space="preserve"><value>Manually sync text</value></data>
+  <data name="Guide.AutoSync" xml:space="preserve"><value>Automatically sync text</value></data>
+  <data name="Guide.HiddenPage" xml:space="preserve"><value>Your organization has hidden this page. Contact your administrator.</value></data>
+  <data name="Guide.NoHistory" xml:space="preserve"><value>Device policy blocks clipboard history. Related controls may be unavailable. Contact your administrator.</value></data>
+  <data name="Guide.NoSync" xml:space="preserve"><value>Device policy disables cross-device clipboard sync. Contact your administrator.</value></data>
+  <data name="Guide.LockPolicy" xml:space="preserve"><value>Your school or organization may enforce a background and disable these controls.</value></data>
+  <data name="Guide.TipsUnknown" xml:space="preserve"><value>Choose the background you see in Settings for tailored instructions. This does not change it.</value></data>
+  <data name="Guide.TipsSpotlight" xml:space="preserve"><value>Spotlight includes suggestions and may have no separate tips switch. If needed, consider a picture background separately.</value></data>
+  <data name="Guide.TipsPicture" xml:space="preserve"><value>Below Picture, look for the option to get fun facts, tips and tricks. Your build or organization may hide it.</value></data>
+  <data name="Guide.TipsSlides" xml:space="preserve"><value>Expand slideshow options and check for fun facts and tips. Some builds omit this option. Keep your existing image folders.</value></data>
+  <data name="Guide.WidgetsNew" xml:space="preserve"><value>Look for Widgets and choose which cards to keep. If the new control has not rolled out, check Lock screen status.</value></data>
+  <data name="Guide.WidgetsOld" xml:space="preserve"><value>Under Lock screen status, choose None or your preferred content. Older builds may offer only a single app.</value></data>
+  <data name="Guide.Build" xml:space="preserve"><value>Windows 11 build {0}  ·  {1}</value></data>
+  <data name="Guide.QuickAccess" xml:space="preserve"><value>This version may call Home “Quick access”.</value></data>
+  <data name="Guide.FocusAssist" xml:space="preserve"><value>This version uses Focus assist. Check automatic rules or the priority list in System → Focus assist.</value></data>
+  <data name="Guide.LaunchError" xml:space="preserve"><value>Could not open Settings. Follow the steps manually. This build or organizational policy may restrict access.</value></data>
+  <data name="Guide.PolicyHint" xml:space="preserve"><value>Managed by your organization</value></data>
+  <data name="Guide.Goal" xml:space="preserve"><value>Target · {0}</value></data>
+  <data name="taskbar.search.Title" xml:space="preserve"><value>Taskbar search style</value></data>
+  <data name="taskbar.search.Hint" xml:space="preserve"><value>Choose hidden, icon only, icon and label, or the full search box.</value></data>
+  <data name="taskbar.search.Keywords" xml:space="preserve"><value>taskbar preferences search box search icon magnifier search button hide search U01</value></data>
+  <data name="taskbar.search.Steps" xml:space="preserve"><value>Personalization → Taskbar → Taskbar items → Search. Change only the search display. Win + S remains available. Older builds or organizational policy may limit the choices.</value></data>
+  <data name="taskbar.taskView.Title" xml:space="preserve"><value>Task view button</value></data>
+  <data name="taskbar.taskView.Hint" xml:space="preserve"><value>Show or hide the button without removing virtual desktops.</value></data>
+  <data name="taskbar.taskView.Keywords" xml:space="preserve"><value>taskbar preferences task view virtual desktop Win+Tab U01</value></data>
+  <data name="taskbar.taskView.Steps" xml:space="preserve"><value>Personalization → Taskbar → Taskbar items. Change only Task view. If policy locks the button, try Win + Tab to switch desktops.</value></data>
+  <data name="taskbar.alignment.Title" xml:space="preserve"><value>Taskbar alignment</value></data>
+  <data name="taskbar.alignment.Hint" xml:space="preserve"><value>Align Start and app icons to the left or center.</value></data>
+  <data name="taskbar.alignment.Keywords" xml:space="preserve"><value>taskbar preferences start button left align center centre icons U01</value></data>
+  <data name="taskbar.alignment.Steps" xml:space="preserve"><value>Personalization → Taskbar → Taskbar behaviors → Taskbar alignment. Pick Left or Center and leave the other behaviors unchanged. Policy may disable this control.</value></data>
+  <data name="taskbar.autoHide.Title" xml:space="preserve"><value>Automatically hide the taskbar</value></data>
+  <data name="taskbar.autoHide.Hint" xml:space="preserve"><value>Free up space and reveal the taskbar at the edge of the screen.</value></data>
+  <data name="taskbar.autoHide.Keywords" xml:space="preserve"><value>taskbar preferences auto-hide autohide auto hide taskbar always visible U01</value></data>
+  <data name="taskbar.autoHide.Steps" xml:space="preserve"><value>Personalization → Taskbar → Taskbar behaviors. Change only Automatically hide the taskbar. Move the pointer away and back to the edge to test. Policy may disable this option.</value></data>
+  <data name="dnd.games.Title" xml:space="preserve"><value>Do not disturb while gaming</value></data>
+  <data name="dnd.games.Hint" xml:space="preserve"><value>Reduce banners during games while keeping important alerts.</value></data>
+  <data name="dnd.games.Keywords" xml:space="preserve"><value>automatic do not disturb gaming notifications when playing a game focus assist DND U05</value></data>
+  <data name="dnd.games.Steps" xml:space="preserve"><value>System → Notifications → Turn on do not disturb automatically. Change only When playing a game. Keep full-screen and scheduled rules, priority notifications and sound settings intact. If a rule is missing, expand the automatic settings. Your build or policy may limit the options.</value></data>
+  <data name="dnd.fullScreen.Title" xml:space="preserve"><value>Do not disturb in full screen</value></data>
+  <data name="dnd.fullScreen.Hint" xml:space="preserve"><value>Reduce pop-ups during presentations or full-screen video.</value></data>
+  <data name="dnd.fullScreen.Keywords" xml:space="preserve"><value>automatic do not disturb full-screen fullscreen presentation notifications focus assist DND U05</value></data>
+  <data name="dnd.fullScreen.Steps" xml:space="preserve"><value>System → Notifications → Turn on do not disturb automatically. Change only When using an app in full-screen mode. Keep game, display duplication and priority rules as they are. If a rule is missing, expand the automatic settings. Your build or policy may limit the options.</value></data>
+  <data name="dnd.schedule.Title" xml:space="preserve"><value>Scheduled do not disturb</value></data>
+  <data name="dnd.schedule.Hint" xml:space="preserve"><value>Save hours to set the target to On. Overnight schedules are supported.</value></data>
+  <data name="dnd.schedule.Keywords" xml:space="preserve"><value>automatic do not disturb schedule scheduled hours quiet hours timer DND focus assist U05</value></data>
+  <data name="dnd.schedule.Steps" xml:space="preserve"><value>System → Notifications → Turn on do not disturb automatically. Expand During these times. Set start, end and repeat days. Overnight periods are supported. Keep other triggers and priority notifications unchanged. If a rule is missing, expand the automatic settings. Your build or policy may limit the options.</value></data>
+  <data name="dnd.priority.Title" xml:space="preserve"><value>Priority notifications</value></data>
+  <data name="dnd.priority.Hint" xml:space="preserve"><value>Review which calls, reminders and apps can interrupt do not disturb.</value></data>
+  <data name="dnd.priority.Keywords" xml:space="preserve"><value>automatic do not disturb priority notifications allowed apps exceptions calls contacts DND U05</value></data>
+  <data name="dnd.priority.Steps" xml:space="preserve"><value>System → Notifications → Set priority notifications. Review calls, reminders and apps without clearing existing exceptions. If contacts are not listed, check the communication app. Leave system sounds unchanged.</value></data>
+  <data name="lock.background.Title" xml:space="preserve"><value>Lock screen background</value></data>
+  <data name="lock.background.Hint" xml:space="preserve"><value>Review Windows spotlight, a picture or a slideshow.</value></data>
+  <data name="lock.background.Keywords" xml:space="preserve"><value>lock screen content lockscreen wallpaper background spotlight slideshow U03</value></data>
+  <data name="lock.background.Steps" xml:space="preserve"><value>Personalization → Lock screen → Personalize your lock screen. Check the background type and use Win + L to preview it. Keep locking and sign-in protection enabled.</value></data>
+  <data name="lock.tips.Title" xml:space="preserve"><value>Lock screen tips and suggestions</value></data>
+  <data name="lock.tips.Hint" xml:space="preserve"><value>Check tips and recommendations for the background in use.</value></data>
+  <data name="lock.tips.Keywords" xml:space="preserve"><value>lock screen content lockscreen recommendations ads fun facts tips tricks spotlight U03</value></data>
+  <data name="lock.tips.Steps" xml:space="preserve"><value>Personalization → Lock screen. Check the current background, then review the tips control using the guidance below. Keep your sign-in protection.</value></data>
+  <data name="lock.status.Title" xml:space="preserve"><value>Lock screen status and widgets</value></data>
+  <data name="lock.status.Hint" xml:space="preserve"><value>Review weather, news and other cards on the lock screen.</value></data>
+  <data name="lock.status.Keywords" xml:space="preserve"><value>lock screen content lockscreen status cards widgets weather and more U03</value></data>
+  <data name="lock.status.Steps" xml:space="preserve"><value>Personalization → Lock screen. Review only the content shown there. Older or managed devices may lack individual card controls. Keep sign-in protection enabled.</value></data>
+  <data name="explorer.start.Title" xml:space="preserve"><value>File Explorer start location</value></data>
+  <data name="explorer.start.Hint" xml:space="preserve"><value>Choose This PC or Home when opening File Explorer with Win + E.</value></data>
+  <data name="explorer.start.Keywords" xml:space="preserve"><value>file explorer default location open to this pc home quick access Win+E U02</value></data>
+  <data name="explorer.start.Steps" xml:space="preserve"><value>File Explorer Options → General → Open File Explorer to. Apply your choice and open a new window with Win + E. Keep pinned folders and history intact.</value></data>
+  <data name="explorer.recent.Title" xml:space="preserve"><value>Recent files in File Explorer</value></data>
+  <data name="explorer.recent.Hint" xml:space="preserve"><value>Review whether recent files appear on Home.</value></data>
+  <data name="explorer.recent.Keywords" xml:space="preserve"><value>explorer privacy recent files recently used files quick access recent items U02</value></data>
+  <data name="explorer.recent.Steps" xml:space="preserve"><value>File Explorer Options → General → Privacy. Review only Show recently used files. Avoid Clear and keep pinned and frequent folders. If disabled, check Start settings for recent items or ask your administrator.</value></data>
+  <data name="clipboard.history.Title" xml:space="preserve"><value>Clipboard history</value></data>
+  <data name="clipboard.history.Hint" xml:space="preserve"><value>Use Win + V for local history. Cross-device sync is managed separately.</value></data>
+  <data name="clipboard.history.Keywords" xml:space="preserve"><value>clipboard history local clipboard copy paste Win+V U04</value></data>
+  <data name="clipboard.history.Steps" xml:space="preserve"><value>System → Clipboard. Check Clipboard history and use Win + V to verify. Local history works without cross-device sync. The tool never reads, clears or uploads clipboard content.</value></data>
+  <data name="clipboard.sync.Title" xml:space="preserve"><value>Clipboard sync across devices</value></data>
+  <data name="clipboard.sync.Hint" xml:space="preserve"><value>Choose whether copied text should sync automatically, manually or never.</value></data>
+  <data name="clipboard.sync.Keywords" xml:space="preserve"><value>cloud clipboard sync across devices cross-device sync automatic manual text U04</value></data>
+  <data name="clipboard.sync.Steps" xml:space="preserve"><value>System → Clipboard → Sync across devices. Keep it off for local-only use. Sync can send text to the cloud. It requires the same eligible account on your devices and may be blocked by policy. The tool never reads your clipboard.</value></data>
+  <data name="privacy.camera.Title" xml:space="preserve"><value>Camera access</value></data>
+  <data name="privacy.camera.Hint" xml:space="preserve"><value>Review camera permissions and keep access for video calls.</value></data>
+  <data name="privacy.camera.Keywords" xml:space="preserve"><value>app permissions camera access webcam privacy desktop apps video calls U06</value></data>
+  <data name="privacy.camera.Steps" xml:space="preserve"><value>Privacy and security → Camera. Check device access, the apps switch and individual permissions. Desktop apps generally share one switch and cannot be managed individually here. Keep meeting apps working. Grayed-out controls may be managed by an administrator.</value></data>
+  <data name="privacy.microphone.Title" xml:space="preserve"><value>Microphone access</value></data>
+  <data name="privacy.microphone.Hint" xml:space="preserve"><value>Keep the access needed for recording, calls and voice chat.</value></data>
+  <data name="privacy.microphone.Keywords" xml:space="preserve"><value>app permissions microphone mic access recording voice chat desktop apps privacy U06</value></data>
+  <data name="privacy.microphone.Steps" xml:space="preserve"><value>Privacy and security → Microphone. Check device access, the apps switch and individual meeting or recording apps. Desktop apps usually share a switch. Review their own settings if needed. Policy may disable some controls.</value></data>
+  <data name="privacy.location.Title" xml:space="preserve"><value>Location access</value></data>
+  <data name="privacy.location.Hint" xml:space="preserve"><value>Review location services and app permissions for maps and other essentials.</value></data>
+  <data name="privacy.location.Keywords" xml:space="preserve"><value>app permissions location access location services GPS privacy desktop apps U06</value></data>
+  <data name="privacy.location.Steps" xml:space="preserve"><value>Privacy and security → Location. Check device location services, app access and individual permissions. Some desktop programs lack separate controls here. Review their own settings and keep access for apps you rely on. Policy can restrict these controls.</value></data>
+  <data name="Ui.A03" xml:space="preserve"><value>Software lists</value></data>
+  <data name="Ui.A03Hint" xml:space="preserve"><value>Choose apps from a backup or add WinGet packages. Save a gaming, office or development list, then compare your saved lists below.</value></data>
+  <data name="A03.Search" xml:space="preserve"><value>A03 app lists software bundles package profiles gaming office development developer compare differences merge deduplicate conflict source package id WinGet</value></data>
+  <data name="Ui.ListSlot" xml:space="preserve"><value>List slot</value></data>
+  <data name="Ui.ListGaming" xml:space="preserve"><value>Gaming</value></data>
+  <data name="Ui.ListOffice" xml:space="preserve"><value>Office</value></data>
+  <data name="Ui.ListDevelopment" xml:space="preserve"><value>Development</value></data>
+  <data name="Ui.ListEdit" xml:space="preserve"><value>Load into editor</value></data>
+  <data name="Ui.ListBackup" xml:space="preserve"><value>From backup</value></data>
+  <data name="Ui.ListImport" xml:space="preserve"><value>Import list</value></data>
+  <data name="Ui.ListExport" xml:space="preserve"><value>Export saved list</value></data>
+  <data name="Ui.ListAdd" xml:space="preserve"><value>Add a WinGet package</value></data>
+  <data name="Ui.ListId" xml:space="preserve"><value>Package ID</value></data>
+  <data name="Ui.ListSource" xml:space="preserve"><value>Source</value></data>
+  <data name="Ui.ListVersion" xml:space="preserve"><value>Version (optional)</value></data>
+  <data name="Ui.ListAppend" xml:space="preserve"><value>Add</value></data>
+  <data name="Ui.ListSave" xml:space="preserve"><value>Save checked to {0}</value></data>
+  <data name="Ui.ListClear" xml:space="preserve"><value>Uncheck all</value></data>
+  <data name="Ui.ListReset" xml:space="preserve"><value>Clear draft</value></data>
+  <data name="Ui.ListCompare" xml:space="preserve"><value>Compare saved lists</value></data>
+  <data name="Ui.ListPrepare" xml:space="preserve"><value>Preview in app restore</value></data>
+  <data name="Ui.ListNoInstall" xml:space="preserve"><value>Replaces the restore preview. Review and confirmation are still required.</value></data>
+  <data name="Lists.Latest" xml:space="preserve"><value>Latest available</value></data>
+  <data name="Lists.Resolve" xml:space="preserve"><value>Resolve all version conflicts first.</value></data>
+  <data name="Lists.Empty" xml:space="preserve"><value>Select saved lists to see their packages, sources and membership.</value></data>
+  <data name="Lists.Counts" xml:space="preserve"><value>{0} packages  ·  {1} shared  ·  {2} unique to one list  ·  {3} unresolved</value></data>
+  <data name="Lists.Saved" xml:space="preserve"><value>Saved. Change the selection to create another list.</value></data>
+  <data name="Lists.Draft" xml:space="preserve"><value>Unsaved draft. Check your selection and the destination above.</value></data>
+  <data name="Lists.Skipped" xml:space="preserve"><value>Skipped {0} portable, manual or invalid entries. Review the draft before saving.</value></data>
+  <data name="Lists.Select" xml:space="preserve"><value>Select at least one package.</value></data>
+  <data name="Lists.BadPackage" xml:space="preserve"><value>Check the package ID, source and version. Enter values only.</value></data>
+  <data name="Lists.Invalid" xml:space="preserve"><value>Cannot read this file. Check its format, fields and package details.</value></data>
+  <data name="Lists.Replace" xml:space="preserve"><value>Replace the saved {0} list with the checked packages?</value></data>
+  <data name="Lists.SaveFailed" xml:space="preserve"><value>Could not save. Check access and content. Each list allows 2,000 entries and up to 4 MB.</value></data>
+  <data name="Lists.Exported" xml:space="preserve"><value>Exported the selected saved list.</value></data>
+  <data name="Lists.MergeFailed" xml:space="preserve"><value>Cannot merge. Check conflicts and the combined limit of 2,000 packages.</value></data>
+  <data name="Setup.Merged" xml:space="preserve"><value>Loaded the combined list with duplicates removed. Check apps before selecting packages to install.</value></data>
+  <data name="Ui.A04" xml:space="preserve"><value>Visual C++ runtime helper</value></data>
+  <data name="Ui.A04Hint" xml:space="preserve"><value>Choose the app architecture or inspect an EXE header to check local Visual C++ v14 runtimes. The selected app will not run.</value></data>
+  <data name="A04.Search" xml:space="preserve"><value>A04 Visual C++ redistributable VC++ runtime vcredist vc_redist missing DLL MSVCP140 VCRUNTIME140 dependencies x86 x64 architecture repair 32-bit 64-bit</value></data>
+  <data name="Ui.VcArch" xml:space="preserve"><value>Unknown architecture</value></data>
+  <data name="Ui.VcChoose" xml:space="preserve"><value>Choose app EXE</value></data>
+  <data name="Ui.VcScan" xml:space="preserve"><value>Check runtimes</value></data>
+  <data name="Ui.VcDownload86" xml:space="preserve"><value>Microsoft x86 ↗</value></data>
+  <data name="Ui.VcDownload64" xml:space="preserve"><value>Microsoft x64 ↗</value></data>
+  <data name="Ui.VcHelp" xml:space="preserve"><value>Microsoft versions and older releases ↗</value></data>
+  <data name="Ui.VcHelpHint" xml:space="preserve"><value>This checks v14 registration only. Compare the full error and required version with the app documentation. Keep older runtimes and avoid individual DLL downloads. Run the Microsoft installer yourself and check again.</value></data>
+  <data name="Vc.Pending" xml:space="preserve"><value>Not checked</value></data>
+  <data name="Vc.Detected" xml:space="preserve"><value>Detected</value></data>
+  <data name="Vc.NotDetected" xml:space="preserve"><value>v14 not detected</value></data>
+  <data name="Vc.Unknown" xml:space="preserve"><value>Unknown. Check Installed apps.</value></data>
+  <data name="Vc.UnknownHint" xml:space="preserve"><value>Match the application. For AnyCPU or if only the Windows architecture is known, check with the publisher.</value></data>
+  <data name="Vc.X86Hint" xml:space="preserve"><value>Check the x86 runtime for a 32-bit app, even on 64-bit Windows.</value></data>
+  <data name="Vc.X64Hint" xml:space="preserve"><value>Check the x64 runtime for an x64 app.</value></data>
+  <data name="Vc.Unreadable" xml:space="preserve"><value>Cannot read this file. Choose another EXE or select its architecture manually.</value></data>
+  <data name="gaming.gpu.Title" xml:space="preserve"><value>Graphics preference per app</value></data>
+  <data name="gaming.gpu.Hint" xml:space="preserve"><value>Check graphics adapters and the program path for each app.</value></data>
+  <data name="gaming.gpu.Keywords" xml:space="preserve"><value>G01 app GPU preference dual GPU graphics card dedicated discrete integrated power saving high performance graphics processor application game path EXE</value></data>
+  <data name="gaming.gpu.Steps" xml:space="preserve"><value>System → Display → Graphics. After reinstalling, locate the game executable again and check its path. Avoid choosing the launcher. Add or select the same app and open Options. Save, restart the game and check its GPU engine in Task Manager. To reset, choose Let Windows decide.</value></data>
+  <data name="gaming.windowed.Title" xml:space="preserve"><value>Optimizations for windowed games</value></data>
+  <data name="gaming.windowed.Hint" xml:space="preserve"><value>Review DirectX 10/11 windowed and borderless games and record per-game exceptions.</value></data>
+  <data name="gaming.windowed.Keywords" xml:space="preserve"><value>G02 windowed games optimization optimizations borderless DX10 DX11 DirectX 10 DirectX 11 latency FPS Auto HDR per-game exception rollback</value></data>
+  <data name="gaming.windowed.Steps" xml:space="preserve"><value>System → Display → Graphics. Record the original setting before changing the default for windowed games. For issues in one game, disable the optimization in that app’s options and restart it. Compare latency and visuals in the same scene. Results vary. Restore the original global and per-game settings and restart. Auto HDR can enable this feature.</value></data>
+  <data name="display.rememberWindows.Title" xml:space="preserve"><value>Remember window locations</value></data>
+  <data name="display.rememberWindows.Hint" xml:space="preserve"><value>Check window placement after reconnecting a display or dock.</value></data>
+  <data name="display.rememberWindows.Keywords" xml:space="preserve"><value>G03 multiple monitors multi-display dual screen monitor connection dock docking station remember window positions layout reconnect</value></data>
+  <data name="display.rememberWindows.Steps" xml:space="preserve"><value>System → Display → Multiple displays. Check Remember window locations based on monitor connection. In Extend mode, move a window to the external display. Save your work and safely eject any dock storage. Disconnect and reconnect the same display, then verify the window position before confirming.</value></data>
+  <data name="display.minimizeWindows.Title" xml:space="preserve"><value>Minimize windows on disconnect</value></data>
+  <data name="display.minimizeWindows.Hint" xml:space="preserve"><value>Review what happens to windows on a disconnected monitor.</value></data>
+  <data name="display.minimizeWindows.Keywords" xml:space="preserve"><value>G03 multiple monitors multi-display dock docking station external display disconnect minimize windows unplug</value></data>
+  <data name="display.minimizeWindows.Steps" xml:space="preserve"><value>System → Display → Multiple displays. Review Minimize windows when a monitor is disconnected. Keep your window memory preference. Move a test window to the external screen, save your work and safely eject dock storage. Check the result after disconnecting and reconnecting.</value></data>
+  <data name="Guide.OldGraphics" xml:space="preserve"><value>This build may lack windowed optimization. Check your Windows version and graphics driver support.</value></data>
+  <data name="Game.Screens" xml:space="preserve"><value>{0} visible displays. Press F5 after changing connections.</value></data>
+  <data name="Game.OneScreen" xml:space="preserve"><value>Only one desktop is visible. Connect a monitor, choose Extend with Win + P and press F5.</value></data>
+  <data name="Game.NoScreenInfo" xml:space="preserve"><value>Cannot determine display count. Check connections and Extend mode in Windows.</value></data>
+  <data name="Game.GpuEditor" xml:space="preserve"><value>Check GPUs and app path</value></data>
+  <data name="Game.WindowedEditor" xml:space="preserve"><value>Record game exception and results</value></data>
+  <data name="Ui.GameLocal" xml:space="preserve"><value>Paths and notes stay on this PC. Make changes in Windows and confirm them in the checklist.</value></data>
+  <data name="Ui.GameHint" xml:space="preserve"><value>Select a saved record or locate the game EXE. The tool will not launch it.</value></data>
+  <data name="Ui.GameSave" xml:space="preserve"><value>Save record</value></data>
+  <data name="Ui.GameBrowse" xml:space="preserve"><value>Choose EXE</value></data>
+  <data name="Ui.GameRelink" xml:space="preserve"><value>Locate this app again</value></data>
+  <data name="Ui.GamePreference" xml:space="preserve"><value>GPU target</value></data>
+  <data name="Ui.GpuSystem" xml:space="preserve"><value>Let Windows decide</value></data>
+  <data name="Ui.GpuSaving" xml:space="preserve"><value>Power saving</value></data>
+  <data name="Ui.GpuPerformance" xml:space="preserve"><value>High performance</value></data>
+  <data name="Ui.GameException" xml:space="preserve"><value>Windowed optimization for this game</value></data>
+  <data name="Ui.GameDefault" xml:space="preserve"><value>Follow the system default</value></data>
+  <data name="Ui.GameExclude" xml:space="preserve"><value>Disable optimization for this game only</value></data>
+  <data name="Ui.GameBefore" xml:space="preserve"><value>Before · original settings, latency and visuals</value></data>
+  <data name="Ui.GameAfter" xml:space="preserve"><value>After · restart and compare the same scene</value></data>
+  <data name="Game.Multiple" xml:space="preserve"><value>Detected {0} active PCI graphics adapters. Consider High performance for games or Power saving for lighter apps. Verify the adapter names in Windows.</value></data>
+  <data name="Game.Single" xml:space="preserve"><value>Only one active PCI graphics adapter detected. You can skip GPU selection. If you expected more, check devices and drivers.</value></data>
+  <data name="Game.Unknown" xml:space="preserve"><value>Cannot confirm the adapter count. Check Display adapters and drivers in Device Manager.</value></data>
+  <data name="Game.Missing" xml:space="preserve"><value>Invalid path or moved app. Locate the local EXE again.</value></data>
+  <data name="Game.ReadFailed" xml:space="preserve"><value>Cannot read game records. Check games.json.</value></data>
+  <data name="Game.SaveFailed" xml:space="preserve"><value>Could not save. Check the path, duplicate records and folder permissions.</value></data>
+  <data name="Ui.PickVersion" xml:space="preserve"><value>Choose a version</value></data>
+  <data name="Ui.DiagnosticsPage" xml:space="preserve"><value>Diagnostics</value></data>
+  <data name="Ui.DiagnosticsIntro" xml:space="preserve"><value>Run local checks, review reports and open settings.</value></data>
+  <data name="Ui.T01" xml:space="preserve"><value>Battery capacity report</value></data>
+  <data name="Ui.T01Hint" xml:space="preserve"><value>Compare design and full charge capacity over up to 12 recorded periods. Dashes indicate missing values.</value></data>
+  <data name="T01.Search" xml:space="preserve"><value>battery health capacity history design full charge wear trend laptop powercfg batteryreport mWh</value></data>
+  <data name="Ui.DxBattery" xml:space="preserve"><value>Generate battery report</value></data>
+  <data name="Ui.DxPower" xml:space="preserve"><value>Power and battery</value></data>
+  <data name="Ui.T02" xml:space="preserve"><value>Sleep and wake diagnostics</value></data>
+  <data name="Ui.T02Hint" xml:space="preserve"><value>Check sleep blockers, the last wake source and scheduled timers independently. These checks leave requests and devices unchanged.</value></data>
+  <data name="T02.Search" xml:space="preserve"><value>powercfg /requests /lastwake /waketimers sleep issues last wake source wake timers scheduled wake hibernate power requests blockers</value></data>
+  <data name="Ui.DxRequests" xml:space="preserve"><value>Power requests</value></data>
+  <data name="Ui.DxLastWake" xml:space="preserve"><value>Last wake</value></data>
+  <data name="Ui.DxTimers" xml:space="preserve"><value>Wake timers</value></data>
+  <data name="Ui.T05" xml:space="preserve"><value>Wi-Fi disconnect report</value></data>
+  <data name="Ui.T05Hint" xml:space="preserve"><value>Review disconnect times, reasons and adapters by session. Open locally only. Check network names, PC name and device IDs before sharing.</value></data>
+  <data name="T05.Search" xml:space="preserve"><value>wifi wi-fi wireless WLAN network netsh wlanreport sessions disconnect reason time adapter SSID signal</value></data>
+  <data name="Ui.DxWifi" xml:space="preserve"><value>Generate report (admin)</value></data>
+  <data name="Ui.DxOpen" xml:space="preserve"><value>Open local report</value></data>
+  <data name="Ui.T06" xml:space="preserve"><value>Disk cleanup preview</value></data>
+  <data name="Ui.T06Hint" xml:space="preserve"><value>Preview file sizes only. Back up downloads first. Removing a previous Windows installation can prevent rollback. Review selections again in Windows.</value></data>
+  <data name="T06.Search" xml:space="preserve"><value>storage sense cleanup recommendations disk space temporary files Windows.old previous installation downloads rollback preview</value></data>
+  <data name="Ui.DxStorage" xml:space="preserve"><value>Scan sizes</value></data>
+  <data name="Ui.DxCleanup" xml:space="preserve"><value>Cleanup recommendations</value></data>
+  <data name="Ui.DxStorageSense" xml:space="preserve"><value>Storage Sense</value></data>
+  <data name="Ui.Tools" xml:space="preserve"><value>System tools</value></data>
+  <data name="Ui.ToolsHint" xml:space="preserve"><value>Open built-in Windows utilities and device information.</value></data>
+  <data name="Tools.Search" xml:space="preserve"><value>task manager device manager about system information tools taskmgr devmgmt</value></data>
+  <data name="Ui.DxTaskManager" xml:space="preserve"><value>Task Manager</value></data>
+  <data name="Ui.DxDeviceManager" xml:space="preserve"><value>Device Manager</value></data>
+  <data name="Ui.DxInfo" xml:space="preserve"><value>About this PC</value></data>
+  <data name="Ui.Compatibility" xml:space="preserve"><value>Compatibility report</value></data>
+  <data name="Ui.CompatibilityHint" xml:space="preserve"><value>Export only the previewed system version, hardware summary and check statuses. User names, paths, device IDs, network names and raw reports are excluded.</value></data>
+  <data name="Compatibility.Search" xml:space="preserve"><value>redacted diagnostics compatibility report export privacy support issue feedback build architecture</value></data>
+  <data name="Ui.DxPreview" xml:space="preserve"><value>Preview redacted report</value></data>
+  <data name="Ui.DxExport" xml:space="preserve"><value>Export preview</value></data>
+  <data name="Ui.DxBusy" xml:space="preserve"><value>Running local check…</value></data>
+  <data name="Diag.Battery" xml:space="preserve"><value>Battery capacity</value></data>
+  <data name="Diag.Requests" xml:space="preserve"><value>Power requests</value></data>
+  <data name="Diag.LastWake" xml:space="preserve"><value>Last wake</value></data>
+  <data name="Diag.Timers" xml:space="preserve"><value>Wake timers</value></data>
+  <data name="Diag.Wifi" xml:space="preserve"><value>Wi-Fi report</value></data>
+  <data name="Diag.Storage" xml:space="preserve"><value>Disk preview</value></data>
+  <data name="Diag.Ready" xml:space="preserve"><value>Check complete</value></data>
+  <data name="Diag.Partial" xml:space="preserve"><value>Partial data</value></data>
+  <data name="Diag.NoData" xml:space="preserve"><value>No data available</value></data>
+  <data name="Diag.Denied" xml:space="preserve"><value>Access denied</value></data>
+  <data name="Diag.Unsupported" xml:space="preserve"><value>Not applicable</value></data>
+  <data name="Diag.Failed" xml:space="preserve"><value>Check failed. Verify components and permissions, then retry.</value></data>
+  <data name="Diag.Cancelled" xml:space="preserve"><value>Cancelled</value></data>
+  <data name="Diag.NotRun" xml:space="preserve"><value>Not checked</value></data>
+  <data name="Diag.NoBattery" xml:space="preserve"><value>No system battery detected.</value></data>
+  <data name="Diag.NoWifi" xml:space="preserve"><value>No wireless adapter detected. Check the adapter and its driver.</value></data>
+  <data name="Diag.Admin" xml:space="preserve"><value>Use the button below to view {0} in a separate administrator window. Press any key to close.</value></data>
+  <data name="Diag.Sessions" xml:space="preserve"><value>Open Wireless Sessions in the local report to inspect the timeline and disconnect reasons.</value></data>
+  <data name="Diag.Pair" xml:space="preserve"><value>Battery {0}   Design / full charge   {1}</value></data>
+  <data name="Diag.Trend" xml:space="preserve"><value>Full charge change over the last {1} periods   {0} mWh.</value></data>
+  <data name="Diag.ShortHistory" xml:space="preserve"><value>At least two recorded periods are needed to show a trend.</value></data>
+  <data name="Diag.Logical" xml:space="preserve"><value>Logical sizes can exceed reclaimable space. Links, offline files and non-fixed drives are skipped. Scan limits can yield partial totals.</value></data>
+  <data name="Diag.Temp" xml:space="preserve"><value>User temporary files</value></data>
+  <data name="Diag.Downloads" xml:space="preserve"><value>Downloads</value></data>
+  <data name="Diag.Previous" xml:space="preserve"><value>Previous Windows installation</value></data>
+  <data name="Diag.Selected" xml:space="preserve"><value>Selected {0:N1} MiB for estimation only. No files are deleted or Windows selections changed.</value></data>
+  <data name="Diag.Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Diag.No" xml:space="preserve"><value>No</value></data>
+  <data name="Diag.Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Diag.Build" xml:space="preserve"><value>Windows build {0}  ·  {1}</value></data>
+  <data name="Diag.Hardware" xml:space="preserve"><value>Battery {0}  ·  Wi-Fi adapter {1}  ·  Displays {2}</value></data>
+  <data name="Diag.Settings" xml:space="preserve"><value>Readable automatic settings {0}/{1}  ·  Hidden guided pages {2}</value></data>
+  <data name="Diag.OpenFailed" xml:space="preserve"><value>Could not open the tool. Check your build and policy, or search for it in Settings.</value></data>
+  <data name="Diag.ReportMissing" xml:space="preserve"><value>The report moved or changed. Generate a new one.</value></data>
+  <data name="Diag.ExportFailed" xml:space="preserve"><value>Could not save. Check the destination and permissions.</value></data>
+  <data name="Diag.Classic" xml:space="preserve"><value>Classic</value></data>
+  <data name="Diag.Enhanced" xml:space="preserve"><value>Enhanced</value></data>
+  <data name="Diag.Auto" xml:space="preserve"><value>Automatic</value></data>
+  <data name="Diag.Manual" xml:space="preserve"><value>Manual</value></data>
+  <data name="search.index.Title" xml:space="preserve"><value>Search indexing scope</value></data>
+  <data name="search.index.Hint" xml:space="preserve"><value>Choose Classic or Enhanced and exclude cache or build folders as needed.</value></data>
+  <data name="search.index.Keywords" xml:space="preserve"><value>T03 search index indexing options Searching Windows classic enhanced cache exclusions build output node_modules Windows Search</value></data>
+  <data name="search.index.Steps" xml:space="preserve"><value>Privacy and security → Search (Searching Windows) → Find my files. Classic covers common folders and lets you customize locations. Enhanced covers more locations. Exclude caches or build output as needed and keep Windows Search running. After indexing, find a familiar document to verify.</value></data>
+  <data name="updates.bandwidth.Title" xml:space="preserve"><value>Delivery Optimization bandwidth</value></data>
+  <data name="updates.bandwidth.Hint" xml:space="preserve"><value>Limit background updates. Manual downloads may be exempt.</value></data>
+  <data name="updates.bandwidth.Keywords" xml:space="preserve"><value>T04 delivery optimization bandwidth limits update download upload speed foreground background</value></data>
+  <data name="updates.bandwidth.Steps" xml:space="preserve"><value>Windows Update → Advanced options → Delivery Optimization → Advanced or download options. Choose a bandwidth limit or percentage. The limit applies to automatic downloads. Manually started updates and Store downloads are exempt. Availability varies with build and policy.</value></data>
+  <data name="updates.activeHours.Title" xml:space="preserve"><value>Windows Update active hours</value></data>
+  <data name="updates.activeHours.Hint" xml:space="preserve"><value>Reduce automatic update restarts during normal working hours.</value></data>
+  <data name="updates.activeHours.Keywords" xml:space="preserve"><value>T04 active hours automatic restart working hours Windows Update schedule</value></data>
+  <data name="updates.activeHours.Steps" xml:space="preserve"><value>Windows Update → Advanced options → Active hours. Let Windows adjust automatically or choose start and end times. Check restart deadlines and organization policies as well.</value></data>
+  <data name="network.metered.Title" xml:space="preserve"><value>Metered connection</value></data>
+  <data name="network.metered.Hint" xml:space="preserve"><value>Review each network separately. Updates and app sync may be affected.</value></data>
+  <data name="network.metered.Keywords" xml:space="preserve"><value>T04 metered network internet data usage wifi Wi-Fi ethernet hotspot sync updates</value></data>
+  <data name="network.metered.Steps" xml:space="preserve"><value>Network and internet → Current Wi-Fi or Ethernet → Properties → Metered connection. Review each network. Updates, Store downloads and cloud sync may be delayed. Check sync after reconnecting.</value></data>
+  <data name="Ui.DxDate" xml:space="preserve"><value>Period start</value></data>
+  <data name="Ui.DxFull" xml:space="preserve"><value>Full charge (mWh)</value></data>
+  <data name="Ui.DxDesign" xml:space="preserve"><value>Design (mWh)</value></data>
+  <data name="Ui.AdminRequests" xml:space="preserve"><value>View requests as admin</value></data>
+  <data name="Ui.AdminTimers" xml:space="preserve"><value>View timers as admin</value></data>
+  <data name="Ui.A05" xml:space="preserve"><value>Legacy DirectX components</value></data>
+  <data name="Ui.A05Hint" xml:space="preserve"><value>Match the missing file to a legacy game dependency. These optional libraries run alongside Windows DirectX and do not change its version.</value></data>
+  <data name="A05.Search" xml:space="preserve"><value>legacy DirectX runtime DirectX End-User Runtime old games compatibility D3DX D3DX9 D3DX10 D3DX11 d3dx9_43.dll d3dx10_43.dll d3dx11_43.dll XInput xinput1_3.dll XAudio xaudio2_7.dll missing DLL dxwebsetup DX9 June 2010</value></data>
+  <data name="Ui.DxDependency" xml:space="preserve"><value>Which component does the game report as missing?</value></data>
+  <data name="Ui.DxUnknown" xml:space="preserve"><value>Unknown or another error</value></data>
+  <data name="Ui.DxModern" xml:space="preserve"><value>DirectX 12, feature level or driver issue</value></data>
+  <data name="DirectX.Unknown" xml:space="preserve"><value>Note the exact error and file name. Check the publisher’s requirements and verify or repair the game files first. Avoid individual DLL downloads.</value></data>
+  <data name="DirectX.D3DX" xml:space="preserve"><value>D3DX provides legacy graphics helpers. For d3dx9_43.dll, d3dx10_43.dll or d3dx11_43.dll, verify the game files and check the legacy dependencies.</value></data>
+  <data name="DirectX.Input" xml:space="preserve"><value>xinput1_3.dll belongs to the older controller input library. Check the exact version in the error. Other XInput versions may require different steps.</value></data>
+  <data name="DirectX.Audio" xml:space="preserve"><value>xaudio2_7.dll belongs to the legacy audio library. Confirm the game requires XAudio 2.7 and check its bundled prerequisites.</value></data>
+  <data name="DirectX.Modern" xml:space="preserve"><value>Legacy libraries cannot add DirectX 12 support or GPU feature levels. Run dxdiag and compare your graphics adapter, driver and feature levels with the game requirements.</value></data>
+  <data name="Ui.DxCompatibility" xml:space="preserve"><value>The Microsoft download page lists older systems and omits Windows 11. Prefer the game’s bundled installer and check support with its publisher before proceeding.</value></data>
+  <data name="Ui.DxConfirm" xml:space="preserve"><value>I checked the game dependencies and system compatibility</value></data>
+  <data name="Ui.DxOfficial" xml:space="preserve"><value>Open Microsoft download page ↗</value></data>
+  <data name="display.hdrCalibration.Title" xml:space="preserve"><value>HDR display calibration</value></data>
+  <data name="display.hdrCalibration.Hint" xml:space="preserve"><value>Check HDR support and status for each display before calibrating brightness and color.</value></data>
+  <data name="display.hdrCalibration.Keywords" xml:space="preserve"><value>G04 Windows HDR Calibration high dynamic range display monitor washed out colors color colour profile brightness saturation SDR</value></data>
+  <data name="display.hdrCalibration.Steps" xml:space="preserve"><value>System → Display → HDR. Use Identify to check the selected display and model. Calibrate one display at a time and keep the other displays’ color profiles.</value></data>
+  <data name="Ui.HdrDisplay" xml:space="preserve"><value>Select display</value></data>
+  <data name="Ui.HdrScan" xml:space="preserve"><value>Scan again</value></data>
+  <data name="Ui.HdrCheck" xml:space="preserve"><value>I verified that this display supports HDR games and apps and HDR is on in Windows</value></data>
+  <data name="Ui.HdrSteps" xml:space="preserve"><value>Install or open the calibration app in Microsoft Store. Move it to this display and run it full screen. Adjust brightness and saturation using the patterns, then save a profile named for this display.</value></data>
+  <data name="Ui.HdrCalibration" xml:space="preserve"><value>Windows HDR Calibration · Microsoft Store ↗</value></data>
+  <data name="Hdr.Display" xml:space="preserve"><value>Display {0}</value></data>
+  <data name="Hdr.Unsupported" xml:space="preserve"><value>No HDR support reported for this connection. Skip this step or check the monitor, cable and driver. For video-only HDR, use Windows video calibration.</value></data>
+  <data name="Hdr.Off" xml:space="preserve"><value>HDR is supported but inactive. Turn on Use HDR for the target display in Windows and scan again.</value></data>
+  <data name="Hdr.Active" xml:space="preserve"><value>HDR is active on this display. You can start calibration.</value></data>
+  <data name="Hdr.Limited" xml:space="preserve"><value>System policy limits advanced color. Skip this step or contact your administrator.</value></data>
+  <data name="Hdr.Verify" xml:space="preserve"><value>HDR cannot be confirmed automatically. Check the HDR capabilities and switch for this display in Windows.</value></data>
+  <data name="Hdr.Changed" xml:space="preserve"><value>The display or its HDR status changed. Review the selection again.</value></data>
+  <data name="Hdr.Empty" xml:space="preserve"><value>No active display detected. Skip this step or connect a display and scan again.</value></data>
+  <data name="Hdr.Failed" xml:space="preserve"><value>Cannot read the display configuration. Retry on the local desktop or check Windows Settings manually.</value></data>
+  <data name="Hdr.OpenFailed" xml:space="preserve"><value>Could not open the store page. Search Microsoft Store for Windows HDR Calibration.</value></data>
+  <data name="Ui.SkipTool" xml:space="preserve"><value>Skip and remove from list</value></data>
+  <data name="desktop.workspaces.Title" xml:space="preserve"><value>PowerToys Workspaces</value></data>
+  <data name="desktop.workspaces.Hint" xml:space="preserve"><value>Check Workspaces to launch an app set and restore window positions.</value></data>
+  <data name="desktop.workspaces.Keywords" xml:space="preserve"><value>G05 PowerToys Power Toys workspaces workspace layout app group launch apps capture desktop editor window positions shortcut office development</value></data>
+  <data name="desktop.workspaces.Steps" xml:space="preserve"><value>PowerToys stores the apps and layout. Your Setup Kit checklist saves only a reminder to review them.</value></data>
+  <data name="Ui.WorkspaceGuide" xml:space="preserve"><value>Microsoft guide</value></data>
+  <data name="Ui.WorkspaceAdd" xml:space="preserve"><value>Add to software draft</value></data>
+  <data name="Ui.WorkspaceCheck" xml:space="preserve"><value>Check again</value></data>
+  <data name="Ui.WorkspaceSteps" xml:space="preserve"><value>Start the editor in PowerToys Settings → Workspaces and choose Create workspace. Arrange your office or development apps, capture the desktop, name it and save. Test the layout using Launch in the editor or a desktop shortcut.</value></data>
+  <data name="Workspace.Missing" xml:space="preserve"><value>PowerToys was not found in the usual locations. Skip this step or add Microsoft.PowerToys to a software draft. Start PowerToys after installation and check again.</value></data>
+  <data name="Workspace.Incomplete" xml:space="preserve"><value>PowerToys was found but Workspaces components are missing. Check the version or update PowerToys and try again.</value></data>
+  <data name="Workspace.Disabled" xml:space="preserve"><value>Workspaces is installed but disabled. Enable it in PowerToys Settings or skip this step.</value></data>
+  <data name="Workspace.Enabled" xml:space="preserve"><value>Workspaces is installed and configured as enabled. Make sure PowerToys is running.</value></data>
+  <data name="Workspace.Unconfirmed" xml:space="preserve"><value>Workspaces components were found. Start PowerToys and check whether Workspaces is enabled.</value></data>
+  <data name="Workspace.Blocked" xml:space="preserve"><value>Workspaces is disabled by policy. Skip this step or contact your administrator.</value></data>
+  <data name="Workspace.Unknown" xml:space="preserve"><value>PowerToys status is unknown. Find PowerToys in Start and check manually.</value></data>
+  <data name="Workspace.Busy" xml:space="preserve"><value>Wait for the current setup task to finish before adding PowerToys.</value></data>
+  <data name="Lists.PowerToys" xml:space="preserve"><value>Microsoft.PowerToys is in the draft. Review the selection and save it to your chosen list. Installation still requires preview and confirmation.</value></data>
+  <data name="Ui.Release" xml:space="preserve"><value>Version and compatibility</value></data>
+  <data name="Ui.ReleaseHint" xml:space="preserve"><value>The stable package targets Windows 11 x64. Compare your OS and app architectures below.</value></data>
+  <data name="Release.Search" xml:space="preserve"><value>version about app compatibility matrix support platform build architecture x64 ARM64 Windows 11 stable code signing driver validation portable package</value></data>
+  <data name="Release.Build" xml:space="preserve"><value>Win11 Setup Kit  v{0}    ·    Windows build {1}    ·    OS {2}    ·    App {3}</value></data>
+  <data name="Release.Target" xml:space="preserve"><value>Your system and architecture match the target. Features also depend on hardware, permissions and policies.</value></data>
+  <data name="Release.Arm" xml:space="preserve"><value>ARM64 has not been tested on physical devices. Avoid driver installation tests on this platform.</value></data>
+  <data name="Release.Outside" xml:space="preserve"><value>This environment is outside the stable release target. Use Windows 11 x64.</value></data>
+  <data name="Release.Unknown" xml:space="preserve"><value>Unable to identify this system. Check the edition and architecture in Settings → System → About.</value></data>
+  <data name="Ui.ReleaseHelp" xml:space="preserve"><value>Normal mode only checks driver packages. To report an issue, preview and export a redacted compatibility report.</value></data>
+  <data name="Ui.CheckZip" xml:space="preserve"><value>Verify a portable package</value></data>
+  <data name="Ui.CheckZipHint" xml:space="preserve"><value>Keep the ZIP and its matching .zip.sha256 file together. Select the ZIP to compare SHA-256 locally. No files are extracted or run.</value></data>
+  <data name="CheckZip.Search" xml:space="preserve"><value>release verification verify download integrity checksum hash sha256 SHA-256 ZIP archive portable package offline</value></data>
+  <data name="Ui.ChooseZip" xml:space="preserve"><value>Select ZIP and verify</value></data>
+  <data name="Ui.ChecksumNote" xml:space="preserve"><value>A match only confirms the checksum. Obtain it from a trusted source and verify the publisher separately.</value></data>
+  <data name="Package.Match" xml:space="preserve"><value>The SHA-256 checksum matches.</value></data>
+  <data name="Package.Mismatch" xml:space="preserve"><value>SHA-256 mismatch. Do not run the package. Download both files again.</value></data>
+  <data name="Package.MissingChecksum" xml:space="preserve"><value>Matching .zip.sha256 file not found. Place both files in the same folder.</value></data>
+  <data name="Package.InvalidChecksum" xml:space="preserve"><value>Invalid checksum file. Expected one line with 64 hex digits, two spaces and the ZIP file name.</value></data>
+  <data name="Package.WrongName" xml:space="preserve"><value>Use the original ZIP file name listed in the checksum file.</value></data>
+  <data name="Package.Unreadable" xml:space="preserve"><value>Cannot read the ZIP or checksum file. Check file permissions and whether the files are in use.</value></data>
+  <data name="Package.Cancelled" xml:space="preserve"><value>Verification cancelled.</value></data>
+</root>

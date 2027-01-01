@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/SetupKit.Core/SetupKit.Core.csproj" />
+  <Project Path="src/SetupKit.Windows/SetupKit.Windows.csproj" />
+  <Project Path="src/SetupKit.App/SetupKit.App.csproj" />
+  <Project Path="tests/SetupKit.Tests/SetupKit.Tests.csproj" />
+  <Project Path="tests/SetupKit.Smoke/SetupKit.Smoke.csproj" />
+</Solution>

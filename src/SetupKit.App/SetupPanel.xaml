@@ -1,0 +1,175 @@
+<UserControl x:Class="SetupKit.App.SetupPanel"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:local="clr-namespace:SetupKit.App"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Foreground="{DynamicResource Ink}">
+ <UserControl.Resources>
+  <Style x:Key="Title" TargetType="TextBlock">
+   <Setter Property="FontSize" Value="16"/>
+   <Setter Property="FontWeight" Value="SemiBold"/>
+   <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style x:Key="Hint" TargetType="TextBlock" BasedOn="{StaticResource Quiet}">
+   <Setter Property="FontSize" Value="13"/>
+   <Setter Property="Margin" Value="0,6,0,12"/>
+  </Style>
+  <Style x:Key="Card" TargetType="Border" BasedOn="{StaticResource Panel}">
+   <Setter Property="Margin" Value="0,0,0,10"/>
+   <Setter Property="Padding" Value="18,16"/>
+  </Style>
+  <Style x:Key="Link" TargetType="Button" BasedOn="{StaticResource Action}">
+   <Setter Property="Foreground" Value="{DynamicResource Blue}"/>
+   <Setter Property="Margin" Value="4,0,0,0"/>
+  </Style>
+ </UserControl.Resources>
+ <StackPanel>
+  <Border x:Name="Activity" Visibility="Collapsed" Style="{StaticResource Card}" Background="{DynamicResource Rail}">
+   <DockPanel>
+    <Button DockPanel.Dock="Right" Content="{DynamicResource Ui.CancelBackup}" Click="StopClick" Margin="12,0,0,0"/>
+    <StackPanel>
+     <TextBlock x:Name="ProgressText" TextWrapping="Wrap"/>
+     <ProgressBar x:Name="Progress" Height="4" Margin="0,8,0,0"/>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <StackPanel x:Name="Body">
+   <Border x:Name="D03" Style="{StaticResource Card}">
+    <StackPanel>
+     <TextBlock Style="{StaticResource Title}" Text="{DynamicResource Ui.D03}"/>
+     <TextBlock Style="{StaticResource Hint}" Text="{DynamicResource Ui.D03Hint}"/>
+     <WrapPanel>
+      <Button Content="{DynamicResource Ui.OpenOptional}" Click="Updates" Margin="0,0,8,0"/>
+      <Button x:Name="Advanced" Content="{DynamicResource Ui.OpenAdvanced}" Click="Updates" Margin="0,0,8,0"/>
+      <Button Content="{DynamicResource Ui.PnpScan}" Click="Scan"/>
+     </WrapPanel>
+     <TextBlock x:Name="Baseline" Style="{StaticResource Quiet}" Visibility="Collapsed" Margin="0,8,0,0"/>
+     <TextBlock x:Name="DeviceReport" TextWrapping="Wrap" Foreground="{DynamicResource Blue}"/>
+     <ListBox x:Name="Issues" MaxHeight="175" Visibility="Collapsed" Margin="0,6,0,0"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="D04" Style="{StaticResource Card}">
+    <StackPanel>
+     <TextBlock Style="{StaticResource Title}" Text="{DynamicResource Ui.D04}"/>
+     <TextBlock Style="{StaticResource Hint}" Text="{DynamicResource Ui.D04Hint}"/>
+     <Border x:Name="Specs" Visibility="Collapsed" CornerRadius="6" Background="{DynamicResource Rail}" Padding="12,10" Margin="0,0,0,10">
+      <StackPanel>
+       <TextBlock x:Name="Model" FontWeight="SemiBold" TextWrapping="Wrap"/>
+       <TextBlock x:Name="Graphics" TextWrapping="Wrap" Margin="0,4,0,0"/>
+       <TextBlock x:Name="Manual" Style="{StaticResource Quiet}" Margin="0,6,0,0"/>
+      </StackPanel>
+     </Border>
+     <WrapPanel>
+      <Button x:Name="DetectButton" Click="Detect" Content="{DynamicResource Ui.DetectComputer}" Margin="0,0,8,0"/>
+      <Button x:Name="Copy" Click="CopyModel" Content="{DynamicResource Ui.CopyModel}" Visibility="Collapsed" Margin="0,0,8,0"/>
+      <Button x:Name="Support" Click="OpenSite" Content="{DynamicResource Ui.PcSupport}" Visibility="Collapsed"/>
+      <Button Content="Intel  ↗" Tag="Intel" Click="OpenSite" Style="{StaticResource Link}"/>
+      <Button Content="AMD  ↗" Tag="AMD" Click="OpenSite" Style="{StaticResource Link}"/>
+      <Button Content="NVIDIA  ↗" Tag="NVIDIA" Click="OpenSite" Style="{StaticResource Link}"/>
+     </WrapPanel>
+     <TextBlock x:Name="PcMessage" Foreground="{DynamicResource Blue}" TextWrapping="Wrap"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="A02" Style="{StaticResource Card}">
+    <StackPanel>
+     <TextBlock Style="{StaticResource Title}" Text="{DynamicResource Ui.A02}"/>
+     <TextBlock Style="{StaticResource Hint}" Text="{DynamicResource Ui.A02Hint}"/>
+     <WrapPanel>
+      <Button Click="Open" Content="{DynamicResource Ui.LoadRestore}" Margin="0,0,8,0"/>
+      <Button Click="Check" x:Name="CheckButton" Content="{DynamicResource Ui.CheckRestore}" Margin="0,0,8,0"/>
+      <Button Click="Install" x:Name="InstallButton" Content="{DynamicResource Ui.InstallSelected}" Style="{StaticResource Primary}" Padding="16,7"/>
+     </WrapPanel>
+     <TextBlock x:Name="FileText" Style="{StaticResource Quiet}" Margin="0,8,0,0" Visibility="Collapsed"/>
+     <TextBlock x:Name="Message" Foreground="{DynamicResource Blue}" TextWrapping="Wrap"/>
+     <TextBlock x:Name="Counts" Margin="0,6,0,6" FontWeight="SemiBold" Visibility="Collapsed" TextWrapping="Wrap"/>
+     <ListBox x:Name="Apps" MaxHeight="344" Visibility="Collapsed" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+        HorizontalContentAlignment="Stretch" VirtualizingPanel.VirtualizationMode="Recycling">
+      <ListBox.ItemTemplate>
+       <DataTemplate>
+        <DockPanel HorizontalAlignment="Stretch" Margin="0,3">
+         <Button DockPanel.Dock="Right" Content="{DynamicResource Ui.RetryRestore}" Click="Retry" Margin="8,0,0,0" VerticalAlignment="Center"
+            Visibility="{Binding Item.Retryable,Converter={StaticResource Visible}}"/>
+         <CheckBox IsChecked="{Binding Selected,Mode=TwoWay}" Click="Chosen" IsEnabled="{Binding Ready}"
+            AutomationProperties.Name="{Binding Item.App.Name}" VerticalAlignment="Center" Margin="0,0,8,0"/>
+         <StackPanel>
+          <TextBlock Text="{Binding Item.App.Name}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+          <TextBlock Text="{Binding Package}" Style="{StaticResource Quiet}" TextWrapping="Wrap"/>
+          <TextBlock Text="{Binding Status}" Foreground="{DynamicResource Blue}" TextWrapping="Wrap" FontSize="13"/>
+         </StackPanel>
+        </DockPanel>
+       </DataTemplate>
+      </ListBox.ItemTemplate>
+     </ListBox>
+    </StackPanel>
+   </Border>
+   <Border x:Name="A03" Style="{StaticResource Card}">
+    <StackPanel>
+     <TextBlock Style="{StaticResource Title}" Text="{DynamicResource Ui.A03}"/>
+     <TextBlock Style="{StaticResource Hint}" Text="{DynamicResource Ui.A03Hint}"/>
+     <local:SoftwarePanel x:Name="Software"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="A04" Style="{StaticResource Card}">
+    <StackPanel>
+     <TextBlock Style="{StaticResource Title}" Text="{DynamicResource Ui.A04}"/>
+     <TextBlock Style="{StaticResource Hint}" Text="{DynamicResource Ui.A04Hint}"/>
+     <WrapPanel>
+      <ComboBox x:Name="Cpu" Width="180" Margin="0,0,8,6" SelectedIndex="0" SelectionChanged="ChangeCpu"
+                AutomationProperties.Name="{DynamicResource Ui.VcArch}">
+       <ComboBoxItem Content="{DynamicResource Ui.VcArch}"/>
+       <ComboBoxItem Content="x86   ·   32-bit"/>
+       <ComboBoxItem Content="x64   ·   64-bit"/>
+      </ComboBox>
+      <Button Content="{DynamicResource Ui.VcChoose}" Click="ChooseApp" Margin="0,0,8,6"/>
+      <Button x:Name="VcScan" Content="{DynamicResource Ui.VcScan}" Click="ScanRuntime" Margin="0,0,8,6"/>
+     </WrapPanel>
+     <TextBlock x:Name="TargetApp" TextWrapping="Wrap" FontWeight="SemiBold"/>
+     <TextBlock x:Name="TargetHint" TextWrapping="Wrap" Foreground="{DynamicResource Blue}"/>
+     <Border Background="{DynamicResource Rail}" Padding="14,10" CornerRadius="6" Margin="0,10,0,6">
+      <StackPanel>
+       <DockPanel Margin="0,3">
+        <TextBlock Text="x86" Width="50" FontWeight="SemiBold" VerticalAlignment="Center"/>
+        <Button x:Name="Button86" DockPanel.Dock="Right" Click="RuntimeSite" Content="{DynamicResource Ui.VcDownload86}"/>
+        <TextBlock x:Name="Result86" TextWrapping="Wrap" VerticalAlignment="Center" Margin="0,0,8,0"/>
+       </DockPanel>
+       <DockPanel Margin="0,3">
+        <TextBlock Text="x64" Width="50" FontWeight="SemiBold" VerticalAlignment="Center"/>
+        <Button x:Name="Button64" DockPanel.Dock="Right" Click="RuntimeSite" Content="{DynamicResource Ui.VcDownload64}"/>
+        <TextBlock x:Name="Result64" TextWrapping="Wrap" VerticalAlignment="Center" Margin="0,0,8,0"/>
+       </DockPanel>
+      </StackPanel>
+     </Border>
+     <TextBlock Style="{StaticResource Hint}" Text="{DynamicResource Ui.VcHelpHint}"/>
+     <Button x:Name="VcHelp" Click="RuntimeSite" Content="{DynamicResource Ui.VcHelp}" Style="{StaticResource Link}" HorizontalAlignment="Left"/>
+     <TextBlock x:Name="VcError" TextWrapping="Wrap" Foreground="{DynamicResource Blue}"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="A05" Style="{StaticResource Card}">
+    <StackPanel>
+     <TextBlock Style="{StaticResource Title}" Text="{DynamicResource Ui.A05}"/>
+     <TextBlock Style="{StaticResource Hint}" Text="{DynamicResource Ui.A05Hint}"/>
+     <TextBlock Text="{DynamicResource Ui.DxDependency}" FontWeight="SemiBold" Margin="0,0,0,6"/>
+     <ComboBox x:Name="Dependency" SelectedIndex="0" SelectionChanged="DependencyChanged"
+               AutomationProperties.Name="{DynamicResource Ui.DxDependency}">
+      <ComboBoxItem Content="{DynamicResource Ui.DxUnknown}"/>
+      <ComboBoxItem Content="D3DX9 / D3DX10 / D3DX11   ·   d3dx9_43.dll"/>
+      <ComboBoxItem Content="XInput 1.3   ·   xinput1_3.dll"/>
+      <ComboBoxItem Content="XAudio 2.7   ·   xaudio2_7.dll"/>
+      <ComboBoxItem Content="{DynamicResource Ui.DxModern}"/>
+     </ComboBox>
+     <Border Background="{DynamicResource Rail}" Padding="14,10" Margin="0,12,0,0" CornerRadius="6">
+      <TextBlock x:Name="DependencyHint" TextWrapping="Wrap" FontSize="13" LineHeight="20"/>
+     </Border>
+     <StackPanel x:Name="DxDownload" Visibility="Collapsed">
+      <TextBlock Text="{DynamicResource Ui.DxCompatibility}" Style="{StaticResource Hint}"/>
+      <CheckBox x:Name="DxConfirmed" HorizontalContentAlignment="Stretch">
+       <TextBlock Text="{DynamicResource Ui.DxConfirm}" TextWrapping="Wrap"/>
+      </CheckBox>
+      <Button x:Name="DxOpen" Click="OpenDirectX" Content="{DynamicResource Ui.DxOfficial}" HorizontalAlignment="Left"
+              IsEnabled="{Binding ElementName=DxConfirmed,Path=IsChecked}" Margin="0,10,0,0"/>
+     </StackPanel>
+     <TextBlock x:Name="DxError" TextWrapping="Wrap" Foreground="{DynamicResource Blue}"/>
+    </StackPanel>
+   </Border>
+  </StackPanel>
+ </StackPanel>
+</UserControl>

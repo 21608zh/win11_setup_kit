@@ -1,0 +1,76 @@
+name: Windows build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: 'Prepare a draft release for the selected existing version tag'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    outputs:
+      sha256: ${{ steps.digest.outputs.sha256 }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build, test both UI modes, package and verify
+        shell: pwsh
+        run: |
+          if ($env:GITHUB_REF_TYPE -eq 'tag') {
+            ./scripts/release.ps1 -Tag $env:GITHUB_REF_NAME
+          } else {
+            ./scripts/release.ps1
+          }
+      - name: Record verified ZIP digest
+        id: digest
+        shell: pwsh
+        run: |
+          $file = Get-Item artifacts/Win11SetupKit-v*-win-x64.zip
+          "sha256=$((Get-FileHash -LiteralPath $file.FullName).Hash)" >> $env:GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v6
+        with:
+          name: Win11SetupKit-win-x64
+          if-no-files-found: error
+          path: |
+            artifacts/Win11SetupKit-v*-win-x64.zip
+            artifacts/Win11SetupKit-v*-win-x64.zip.sha256
+
+  draft:
+    if: github.event_name == 'workflow_dispatch' && inputs.draft && github.ref_type == 'tag'
+    needs: build
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: Win11SetupKit-win-x64
+      - name: Verify the artifact and create an unpublished draft
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.build.outputs.sha256 }}
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          if ($tag -cnotmatch '^v\d+\.\d+\.\d+$') { throw 'Expected a version tag' }
+          $zip = "Win11SetupKit-$tag-win-x64.zip"
+          $hash = (Get-FileHash -LiteralPath $zip).Hash
+          if ($hash -ne $env:EXPECTED -or (Get-Content -LiteralPath "$zip.sha256" -Raw).TrimEnd() -ne "$hash  $zip") {
+            throw 'Artifact mismatch'
+          }
+          $notes = "Windows 11 x64 · Unsigned / 未签名 · SHA-256 $hash"
+          gh release create $tag $zip "$zip.sha256" --repo $env:GITHUB_REPOSITORY --draft --verify-tag --title "Win11 Setup Kit $tag" --notes $notes
+          if ($LASTEXITCODE) { throw 'Draft creation failed' }

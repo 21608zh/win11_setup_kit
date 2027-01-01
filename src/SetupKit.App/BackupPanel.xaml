@@ -1,0 +1,134 @@
+<UserControl x:Class="SetupKit.App.BackupPanel"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Foreground="{DynamicResource Ink}">
+ <UserControl.Resources>
+  <Style x:Key="Topic" TargetType="TextBlock">
+   <Setter Property="FontSize" Value="16"/>
+   <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style x:Key="Note" TargetType="TextBlock" BasedOn="{StaticResource Quiet}">
+   <Setter Property="Margin" Value="0,5,0,8"/>
+   <Setter Property="FontSize" Value="13"/>
+  </Style>
+  <Style x:Key="Report" TargetType="ListBox">
+   <Setter Property="Background" Value="{DynamicResource Rail}"/>
+   <Setter Property="Foreground" Value="{DynamicResource Ink}"/>
+   <Setter Property="BorderBrush" Value="{DynamicResource Stroke}"/>
+   <Setter Property="MaxHeight" Value="235"/>
+   <Setter Property="Margin" Value="0,8,0,0"/>
+   <Setter Property="FontSize" Value="13"/>
+   <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Auto"/>
+  </Style>
+ </UserControl.Resources>
+ <StackPanel>
+  <DockPanel x:Name="Activity" Visibility="Collapsed" Margin="0,0,0,8">
+   <Button x:Name="StopButton" Content="{DynamicResource Ui.CancelBackup}" DockPanel.Dock="Right" Click="Stop"/>
+   <StackPanel VerticalAlignment="Center">
+    <TextBlock x:Name="ActivityText" TextWrapping="Wrap"/>
+    <ProgressBar IsIndeterminate="True" Height="3" Margin="0,6,16,0"/>
+   </StackPanel>
+  </DockPanel>
+  <StackPanel x:Name="Body">
+   <Border Style="{StaticResource Panel}" Margin="0,0,0,12" Background="{DynamicResource Rail}">
+    <StackPanel>
+     <DockPanel>
+      <Button x:Name="OpenButton" DockPanel.Dock="Right" Content="{DynamicResource Ui.OpenBundle}" Click="Open"/>
+      <TextBlock x:Name="LocationTitle" Text="{DynamicResource Ui.PrepareDrive}" Style="{StaticResource Topic}" VerticalAlignment="Center"/>
+     </DockPanel>
+     <TextBlock x:Name="PathText" Style="{StaticResource Note}"/>
+     <WrapPanel x:Name="DriveControls">
+      <TextBlock Text="{DynamicResource Ui.SystemDisk}" VerticalAlignment="Center" Margin="0,0,8,0"/>
+      <ComboBox x:Name="Partition" MinWidth="82" Margin="0,0,10,0" SelectionChanged="PartitionChanged"/>
+      <Button Content="{DynamicResource Ui.PickBackup}" Click="Choose" Margin="0,0,8,0"/>
+      <Button Content="{DynamicResource Ui.WriteBundle}" Click="Save" Style="{StaticResource Primary}" Padding="16,7"/>
+     </WrapPanel>
+     <TextBlock x:Name="Risk" TextWrapping="Wrap" Margin="0,8,0,0" FontWeight="SemiBold"/>
+     <TextBlock x:Name="Message" TextWrapping="Wrap" Foreground="{DynamicResource Blue}" Margin="0,6,0,0"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="B01" Style="{StaticResource Panel}">
+    <StackPanel>
+     <DockPanel>
+      <TextBlock x:Name="CheckedCount" DockPanel.Dock="Right" Foreground="{DynamicResource Blue}"/>
+      <TextBlock Text="{DynamicResource Ui.B01}" Style="{StaticResource Topic}"/>
+     </DockPanel>
+     <TextBlock Text="{DynamicResource Ui.B01Hint}" Style="{StaticResource Note}"/>
+     <WrapPanel x:Name="Checks">
+      <CheckBox x:Name="Personal" Content="{DynamicResource Ui.Personal}" Click="Edit" Margin="0,0,16,0"/>
+      <CheckBox x:Name="GamesSave" Content="{DynamicResource Ui.GamesSave}" Click="Edit" Margin="0,0,16,0"/>
+      <CheckBox x:Name="BrowserData" Content="{DynamicResource Ui.BrowserData}" Click="Edit" Margin="0,0,16,0"/>
+      <CheckBox x:Name="SoftwareList" Content="{DynamicResource Ui.SoftwareList}" Click="Edit" Margin="0,0,16,0"/>
+      <CheckBox x:Name="DriverList" Content="{DynamicResource Ui.DriverList}" Click="Edit" Margin="0,0,16,0"/>
+     </WrapPanel>
+     <Button HorizontalAlignment="Left" Content="{DynamicResource Ui.WindowsBackup}" Style="{StaticResource Action}" Foreground="{DynamicResource Blue}" Click="Guide"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="B02" Style="{StaticResource Panel}">
+    <StackPanel>
+     <TextBlock Text="{DynamicResource Ui.B02}" Style="{StaticResource Topic}"/>
+     <TextBlock Text="{DynamicResource Ui.B02Hint}" Style="{StaticResource Note}"/>
+     <WrapPanel>
+      <ComboBox x:Name="Recovery" MinWidth="166" SelectionChanged="Edit">
+       <ComboBoxItem Content="{DynamicResource Ui.KeyPending}"/>
+       <ComboBoxItem Content="{DynamicResource Ui.KeyDone}"/>
+       <ComboBoxItem Content="{DynamicResource Ui.KeyNA}"/>
+      </ComboBox>
+      <Button x:Name="KeyGuide" Content="{DynamicResource Ui.KeyGuide}" Style="{StaticResource Action}" Margin="12,0,0,0" Foreground="{DynamicResource Blue}" Click="Guide"/>
+     </WrapPanel>
+    </StackPanel>
+   </Border>
+   <Border x:Name="D01" Style="{StaticResource Panel}">
+    <StackPanel>
+     <TextBlock Text="{DynamicResource Ui.D01}" Style="{StaticResource Topic}"/>
+     <TextBlock Text="{DynamicResource Ui.D01Hint}" Style="{StaticResource Note}"/>
+     <WrapPanel>
+      <Button x:Name="ScanButton" Click="Scan" Content="{DynamicResource Ui.PnpScan}" Margin="0,0,8,0"/>
+      <Button x:Name="Manager" Click="Guide" Content="{DynamicResource Ui.PnpOpen}" Margin="0,0,12,0"/>
+      <CheckBox x:Name="ShowAll" Content="{DynamicResource Ui.PnpAll}" Click="Filter"/>
+     </WrapPanel>
+     <TextBlock x:Name="DeviceCount" Style="{StaticResource Quiet}" Margin="0,8,0,0"/>
+     <ListBox x:Name="Devices" Style="{StaticResource Report}"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="D02" Style="{StaticResource Panel}">
+    <StackPanel>
+     <TextBlock Text="{DynamicResource Ui.D02}" Style="{StaticResource Topic}"/>
+     <TextBlock Text="{DynamicResource Ui.D02Hint}" Style="{StaticResource Note}"/>
+     <WrapPanel x:Name="DriverActions">
+      <Button Click="Scan" Content="{DynamicResource Ui.PnpScan}" Margin="0,0,8,0"/>
+      <Button x:Name="Some" Click="Export" Content="{DynamicResource Ui.ExportSome}" Margin="0,0,8,0"/>
+      <Button x:Name="Every" Click="Export" Content="{DynamicResource Ui.ExportEvery}"/>
+     </WrapPanel>
+     <TextBlock x:Name="DriverCount" Margin="0,8,0,0" Foreground="{DynamicResource Blue}" TextWrapping="Wrap"/>
+     <ListBox x:Name="Packages" Style="{StaticResource Report}">
+      <ListBox.ItemTemplate>
+       <DataTemplate>
+        <DockPanel>
+         <CheckBox Foreground="{DynamicResource Ink}" Content="{Binding Label}" IsChecked="{Binding Selected,Mode=TwoWay}" Visibility="{Binding Selectable,Converter={StaticResource Visible}}" Click="SelectDriver"/>
+         <TextBlock Foreground="{DynamicResource Ink}" Text="{Binding Label}" Visibility="{Binding ReadOnly,Converter={StaticResource Visible}}"/>
+        </DockPanel>
+       </DataTemplate>
+      </ListBox.ItemTemplate>
+     </ListBox>
+    </StackPanel>
+   </Border>
+   <Border x:Name="A01" Style="{StaticResource Panel}">
+    <StackPanel>
+     <TextBlock Text="{DynamicResource Ui.A01}" Style="{StaticResource Topic}"/>
+     <TextBlock Text="{DynamicResource Ui.A01Hint}" Style="{StaticResource Note}"/>
+     <WrapPanel x:Name="SoftwareActions">
+      <Button Click="ExportApps" Content="{DynamicResource Ui.AppScan}" Margin="0,0,12,4"/>
+      <TextBlock Text="{DynamicResource Ui.PortableName}" VerticalAlignment="Center" Margin="0,0,8,4"/>
+      <TextBox x:Name="Portable" MaxLength="128" Width="165" Margin="0,0,6,4" AutomationProperties.Name="{DynamicResource Ui.PortableName}"/>
+      <Button Click="Add" Content="{DynamicResource Ui.PortableAdd}" Margin="0,0,0,4"/>
+     </WrapPanel>
+     <CheckBox x:Name="Manual" Content="{DynamicResource Ui.ManualOnly}" Click="Filter"/>
+     <TextBlock x:Name="AppCount" Style="{StaticResource Quiet}"/>
+     <ListBox x:Name="Apps" Style="{StaticResource Report}" SelectionChanged="AppSelected" DisplayMemberPath="Label"/>
+     <Button x:Name="RemovePortable" Visibility="Collapsed" HorizontalAlignment="Left" Content="{DynamicResource Ui.PortableRemove}" Click="RemoveApp" Margin="0,6,0,0"/>
+    </StackPanel>
+   </Border>
+  </StackPanel>
+ </StackPanel>
+</UserControl>

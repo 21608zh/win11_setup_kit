@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Ui.AllPage" xml:space="preserve"><value>全部设置</value></data>
+  <data name="Ui.ListPage" xml:space="preserve"><value>我的清单</value></data>
+  <data name="Ui.HistoryPage" xml:space="preserve"><value>修改历史</value></data>
+  <data name="Ui.Categories" xml:space="preserve"><value>分类</value></data>
+  <data name="Ui.PowerPage" xml:space="preserve"><value>电源与输入</value></data>
+  <data name="Ui.DesktopPage" xml:space="preserve"><value>桌面与通知</value></data>
+  <data name="Ui.FilesPage" xml:space="preserve"><value>文件与应用</value></data>
+  <data name="Ui.Import" xml:space="preserve"><value>导入清单</value></data>
+  <data name="Ui.Export" xml:space="preserve"><value>导出清单</value></data>
+  <data name="Ui.Language" xml:space="preserve"><value>语言</value></data>
+  <data name="Ui.Theme" xml:space="preserve"><value>主题</value></data>
+  <data name="Ui.Light" xml:space="preserve"><value>浅色</value></data>
+  <data name="Ui.Dark" xml:space="preserve"><value>深色</value></data>
+  <data name="Ui.Refresh" xml:space="preserve"><value>刷新</value></data>
+  <data name="Ui.Reload" xml:space="preserve"><value>重新读取系统状态 (F5)</value></data>
+  <data name="Ui.Search" xml:space="preserve"><value>搜索设置</value></data>
+  <data name="Ui.Placeholder" xml:space="preserve"><value>搜索设置或关键词</value></data>
+  <data name="Ui.Done" xml:space="preserve"><value>已完成</value></data>
+  <data name="Ui.OptionTip" xml:space="preserve"><value>选择目标值会加入清单，预览确认后才应用</value></data>
+  <data name="Ui.OpenSettings" xml:space="preserve"><value>打开设置</value></data>
+  <data name="Ui.ViewPaths" xml:space="preserve"><value>查看与迁移</value></data>
+  <data name="Ui.Open" xml:space="preserve"><value>打开</value></data>
+  <data name="Ui.Confirmed" xml:space="preserve"><value>我已手动确认</value></data>
+  <data name="Ui.OpenWindows" xml:space="preserve"><value>在系统设置中查看 ↗</value></data>
+  <data name="Ui.Preview" xml:space="preserve"><value>检查并预览</value></data>
+  <data name="Ui.Undo" xml:space="preserve"><value>撤销</value></data>
+  <data name="bestEfficiency" xml:space="preserve"><value>最佳能效</value></data>
+  <data name="balanced" xml:space="preserve"><value>平衡</value></data>
+  <data name="bestPerformance" xml:space="preserve"><value>最佳性能</value></data>
+  <data name="on" xml:space="preserve"><value>开启</value></data>
+  <data name="off" xml:space="preserve"><value>关闭</value></data>
+  <data name="Toggle" xml:space="preserve"><value>展开或收起 {0} 的详情</value></data>
+  <data name="AlreadyRunning" xml:space="preserve"><value>Win11 Setup Kit 已运行，请切换到现有窗口。</value></data>
+  <data name="SavePreferences" xml:space="preserve"><value>无法保存语言和主题。</value></data>
+  <data name="BadPreferences" xml:space="preserve"><value>界面偏好无法读取，已使用默认选项。</value></data>
+  <data name="DefaultName" xml:space="preserve"><value>我的重装清单</value></data>
+  <data name="SessionError" xml:space="preserve"><value>本机清单损坏，已暂停自动保存。请导出清单并检查本地文件。</value></data>
+  <data name="Skipped" xml:space="preserve"><value>已跳过 {0} 条损坏的记录。</value></data>
+  <data name="ReadHistory" xml:space="preserve"><value>读取历史失败。 {0}</value></data>
+  <data name="HistoryHint" xml:space="preserve"><value>仅记录本机自动修改的设置。撤销前会检查当前值。</value></data>
+  <data name="ListHint" xml:space="preserve"><value>展开手动项目可标记完成</value></data>
+  <data name="Intro" xml:space="preserve"><value>选择目标值或勾选右侧方框，将设置加入清单。</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>还没有修改记录。</value></data>
+  <data name="NoMatches" xml:space="preserve"><value>未找到相关设置，请尝试其他关键词。</value></data>
+  <data name="NoList" xml:space="preserve"><value>清单还是空的。请在全部设置中勾选项目，或导入已有清单。</value></data>
+  <data name="HistoryCount" xml:space="preserve"><value>本机共 {0} 条记录</value></data>
+  <data name="Progress" xml:space="preserve"><value>我的清单   {0} / {1} 已完成</value></data>
+  <data name="UndoHint" xml:space="preserve"><value>仅恢复仍与修改结果一致的设置。</value></data>
+  <data name="AutosaveHint" xml:space="preserve"><value>所选项目将自动保存在本机。</value></data>
+  <data name="PendingCount" xml:space="preserve"><value>全部分类中有 {0} 项待应用，{1} 项待手动确认。</value></data>
+  <data name="UndoBatch" xml:space="preserve"><value>撤销最近一批</value></data>
+  <data name="AutosaveError" xml:space="preserve"><value>自动保存失败。 {0}</value></data>
+  <data name="FileType" xml:space="preserve"><value>重装清单 (*.json)</value></data>
+  <data name="NoItems" xml:space="preserve"><value>清单没有可识别的项目。</value></data>
+  <data name="ImportConfirm" xml:space="preserve"><value>「{0}」包含 {1} 项，跳过 {2} 个未知项。&#10;&#10;将替换当前清单并重置手动完成标记。此时不会修改系统。</value></data>
+  <data name="ImportError" xml:space="preserve"><value>无法导入清单。</value></data>
+  <data name="PickFirst" xml:space="preserve"><value>请先将需要的设置加入清单。</value></data>
+  <data name="PathsTitle" xml:space="preserve"><value>包含个人路径？</value></data>
+  <data name="PathsConfirm" xml:space="preserve"><value>路径可能包含用户名。是否将目录位置作为提示一起导出？已有清单建议将保留。&#10;&#10;选择“否”只导出检查提醒，不包含路径或文件。</value></data>
+  <data name="ExportTitle" xml:space="preserve"><value>导出清单到重装后可访问的位置</value></data>
+  <data name="ExportError" xml:space="preserve"><value>导出失败。</value></data>
+  <data name="ApplyTitle" xml:space="preserve"><value>确认应用 {0} 项更改</value></data>
+  <data name="ApplyHint" xml:space="preserve"><value>以上包含所有分类的已选更改。将先保存原值，手动项和文件不会被修改。</value></data>
+  <data name="UndoTitle" xml:space="preserve"><value>确认撤销</value></data>
+  <data name="UndoConfirm" xml:space="preserve"><value>系统值已变化的项目将跳过。清单中的目标值保持不变。</value></data>
+  <data name="Results" xml:space="preserve"><value>操作结果</value></data>
+  <data name="MatchPath" xml:space="preserve"><value>与清单路径一致</value></data>
+  <data name="SuggestedPath" xml:space="preserve"><value>清单建议  {0}</value></data>
+  <data name="Remove" xml:space="preserve"><value>从我的清单移除</value></data>
+  <data name="Add" xml:space="preserve"><value>加入我的清单</value></data>
+  <data name="Current" xml:space="preserve"><value>当前 · {0}</value></data>
+  <data name="CheckPaths" xml:space="preserve"><value>路径检查</value></data>
+  <data name="Manual" xml:space="preserve"><value>手动确认</value></data>
+  <data name="Goal" xml:space="preserve"><value>目标为 {0}</value></data>
+  <data name="Unreadable" xml:space="preserve"><value>无法读取</value></data>
+  <data name="Applied" xml:space="preserve"><value>已应用</value></data>
+  <data name="Restored" xml:space="preserve"><value>已撤销</value></data>
+  <data name="Failed" xml:space="preserve"><value>未生效</value></data>
+  <data name="Unclear" xml:space="preserve"><value>待核实</value></data>
+  <data name="SizeLimit" xml:space="preserve"><value>清单超过 64 KB。</value></data>
+  <data name="VersionError" xml:space="preserve"><value>清单版本不兼容，请使用版本 1。</value></data>
+  <data name="InvalidTarget" xml:space="preserve"><value>无效的目标值 {0}</value></data>
+  <data name="Duplicate" xml:space="preserve"><value>清单中有重复项目。</value></data>
+  <data name="Unsupported" xml:space="preserve"><value>不支持的字段 {0}</value></data>
+  <data name="InvalidText" xml:space="preserve"><value>清单包含空值、过长的文字或控制字符。</value></data>
+  <data name="InvalidChange" xml:space="preserve"><value>变更内容无效。</value></data>
+  <data name="BatchDone" xml:space="preserve"><value>此批次已执行。</value></data>
+  <data name="NothingToUndo" xml:space="preserve"><value>没有可撤销的记录。</value></data>
+  <data name="Conflict" xml:space="preserve"><value>系统值已变化，已跳过以免覆盖。请刷新后重试。</value></data>
+  <data name="SavedOriginal" xml:space="preserve"><value>写入前已保存原值</value></data>
+  <data name="Restoring" xml:space="preserve"><value>正在恢复原值</value></data>
+  <data name="UndoFailed" xml:space="preserve"><value>撤销未生效，可重试。</value></data>
+  <data name="Verified" xml:space="preserve"><value>已读回并确认</value></data>
+  <data name="Recovered" xml:space="preserve"><value>已恢复原值</value></data>
+  <data name="Rejected" xml:space="preserve"><value>系统未接受更改</value></data>
+  <data name="Unexpected" xml:space="preserve"><value>当前值与预期不符，请核对系统设置。</value></data>
+  <data name="CannotRead" xml:space="preserve"><value>无法读回，请稍后刷新。</value></data>
+  <data name="Windows11" xml:space="preserve"><value>需要 Windows 11</value></data>
+  <data name="UnknownMouse" xml:space="preserve"><value>无法识别鼠标加速参数</value></data>
+  <data name="BatteryError" xml:space="preserve"><value>无法检测电池</value></data>
+  <data name="NoBattery" xml:space="preserve"><value>未检测到电池</value></data>
+  <data name="UnsupportedMode" xml:space="preserve"><value>当前电源模式不受支持</value></data>
+  <data name="ManualPower" xml:space="preserve"><value>此系统需手动调整电源模式</value></data>
+  <data name="MissingFolder" xml:space="preserve"><value>目录不存在或磁盘不可用。</value></data>
+  <data name="Desktop" xml:space="preserve"><value>桌面</value></data>
+  <data name="Documents" xml:space="preserve"><value>文档</value></data>
+  <data name="Downloads" xml:space="preserve"><value>下载</value></data>
+  <data name="Music" xml:space="preserve"><value>音乐</value></data>
+  <data name="Pictures" xml:space="preserve"><value>图片</value></data>
+  <data name="Videos" xml:space="preserve"><value>视频</value></data>
+  <data name="power.acMode.Title" xml:space="preserve"><value>接通电源时</value></data>
+  <data name="power.acMode.Hint" xml:space="preserve"><value>最佳性能可能增加发热和风扇噪声。</value></data>
+  <data name="power.acMode.Keywords" xml:space="preserve"><value>插电 高性能 电源模式 AC</value></data>
+  <data name="power.acMode.Steps" xml:space="preserve"><value>系统 → 电源和电池 → 电源模式。只更改插电偏好。自定义电源计划可能限制选择。</value></data>
+  <data name="power.dcMode.Title" xml:space="preserve"><value>使用电池时</value></data>
+  <data name="power.dcMode.Hint" xml:space="preserve"><value>可单独设置续航偏好，不影响插电模式。</value></data>
+  <data name="power.dcMode.Keywords" xml:space="preserve"><value>省电 电源模式 DC</value></data>
+  <data name="power.dcMode.Steps" xml:space="preserve"><value>系统 → 电源和电池 → 电源模式。选择使用电池时的偏好。没有电池的设备可跳过。</value></data>
+  <data name="mouse.enhancePointerPrecision.Title" xml:space="preserve"><value>提高指针精确度</value></data>
+  <data name="mouse.enhancePointerPrecision.Hint" xml:space="preserve"><value>关闭鼠标加速，保留当前指针速度。</value></data>
+  <data name="mouse.enhancePointerPrecision.Keywords" xml:space="preserve"><value>游戏 FPS 鼠标 灵敏度 DPI</value></data>
+  <data name="mouse.enhancePointerPrecision.Steps" xml:space="preserve"><value>蓝牙和设备 → 鼠标 → 提高指针精确度。也可在其他鼠标设置的“指针选项”中调整。</value></data>
+  <data name="start.reviewRecommendations.Title" xml:space="preserve"><value>开始菜单推荐</value></data>
+  <data name="start.reviewRecommendations.Hint" xml:space="preserve"><value>检查应用建议、最近添加和最近打开的项目。</value></data>
+  <data name="start.reviewRecommendations.Keywords" xml:space="preserve"><value>开始界面 广告 推荐资讯</value></data>
+  <data name="start.reviewRecommendations.Steps" xml:space="preserve"><value>个性化 → 开始。按需关闭应用和技巧推荐。可单独保留最近打开的文件，选项随系统版本变化。</value></data>
+  <data name="widgets.hideTaskbarEntry.Title" xml:space="preserve"><value>任务栏小组件</value></data>
+  <data name="widgets.hideTaskbarEntry.Hint" xml:space="preserve"><value>隐藏天气和新闻入口，或单独管理资讯。</value></data>
+  <data name="widgets.hideTaskbarEntry.Keywords" xml:space="preserve"><value>右下角 新闻 资讯 天气 弹窗</value></data>
+  <data name="widgets.hideTaskbarEntry.Steps" xml:space="preserve"><value>个性化 → 任务栏 → 任务栏项。关闭“小组件”可隐藏入口。希望保留天气时，打开小组件面板的设置管理通知。</value></data>
+  <data name="notifications.reviewWindowsTips.Title" xml:space="preserve"><value>Windows 欢迎体验与技巧</value></data>
+  <data name="notifications.reviewWindowsTips.Hint" xml:space="preserve"><value>减少更新后的欢迎页面和系统建议。</value></data>
+  <data name="notifications.reviewWindowsTips.Keywords" xml:space="preserve"><value>推荐 资讯 右下角 广告 提示</value></data>
+  <data name="notifications.reviewWindowsTips.Steps" xml:space="preserve"><value>系统 → 通知 → 其他设置。检查 Windows 欢迎体验、设备设置建议及使用技巧。</value></data>
+  <data name="notifications.apps.Title" xml:space="preserve"><value>应用通知</value></data>
+  <data name="notifications.apps.Hint" xml:space="preserve"><value>按发送方管理右下角弹窗。</value></data>
+  <data name="notifications.apps.Keywords" xml:space="preserve"><value>广告 资讯 右下角 浏览器 推送</value></data>
+  <data name="notifications.apps.Steps" xml:space="preserve"><value>系统 → 通知。在应用列表中关闭对应发送方的通知。网站推送也可在浏览器的站点权限中单独关闭。</value></data>
+  <data name="folders.review.Title" xml:space="preserve"><value>个人文件夹</value></data>
+  <data name="folders.review.Hint" xml:space="preserve"><value>核对 6 个常用目录，可单独迁移下载和音乐。</value></data>
+  <data name="folders.review.Keywords" xml:space="preserve"><value>桌面 下载 音乐 文档 图片 视频 D盘 D 盘 移动 存储 重新关联 复制并迁移 文件夹迁移 路径 恢复</value></data>
+  <data name="folders.review.Steps" xml:space="preserve"><value>下载和音乐可单独迁移，操作前请先备份。其他目录可打开后按 Alt + ↑，右键对应文件夹 → 属性 → 位置。清单中的建议路径仅供核对，批量应用不会迁移文件。</value></data>
+  <data name="gaming.mode.Title" xml:space="preserve"><value>游戏模式</value></data>
+  <data name="gaming.mode.Hint" xml:space="preserve"><value>检查 Windows 游戏模式。</value></data>
+  <data name="gaming.mode.Keywords" xml:space="preserve"><value>FPS 性能 游戏优化</value></data>
+  <data name="gaming.mode.Steps" xml:space="preserve"><value>游戏 → 游戏模式。根据自己的游戏体验决定是否开启。</value></data>
+  <data name="apps.startup.Title" xml:space="preserve"><value>开机启动项</value></data>
+  <data name="apps.startup.Hint" xml:space="preserve"><value>管理登录时自动运行的应用。</value></data>
+  <data name="apps.startup.Keywords" xml:space="preserve"><value>启动 自启 开机加速</value></data>
+  <data name="apps.startup.Steps" xml:space="preserve"><value>应用 → 启动。按启动影响检查非必要应用，保留需要的输入设备、驱动和同步软件。</value></data>
+  <data name="Ui.SoundPage" xml:space="preserve"><value>系统声音</value></data>
+  <data name="Ui.GamingPage" xml:space="preserve"><value>游戏与显示</value></data>
+  <data name="Ui.PresetsPage" xml:space="preserve"><value>场景预设</value></data>
+  <data name="Ui.LoadPreset" xml:space="preserve"><value>载入清单</value></data>
+  <data name="Ui.SavePreset" xml:space="preserve"><value>保存当前清单</value></data>
+  <data name="Ui.ResetPreset" xml:space="preserve"><value>恢复内置</value></data>
+  <data name="Ui.PresetIntro" xml:space="preserve"><value>载入后可在「全部设置」编辑。确认预览前不会修改系统。</value></data>
+  <data name="Ui.PresetHelp" xml:space="preserve"><value>编辑后返回此页，选择「保存当前清单」更新对应预设。</value></data>
+  <data name="Scene.Everyday" xml:space="preserve"><value>日常重装</value></data>
+  <data name="Scene.Gaming" xml:space="preserve"><value>游戏玩家</value></data>
+  <data name="Scene.Quiet" xml:space="preserve"><value>安静办公</value></data>
+  <data name="Scene.Laptop" xml:space="preserve"><value>笔记本续航</value></data>
+  <data name="PresetInvalid" xml:space="preserve"><value>自定义内容无法读取，显示内置设置</value></data>
+  <data name="PresetCustom" xml:space="preserve"><value>已自定义</value></data>
+  <data name="PresetBuiltIn" xml:space="preserve"><value>内置</value></data>
+  <data name="PresetReplace" xml:space="preserve"><value>载入「{0}」将替换当前清单，并重置手动完成标记。需要保留当前清单时，请先导出。继续载入吗？</value></data>
+  <data name="PresetOverwrite" xml:space="preserve"><value>将当前清单中的 {0} 项保存到「{1}」？此预设以前的自定义内容会被替换，内置版本可以随时恢复。</value></data>
+  <data name="PresetReset" xml:space="preserve"><value>恢复「{0}」的内置设置？此预设的自定义内容将被删除，当前清单保持不变。</value></data>
+  <data name="SoundUnavailable" xml:space="preserve"><value>此声音方案无法自动修改，请在声音控制面板中设置。</value></data>
+  <data name="ShellUnavailable" xml:space="preserve"><value>请在文件资源管理器选项中手动调整。</value></data>
+  <data name="Frequency" xml:space="preserve"><value>当前显示模式约为 {0} Hz。</value></data>
+  <data name="sound.warning.Title" xml:space="preserve"><value>Windows 系统警告提示音</value></data>
+  <data name="sound.warning.Hint" xml:space="preserve"><value>关闭后普通警告仍会弹出，其他通知声音保持不变。</value></data>
+  <data name="sound.warning.Keywords" xml:space="preserve"><value>关闭 Windows 系统警告提示音 关闭系统警告提示音 关闭系统提示音 系统提示音 警告音 弹窗 声音 叮咚 感叹号 静音 软件启动</value></data>
+  <data name="sound.warning.Steps" xml:space="preserve"><value>声音控制面板 → 声音 → 程序事件 → 感叹号（SystemExclamation）。将声音设为「无」可静音，其他程序自带的提示音不受影响。开启使用该事件的默认声音，恢复原自定义音请到「修改历史」撤销。部分应用需重新打开。若弹出的是权限确认框，请另看「用户账户控制提示音」。</value></data>
+  <data name="sound.uac.Title" xml:space="preserve"><value>用户账户控制提示音（UAC）</value></data>
+  <data name="sound.uac.Hint" xml:space="preserve"><value>仅调整启动软件或请求管理员权限时的确认音。</value></data>
+  <data name="sound.uac.Keywords" xml:space="preserve"><value>关闭 Windows 系统警告提示音 关闭系统警告提示音 关闭系统提示音 系统提示音 提示声 权限提醒 管理员 软件启动 打开软件 安全警告 弹窗 用户帐户控制</value></data>
+  <data name="sound.uac.Steps" xml:space="preserve"><value>声音控制面板 → 声音 → 程序事件 → Windows 用户账户控制（WindowsUAC）。选择「无」只会取消此事件的声音，仍需确认权限。开启使用默认声音，恢复原声音请在「修改历史」撤销。安全桌面或组织策略可能影响实际播放。</value></data>
+  <data name="explorer.extensions.Title" xml:space="preserve"><value>显示文件扩展名</value></data>
+  <data name="explorer.extensions.Hint" xml:space="preserve"><value>显示文件名后缀，便于辨认文件类型。</value></data>
+  <data name="explorer.extensions.Keywords" xml:space="preserve"><value>文件扩展名 后缀名 资源管理器 文件名 显示后缀</value></data>
+  <data name="explorer.extensions.Steps" xml:space="preserve"><value>文件资源管理器选项 → 查看。取消勾选「隐藏已知文件类型的扩展名」即可显示后缀。已有窗口可能需要刷新。</value></data>
+  <data name="explorer.hidden.Title" xml:space="preserve"><value>显示隐藏文件</value></data>
+  <data name="explorer.hidden.Hint" xml:space="preserve"><value>显示隐藏的文件和文件夹，保留受保护系统文件的原有设置。</value></data>
+  <data name="explorer.hidden.Keywords" xml:space="preserve"><value>显示隐藏文件夹 隐藏项目 资源管理器 可见 隐藏项</value></data>
+  <data name="explorer.hidden.Steps" xml:space="preserve"><value>文件资源管理器选项 → 查看 → 隐藏文件和文件夹。按需选择是否显示。不要随意删除不熟悉的隐藏文件。已有窗口可能需要刷新。</value></data>
+  <data name="apps.defaults.Title" xml:space="preserve"><value>默认应用</value></data>
+  <data name="apps.defaults.Hint" xml:space="preserve"><value>检查浏览器、图片、视频和 PDF 的打开方式。</value></data>
+  <data name="apps.defaults.Keywords" xml:space="preserve"><value>默认应用程序 默认浏览器 文件关联 默认打开方式 播放器</value></data>
+  <data name="apps.defaults.Steps" xml:space="preserve"><value>应用 → 默认应用。搜索应用名称、文件扩展名或链接类型，例如 .pdf、.jpg、HTTPS。为每种类型确认默认程序，再返回勾选完成。</value></data>
+  <data name="display.refreshRate.Title" xml:space="preserve"><value>显示器刷新率</value></data>
+  <data name="display.refreshRate.Hint" xml:space="preserve"><value>在高级显示中逐台检查刷新率。</value></data>
+  <data name="display.refreshRate.Keywords" xml:space="preserve"><value>显示器刷新率 高刷 屏幕刷新率 频率 60Hz 120Hz 144Hz 165Hz 240Hz 动态刷新</value></data>
+  <data name="display.refreshRate.Steps" xml:space="preserve"><value>系统 → 屏幕 → 高级显示。选择要调整的显示器，再选择支持的刷新率。此处读数为默认显示设备报告的整数近似值，多屏或动态刷新率以系统页面为准。</value></data>
+  <data name="gaming.captures.Title" xml:space="preserve"><value>游戏录制</value></data>
+  <data name="gaming.captures.Hint" xml:space="preserve"><value>检查后台录制、音频和视频捕获质量。</value></data>
+  <data name="gaming.captures.Keywords" xml:space="preserve"><value>游戏录制 录屏 后台录制 捕获 游戏栏 视频剪辑 回放</value></data>
+  <data name="gaming.captures.Steps" xml:space="preserve"><value>游戏 → 屏幕截图或捕获。按需设置「录制发生的情况」、最长录制时间、音频与帧率。不使用回放时可关闭后台录制。</value></data>
+  <data name="storage.sense.Title" xml:space="preserve"><value>存储感知</value></data>
+  <data name="storage.sense.Hint" xml:space="preserve"><value>检查自动清理频率与文件保留期限。</value></data>
+  <data name="storage.sense.Keywords" xml:space="preserve"><value>存储感知 自动清理 磁盘空间 临时文件 回收站 下载清理</value></data>
+  <data name="storage.sense.Steps" xml:space="preserve"><value>系统 → 存储 → 存储感知。先检查回收站、下载文件夹及云内容的保留规则，再决定是否开启。希望保留下载内容时选择「从不」。本工具不会执行清理。</value></data>
+  <data name="Ui.Migrate" xml:space="preserve"><value>迁移…</value></data>
+  <data name="Ui.Wizard" xml:space="preserve"><value>文件夹迁移</value></data>
+  <data name="Ui.Link" xml:space="preserve"><value>重新关联已有目录</value></data>
+  <data name="Ui.Copy" xml:space="preserve"><value>复制并迁移</value></data>
+  <data name="Ui.Destination" xml:space="preserve"><value>目标文件夹</value></data>
+  <data name="Ui.Browse" xml:space="preserve"><value>浏览…</value></data>
+  <data name="Ui.Stop" xml:space="preserve"><value>停止</value></data>
+  <data name="Ui.CloseMove" xml:space="preserve"><value>关闭</value></data>
+  <data name="Ui.Go" xml:space="preserve"><value>确认切换…</value></data>
+  <data name="Ui.Resume" xml:space="preserve"><value>继续上次任务</value></data>
+  <data name="Ui.Back" xml:space="preserve"><value>仅恢复路径</value></data>
+  <data name="Ui.Return" xml:space="preserve"><value>复制回原目录并恢复</value></data>
+  <data name="Ui.Report" xml:space="preserve"><value>查看记录</value></data>
+  <data name="Ui.Review" xml:space="preserve"><value>核对文件</value></data>
+  <data name="Ui.Consent" xml:space="preserve"><value>已核对卷标和路径，确认两边均未由同步服务或组织管理。</value></data>
+  <data name="Move.Disk" xml:space="preserve"><value>请使用已就绪的本地固定 NTFS 磁盘，暂不支持网络盘、映射盘或移动盘。</value></data>
+  <data name="Move.Path" xml:space="preserve"><value>请指定独立子目录的完整路径，不能使用盘符根目录、短路径或特殊名称。</value></data>
+  <data name="Move.Sync" xml:space="preserve"><value>检测到同步目录或同步状态不明。请先核对云盘和备份设置，改选未同步的目录。</value></data>
+  <data name="Move.Link" xml:space="preserve"><value>检测到链接、云端占位符、脱机或加密项目，已停止。</value></data>
+  <data name="Move.Policy" xml:space="preserve"><value>Windows 策略、组织重定向或权限不允许更改此目录。请联系管理员。</value></data>
+  <data name="Move.Overlap" xml:space="preserve"><value>目录重叠，或无法排除其他个人目录及系统目录。请使用独立子目录。</value></data>
+  <data name="Move.Conflict" xml:space="preserve"><value>存在同名冲突，请手动处理后重新预览。</value></data>
+  <data name="Move.Verify" xml:space="preserve"><value>文件校验失败，已停止。</value></data>
+  <data name="Move.Changed" xml:space="preserve"><value>路径、磁盘或文件已变化，或空间不足。请核对后重新预览。</value></data>
+  <data name="Move.Uncertain" xml:space="preserve"><value>无法确认系统路径已切换，请先核对 Windows 中的实际位置。</value></data>
+  <data name="Move.From" xml:space="preserve"><value>当前位置   {0}</value></data>
+  <data name="Move.LinkHelp" xml:space="preserve"><value>仅让 Windows 使用已有文件夹。原位置的文件留在原处，需要时请另行处理。</value></data>
+  <data name="Move.CopyHelp" xml:space="preserve"><value>可输入新目录，例如 D:\UserData\Downloads。复制并核验后切换，保留原件，不覆盖同名文件。</value></data>
+  <data name="Move.Scanning" xml:space="preserve"><value>正在检查目录和文件内容…</value></data>
+  <data name="Move.Working" xml:space="preserve"><value>正在重新检查、处理文件并核验位置…</value></data>
+  <data name="Move.Stop" xml:space="preserve"><value>正在停止，请等待当前文件操作完成…</value></data>
+  <data name="Move.Cancelled" xml:space="preserve"><value>已停止。保留原文件及已完成的副本，可重新预览。</value></data>
+  <data name="Move.Success" xml:space="preserve"><value>已核实 Windows 新位置。原件已保留，清理前请另行核对。</value></data>
+  <data name="Move.Drive" xml:space="preserve"><value>{0}  ·  {1}  ·  卷 {2}  ·  {3} 个文件，{4}  ·  可用 {5}</value></data>
+  <data name="Move.NoLabel" xml:space="preserve"><value>无卷标</value></data>
+  <data name="Move.Stats" xml:space="preserve"><value>待复制 {0} 个，共 {1}　·　相同 {2} 个　·　冲突 {3} 项</value></data>
+  <data name="Move.Keep" xml:space="preserve"><value>原位置的 {0} 个文件不会出现在新目录中，原件保留。</value></data>
+  <data name="Move.Space" xml:space="preserve"><value>目标磁盘空间不足。</value></data>
+  <data name="Move.Question" xml:space="preserve"><value>确定要切换「{0}」的位置吗？关闭正在使用这些文件的应用，并先做好备份。</value></data>
+  <data name="Move.History" xml:space="preserve"><value>上次任务　{0} → {1}</value></data>
+  <data name="Move.Count" xml:space="preserve"><value>已复制 {0} 个，未复制 {1} 个，相同 {2} 个。重新预览可核对最新状态。</value></data>
+  <data name="Move.Left" xml:space="preserve"><value>原目录</value></data>
+  <data name="Move.Right" xml:space="preserve"><value>目标</value></data>
+  <data name="Move.Pending" xml:space="preserve"><value>待复制</value></data>
+  <data name="Move.Same" xml:space="preserve"><value>相同</value></data>
+  <data name="Move.Clash" xml:space="preserve"><value>冲突</value></data>
+  <data name="Move.Error" xml:space="preserve"><value>操作未完成。请检查磁盘、权限和文件占用情况。</value></data>
+  <data name="Move.Log" xml:space="preserve"><value>本地任务记录</value></data>
+  <data name="Move.Preparing" xml:space="preserve"><value>未完成</value></data>
+  <data name="Move.Switching" xml:space="preserve"><value>切换结果待核对</value></data>
+  <data name="Move.Complete" xml:space="preserve"><value>已完成</value></data>
+  <data name="Move.Copied" xml:space="preserve"><value>已复制</value></data>
+  <data name="Move.Retained" xml:space="preserve"><value>保留在原处</value></data>
+  <data name="Ui.BackupPage" xml:space="preserve"><value>重装前检查</value></data>
+  <data name="Ui.BackupIntro" xml:space="preserve"><value>核对备份，导出驱动和软件清单，重装前再从备份盘打开检查。</value></data>
+  <data name="Ui.B01" xml:space="preserve"><value>备份检查清单</value></data>
+  <data name="Ui.B01Hint" xml:space="preserve"><value>确认每一项已另行备份。勾选只记录进度，不会复制个人资料。</value></data>
+  <data name="B01.Search" xml:space="preserve"><value>个人文件 游戏存档 浏览器资料 软件清单 驱动备份 Windows 备份 重装前备份检查 分区</value></data>
+  <data name="Ui.B02" xml:space="preserve"><value>BitLocker 恢复密钥核对</value></data>
+  <data name="Ui.B02Hint" xml:space="preserve"><value>确认能在另一台设备上找到恢复密钥。单位设备请联系管理员。这里只记录核对状态。</value></data>
+  <data name="B02.Search" xml:space="preserve"><value>加密 数据盘 解锁 密钥 备份 恢复密钥</value></data>
+  <data name="Ui.D01" xml:space="preserve"><value>异常设备识别</value></data>
+  <data name="Ui.D01Hint" xml:space="preserve"><value>离线读取设备类别、问题代码和驱动版本。代码 28 表示未安装驱动，其他异常需单独排查。</value></data>
+  <data name="D01.Search" xml:space="preserve"><value>硬件 缺驱动 设备管理器 问题代码 28 已断开 驱动版本</value></data>
+  <data name="Ui.D02" xml:space="preserve"><value>第三方驱动备份</value></data>
+  <data name="Ui.D02Hint" xml:space="preserve"><value>先扫描设备，再选择驱动包或导出全部。优先检查网卡和蓝牙。厂商控制软件需另行备份。</value></data>
+  <data name="D02.Search" xml:space="preserve"><value>以太网 有线网卡 无线网卡 网络 蓝牙 导出驱动 驱动备份 离线备份</value></data>
+  <data name="Ui.A01" xml:space="preserve"><value>已装软件清单导出</value></data>
+  <data name="Ui.A01Hint" xml:space="preserve"><value>比对 WinGet 与本机卸载列表。未匹配和便携软件保留为手动提醒。不包含安装包、许可证、登录状态或应用数据。</value></data>
+  <data name="A01.Search" xml:space="preserve"><value>已安装应用 程序列表 便携软件 手动补装 软件清单 导出软件</value></data>
+  <data name="Ui.PrepareDrive" xml:space="preserve"><value>备份位置</value></data>
+  <data name="Ui.SystemDisk" xml:space="preserve"><value>待重装分区</value></data>
+  <data name="Ui.PickBackup" xml:space="preserve"><value>选择备份目录</value></data>
+  <data name="Ui.OpenBundle" xml:space="preserve"><value>打开离线清单</value></data>
+  <data name="Ui.WriteBundle" xml:space="preserve"><value>保存清单</value></data>
+  <data name="Ui.CloseBundle" xml:space="preserve"><value>返回本机</value></data>
+  <data name="Ui.Personal" xml:space="preserve"><value>个人文件</value></data>
+  <data name="Ui.GamesSave" xml:space="preserve"><value>游戏存档</value></data>
+  <data name="Ui.BrowserData" xml:space="preserve"><value>浏览器资料</value></data>
+  <data name="Ui.SoftwareList" xml:space="preserve"><value>软件清单</value></data>
+  <data name="Ui.DriverList" xml:space="preserve"><value>驱动备份</value></data>
+  <data name="Ui.WindowsBackup" xml:space="preserve"><value>Windows 备份指南</value></data>
+  <data name="Ui.KeyGuide" xml:space="preserve"><value>微软备份指南</value></data>
+  <data name="Ui.KeyPending" xml:space="preserve"><value>待确认</value></data>
+  <data name="Ui.KeyDone" xml:space="preserve"><value>已核对</value></data>
+  <data name="Ui.KeyNA" xml:space="preserve"><value>不适用</value></data>
+  <data name="Ui.PnpScan" xml:space="preserve"><value>扫描设备</value></data>
+  <data name="Ui.PnpOpen" xml:space="preserve"><value>设备管理器</value></data>
+  <data name="Ui.PnpAll" xml:space="preserve"><value>显示正常设备</value></data>
+  <data name="Ui.ExportSome" xml:space="preserve"><value>导出所选包</value></data>
+  <data name="Ui.ExportEvery" xml:space="preserve"><value>导出全部第三方驱动</value></data>
+  <data name="Ui.AppScan" xml:space="preserve"><value>导出软件清单</value></data>
+  <data name="Ui.PortableName" xml:space="preserve"><value>便携软件名称</value></data>
+  <data name="Ui.PortableAdd" xml:space="preserve"><value>添加</value></data>
+  <data name="Ui.ManualOnly" xml:space="preserve"><value>仅看手动补装</value></data>
+  <data name="Ui.CancelBackup" xml:space="preserve"><value>停止</value></data>
+  <data name="Backup.Blank" xml:space="preserve"><value>选择目录后会新建独立文件夹。请将清单和 Drivers 目录一同保留。</value></data>
+  <data name="Backup.Risk" xml:space="preserve"><value>备份目录位于待重装分区，重装可能清空此处。请改选其他磁盘。</value></data>
+  <data name="Backup.Offline" xml:space="preserve"><value>离线查看 · 只读</value></data>
+  <data name="Backup.Saved" xml:space="preserve"><value>已保存清单，可从备份目录重新打开。</value></data>
+  <data name="Backup.Unsaved" xml:space="preserve"><value>有未导出的更改，请保存清单。</value></data>
+  <data name="Backup.Invalid" xml:space="preserve"><value>无法读取备份。请检查文件格式、磁盘或目录链接。</value></data>
+  <data name="Backup.Disk" xml:space="preserve"><value>请使用有可用空间的本地磁盘或移动盘。</value></data>
+  <data name="Backup.ScanError" xml:space="preserve"><value>无法读取设备信息。请打开设备管理器核对。</value></data>
+  <data name="Backup.ExportConfirm" xml:space="preserve"><value>将使用系统 PnPUtil 导出驱动，可能需要管理员确认。每个选定包可能各提示一次。停止时会等待当前导出结束。清单含设备型号和硬件 ID。</value></data>
+  <data name="Backup.AppConfirm" xml:space="preserve"><value>清单将包含软件名称和版本。WinGet 可能访问已配置的软件源。是否继续？</value></data>
+  <data name="Backup.Working" xml:space="preserve"><value>正在处理，请稍候…</value></data>
+  <data name="Backup.Stopping" xml:space="preserve"><value>正在等待当前操作结束…</value></data>
+  <data name="Backup.Cancel" xml:space="preserve"><value>操作已停止，请核对已生成的文件。</value></data>
+  <data name="Backup.Error" xml:space="preserve"><value>操作未完成，请核对权限、磁盘空间及路径。</value></data>
+  <data name="Backup.Refresh" xml:space="preserve"><value>更换备份目录后需重新导出驱动，原目录保留。是否继续？</value></data>
+  <data name="Backup.Healthy" xml:space="preserve"><value>正常</value></data>
+  <data name="Backup.Disconnected" xml:space="preserve"><value>已断开</value></data>
+  <data name="Backup.UnknownDevice" xml:space="preserve"><value>读取失败</value></data>
+  <data name="Backup.MissingDriver" xml:space="preserve"><value>缺驱动</value></data>
+  <data name="Backup.Problem" xml:space="preserve"><value>其他异常</value></data>
+  <data name="Backup.Ethernet" xml:space="preserve"><value>有线网卡</value></data>
+  <data name="Backup.Wireless" xml:space="preserve"><value>无线网卡</value></data>
+  <data name="Backup.Network" xml:space="preserve"><value>网络设备</value></data>
+  <data name="Backup.Bluetooth" xml:space="preserve"><value>蓝牙</value></data>
+  <data name="Backup.Other" xml:space="preserve"><value>其他设备</value></data>
+  <data name="Backup.Code" xml:space="preserve"><value>代码</value></data>
+  <data name="Backup.Detected" xml:space="preserve"><value>共 {0} 台 · 缺驱动 {1} · 其他异常 {2} · 已断开 {3} · 无法读取 {4}</value></data>
+  <data name="Backup.None" xml:space="preserve"><value>请先扫描设备。</value></data>
+  <data name="Backup.DriverCount" xml:space="preserve"><value>{0} · 已核验 INF {1} · 网卡及蓝牙已匹配 {2}/{3} · 校验失败 {4}</value></data>
+  <data name="Backup.Good" xml:space="preserve"><value>INF 已核验</value></data>
+  <data name="Backup.Bad" xml:space="preserve"><value>读取或校验失败</value></data>
+  <data name="Backup.Missing" xml:space="preserve"><value>未备份</value></data>
+  <data name="Backup.NoOEM" xml:space="preserve"><value>无对应第三方包</value></data>
+  <data name="Backup.Unassigned" xml:space="preserve"><value>未关联设备</value></data>
+  <data name="Backup.ExportErrors" xml:space="preserve"><value>导出异常，请核对</value></data>
+  <data name="Backup.WingetMissing" xml:space="preserve"><value>WinGet 不可用或导出失败，已保留本机清单。</value></data>
+  <data name="Backup.Partial" xml:space="preserve"><value>部分软件信息未能读取。</value></data>
+  <data name="Backup.AppStats" xml:space="preserve"><value>WinGet 清单 {0} · 手动补装 {1}</value></data>
+  <data name="Backup.Manual" xml:space="preserve"><value>手动补装</value></data>
+  <data name="Backup.Portable" xml:space="preserve"><value>便携软件</value></data>
+  <data name="Backup.NoApps" xml:space="preserve"><value>尚未导出本机软件。</value></data>
+  <data name="Backup.Progress" xml:space="preserve"><value>已核对 {0} / 5</value></data>
+  <data name="Backup.NoResults" xml:space="preserve"><value>本页无匹配项</value></data>
+  <data name="Backup.Recheck" xml:space="preserve"><value>已重新读取清单并核验 INF。</value></data>
+  <data name="Ui.PortableRemove" xml:space="preserve"><value>移除便携软件提醒</value></data>
+  <data name="Ui.SetupPage" xml:space="preserve"><value>装机助手</value></data>
+  <data name="Ui.SetupIntro" xml:space="preserve"><value>检查驱动和运行库，管理软件组合与补装。</value></data>
+  <data name="Ui.D03" xml:space="preserve"><value>Windows Update 可选驱动</value></data>
+  <data name="Ui.D03Hint" xml:space="preserve"><value>设备异常和可选更新并不等同。请在 Windows 中自行选包，返回后将重新扫描设备。若未打开目标页，请在高级选项中选择可选更新。</value></data>
+  <data name="D03.Search" xml:space="preserve"><value>可选更新 可选驱动 高级选项 驱动更新 设备异常 网卡没驱动 缺驱动 扫描设备</value></data>
+  <data name="Ui.D04" xml:space="preserve"><value>按机型查找官方驱动</value></data>
+  <data name="Ui.D04Hint" xml:space="preserve"><value>优先查看整机厂商支持页。显卡和芯片驱动可在组件厂商官网查找。仅打开官网，不会自动提交型号或序列号。</value></data>
+  <data name="D04.Search" xml:space="preserve"><value>官方驱动 官网 品牌 型号 整机 厂商 显卡 双显卡 网卡没驱动 联想 戴尔 惠普 华硕 宏碁 微星 英特尔 英伟达</value></data>
+  <data name="Ui.A02" xml:space="preserve"><value>WinGet 软件补装</value></data>
+  <data name="Ui.A02Hint" xml:space="preserve"><value>选择 v0.4.0 起导出的 SetupKit-backup.json。导入仅在本地读取，检查时将访问已配置的软件源。已安装项自动跳过，不会自动同意协议或替换指定版本。</value></data>
+  <data name="A02.Search" xml:space="preserve"><value>软件补装 恢复软件 应用恢复 按需安装 批量安装 重装软件 重试 还原清单 软件还原 包管理</value></data>
+  <data name="Ui.OpenOptional" xml:space="preserve"><value>可选更新</value></data>
+  <data name="Ui.OpenAdvanced" xml:space="preserve"><value>高级选项</value></data>
+  <data name="Ui.DetectComputer" xml:space="preserve"><value>识别机型</value></data>
+  <data name="Ui.CopyModel" xml:space="preserve"><value>复制型号</value></data>
+  <data name="Ui.PcSupport" xml:space="preserve"><value>整机厂商官网</value></data>
+  <data name="Ui.LoadRestore" xml:space="preserve"><value>打开备份清单</value></data>
+  <data name="Ui.CheckRestore" xml:space="preserve"><value>检查软件</value></data>
+  <data name="Ui.InstallSelected" xml:space="preserve"><value>安装所选</value></data>
+  <data name="Ui.RetryRestore" xml:space="preserve"><value>重试</value></data>
+  <data name="Ui.ConfirmRestore" xml:space="preserve"><value>确认安装</value></data>
+  <data name="Ui.CloseRestore" xml:space="preserve"><value>取消</value></data>
+  <data name="Setup.Scanning" xml:space="preserve"><value>正在扫描设备…</value></data>
+  <data name="Setup.Detecting" xml:space="preserve"><value>正在识别品牌、型号及显卡…</value></data>
+  <data name="Setup.Loading" xml:space="preserve"><value>正在读取备份清单…</value></data>
+  <data name="Setup.Checking" xml:space="preserve"><value>正在检查软件和来源…</value></data>
+  <data name="Setup.Installing" xml:space="preserve"><value>正在安装并核对结果…</value></data>
+  <data name="Setup.Stopping" xml:space="preserve"><value>正在停止。当前安装及结果核对结束后，将跳过剩余项目。</value></data>
+  <data name="Setup.Stopped" xml:space="preserve"><value>已停止。未处理的项目可重新检查。</value></data>
+  <data name="Setup.Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Setup.UnknownBrand" xml:space="preserve"><value>未匹配整机官网。请复制型号，在设备品牌官网的支持或下载页面手动查找。</value></data>
+  <data name="Setup.Model" xml:space="preserve"><value>品牌和型号</value></data>
+  <data name="Setup.Graphics" xml:space="preserve"><value>显卡</value></data>
+  <data name="Setup.Copied" xml:space="preserve"><value>型号已复制。</value></data>
+  <data name="Setup.JumpFailed" xml:space="preserve"><value>无法打开，请在系统设置或浏览器中手动查找。</value></data>
+  <data name="Setup.DetectFailed" xml:space="preserve"><value>无法读取机型。请在「设置 → 系统 → 系统信息」中核对。</value></data>
+  <data name="Setup.ClipboardError" xml:space="preserve"><value>无法写入剪贴板，请重试。</value></data>
+  <data name="Setup.Baseline" xml:space="preserve"><value>备份中的设备 {0} 台，异常 {1} 台。当前状态请重新扫描。</value></data>
+  <data name="Setup.Loaded" xml:space="preserve"><value>{0}  ·  软件 {1} 项</value></data>
+  <data name="Setup.Empty" xml:space="preserve"><value>这份清单没有软件记录。请在「重装前检查」中导出软件清单。</value></data>
+  <data name="Setup.Pending" xml:space="preserve"><value>待检查</value></data>
+  <data name="Setup.Manual" xml:space="preserve"><value>手动补装</value></data>
+  <data name="Setup.Conflict" xml:space="preserve"><value>同一包指定多个版本，请手动核对</value></data>
+  <data name="Setup.Installed" xml:space="preserve"><value>已安装，跳过</value></data>
+  <data name="Setup.Ready" xml:space="preserve"><value>待安装</value></data>
+  <data name="Setup.Unmatched" xml:space="preserve"><value>无法匹配，请手动查找</value></data>
+  <data name="Setup.VersionMissing" xml:space="preserve"><value>指定版本不可用，已跳过</value></data>
+  <data name="Setup.MissingWinGet" xml:space="preserve"><value>未找到 WinGet，请检查应用安装程序和执行别名</value></data>
+  <data name="Setup.Offline" xml:space="preserve"><value>未联网，请连接网络后重新检查</value></data>
+  <data name="Setup.SourceError" xml:space="preserve"><value>软件源不可用，请检查来源</value></data>
+  <data name="Setup.Agreement" xml:space="preserve"><value>请在 WinGet 中自行核对协议后重试</value></data>
+  <data name="Setup.CheckFailed" xml:space="preserve"><value>检查失败，请核对网络与软件源</value></data>
+  <data name="Setup.Failed" xml:space="preserve"><value>安装失败</value></data>
+  <data name="Setup.Unverified" xml:space="preserve"><value>无法确认安装结果，请核对后重试</value></data>
+  <data name="Setup.Restored" xml:space="preserve"><value>已安装并核实</value></data>
+  <data name="Setup.Latest" xml:space="preserve"><value>未指定版本，使用最新可用版本</value></data>
+  <data name="Setup.Review" xml:space="preserve"><value>仅安装下列包。请核对包 ID、版本及软件源。安装程序可能请求管理员权限。</value></data>
+  <data name="Setup.Total" xml:space="preserve"><value>已安装 {0} · 待安装 {1} · 失败或待核对 {2} · 已选 {3}</value></data>
+  <data name="Setup.Checked" xml:space="preserve"><value>已检查。勾选需要的软件后再确认安装。</value></data>
+  <data name="Setup.Finished" xml:space="preserve"><value>已核对安装结果。失败或未确认的项目可单独重试。</value></data>
+  <data name="Setup.Invalid" xml:space="preserve"><value>无法读取此文件，请选择「重装前检查」导出的 SetupKit-backup.json。</value></data>
+  <data name="Setup.FailedOperation" xml:space="preserve"><value>操作失败，请检查本机权限和软件源。</value></data>
+  <data name="Ui.DriversPage" xml:space="preserve"><value>驱动恢复</value></data>
+  <data name="Ui.DriversIntro" xml:space="preserve"><value>先做好恢复准备，再对比驱动或检查离线网卡备份。</value></data>
+  <data name="Ui.B03" xml:space="preserve"><value>安装前恢复准备</value></data>
+  <data name="Ui.B03Hint" xml:space="preserve"><value>先单独备份个人文件。打开系统保护，选择系统盘，检查保护是否启用。需要时点击「配置」启用保护，再点「创建」手动建立还原点。还原点用于回退系统更改，不能在格式化后恢复旧系统。</value></data>
+  <data name="B03.Search" xml:space="preserve"><value>系统保护 还原点 创建还原点 恢复准备 备份个人文件 驱动安装</value></data>
+  <data name="Ui.D06" xml:space="preserve"><value>驱动对比与回退</value></data>
+  <data name="Ui.D06Hint" xml:space="preserve"><value>更新前保存记录，更新后或重启后再次对比。在设备管理器中打开设备的「属性 → 驱动程序 → 回退驱动程序」。若按钮不可用，请查找原厂旧版，保留当前驱动。</value></data>
+  <data name="D06.Search" xml:space="preserve"><value>驱动对比 驱动回退 回滚 旧版本 设备管理器 提供商 版本 问题代码 黑屏 断网 无声</value></data>
+  <data name="Ui.D05" xml:space="preserve"><value>离线恢复网卡驱动</value></data>
+  <data name="Ui.D05Hint" xml:space="preserve"><value>选择备份盘上的 SetupKit-backup.json。只检查匹配本机的 PCI 或 USB 网卡，核对架构、硬件 ID、INF、目录签名和兼容性。不会自动重启。</value></data>
+  <data name="D05.Search" xml:space="preserve"><value>U 盘 U盘 离线安装 离线网卡驱动 网卡没驱动 无线网卡 有线网卡 安装网卡 缺驱动 硬件匹配 签名 驱动还原 断网</value></data>
+  <data name="Ui.Protection" xml:space="preserve"><value>打开系统保护</value></data>
+  <data name="Ui.CaptureDrivers" xml:space="preserve"><value>保存更新前记录</value></data>
+  <data name="Ui.CompareDrivers" xml:space="preserve"><value>重新扫描并对比</value></data>
+  <data name="Ui.ChangedOnly" xml:space="preserve"><value>只看变化</value></data>
+  <data name="Ui.FindOEM" xml:space="preserve"><value>查找原厂驱动</value></data>
+  <data name="Ui.InspectDrivers" xml:space="preserve"><value>检查离线备份</value></data>
+  <data name="Ui.TrustDriver" xml:space="preserve"><value>我确认所选驱动来自可信备份，并已核对设备与恢复准备。</value></data>
+  <data name="Ui.SubmitDriver" xml:space="preserve"><value>安装所选驱动…</value></data>
+  <data name="Driver.Validation" xml:space="preserve"><value>当前仅核验备份。实际安装留待可还原的测试机验收。</value></data>
+  <data name="Driver.TestMode" xml:space="preserve"><value>测试机验证模式。仅在有恢复措施的授权设备上提交驱动。</value></data>
+  <data name="Driver.Blocked" xml:space="preserve"><value>请选择通过校验的网卡驱动，核对来源后单独确认。</value></data>
+  <data name="Driver.Changed" xml:space="preserve"><value>文件、设备或签名发生变化。请重新检查备份。</value></data>
+  <data name="Driver.Before" xml:space="preserve"><value>更新前</value></data>
+  <data name="Driver.After" xml:space="preserve"><value>复查</value></data>
+  <data name="Driver.Provider" xml:space="preserve"><value>提供商</value></data>
+  <data name="Driver.Version" xml:space="preserve"><value>版本</value></data>
+  <data name="Driver.Missing" xml:space="preserve"><value>未检测到</value></data>
+  <data name="Driver.Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Driver.Captured" xml:space="preserve"><value>已保存 {0} 台设备的记录 · {1}</value></data>
+  <data name="Driver.Compared" xml:space="preserve"><value>{0} 台设备有变化 · {1} → {2}</value></data>
+  <data name="Driver.Replace" xml:space="preserve"><value>保存后将替换上一次本机对比记录。是否继续？</value></data>
+  <data name="Driver.Working" xml:space="preserve"><value>正在读取设备与驱动信息…</value></data>
+  <data name="Driver.Inspecting" xml:space="preserve"><value>正在匹配硬件并核验网卡驱动…</value></data>
+  <data name="Driver.Installing" xml:space="preserve"><value>正在重新核验、提交驱动并复查，请等待系统完成。</value></data>
+  <data name="Driver.Canceled" xml:space="preserve"><value>已停止检查。</value></data>
+  <data name="Driver.Error" xml:space="preserve"><value>无法完成操作，请核对备份文件、磁盘、权限和设备状态。</value></data>
+  <data name="Driver.Corrupt" xml:space="preserve"><value>上次本机对比记录无法读取，请重新保存。</value></data>
+  <data name="Driver.NotFound" xml:space="preserve"><value>清单中没有关联到 PCI 或 USB 网卡的第三方驱动。请检查备份或查找原厂驱动。</value></data>
+  <data name="Driver.Checked" xml:space="preserve"><value>通过 {0} 项，共 {1} 项 · 备份架构 {2} · 本机 {3}</value></data>
+  <data name="Driver.Signatory" xml:space="preserve"><value>签名者</value></data>
+  <data name="Driver.None" xml:space="preserve"><value>校验通过</value></data>
+  <data name="Driver.Hardware" xml:space="preserve"><value>硬件 ID 不匹配或设备未连接</value></data>
+  <data name="Driver.Architecture" xml:space="preserve"><value>备份架构与本机不符</value></data>
+  <data name="Driver.Class" xml:space="preserve"><value>不是允许的网卡设备或 INF 类型</value></data>
+  <data name="Driver.Integrity" xml:space="preserve"><value>INF 缺失、路径不安全或哈希不一致</value></data>
+  <data name="Driver.Signature" xml:space="preserve"><value>驱动目录签名缺失或无法验证</value></data>
+  <data name="Driver.Incompatible" xml:space="preserve"><value>Windows 未找到适用于该设备的兼容驱动</value></data>
+  <data name="Driver.Unreadable" xml:space="preserve"><value>无法检查设备或驱动文件</value></data>
+  <data name="Driver.Review" xml:space="preserve"><value>确认只提交下列 INF？Windows 会按排名选择驱动，可能影响所有匹配设备并暂时断网。程序会保存新的更新前记录并请求管理员权限，不强制覆盖或自动重启。</value></data>
+  <data name="Driver.Pending" xml:space="preserve"><value>提交结果未知，请重新扫描</value></data>
+  <data name="Driver.Staged" xml:space="preserve"><value>已暂存，尚未确认绑定设备</value></data>
+  <data name="Driver.Active" xml:space="preserve"><value>已启用。请另行检查网络连接</value></data>
+  <data name="Driver.Restart" xml:space="preserve"><value>待重启。请自行重启后再次对比</value></data>
+  <data name="Driver.NotAdopted" xml:space="preserve"><value>未采用。Windows 未选择此驱动</value></data>
+  <data name="Driver.Failed" xml:space="preserve"><value>安装失败，请检查权限和驱动包</value></data>
+  <data name="Driver.Cancelled" xml:space="preserve"><value>已取消管理员授权，未执行安装</value></data>
+  <data name="Driver.Unconfirmed" xml:space="preserve"><value>未能确认结果，请重新扫描并对比</value></data>
+  <data name="Ui.PrivacyPage" xml:space="preserve"><value>隐私与剪贴板</value></data>
+  <data name="Ui.GuideGoal" xml:space="preserve"><value>清单目标</value></data>
+  <data name="Ui.GuideExplain" xml:space="preserve"><value>仅记录目标。请在 Windows 中设置后手动确认。</value></data>
+  <data name="Ui.GuideBackground" xml:space="preserve"><value>当前锁屏背景</value></data>
+  <data name="Ui.GuideTime" xml:space="preserve"><value>时段（HH:mm）</value></data>
+  <data name="Ui.GuideFrom" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Ui.GuideTo" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Ui.GuideSave" xml:space="preserve"><value>记录时段</value></data>
+  <data name="Ui.GuideInvalid" xml:space="preserve"><value>请输入两个不同的有效时间，例如 22:00 和 07:00。</value></data>
+  <data name="Ui.GuidePending" xml:space="preserve"><value>待手动确认</value></data>
+  <data name="Guide.Review" xml:space="preserve"><value>仅提醒</value></data>
+  <data name="Guide.Unknown" xml:space="preserve"><value>尚未核对</value></data>
+  <data name="Guide.Hide" xml:space="preserve"><value>隐藏</value></data>
+  <data name="Guide.Icon" xml:space="preserve"><value>仅搜索图标</value></data>
+  <data name="Guide.Label" xml:space="preserve"><value>搜索图标和标签</value></data>
+  <data name="Guide.Box" xml:space="preserve"><value>搜索框</value></data>
+  <data name="Guide.Left" xml:space="preserve"><value>靠左</value></data>
+  <data name="Guide.Center" xml:space="preserve"><value>居中</value></data>
+  <data name="Guide.Spotlight" xml:space="preserve"><value>Windows 聚焦</value></data>
+  <data name="Guide.Picture" xml:space="preserve"><value>图片</value></data>
+  <data name="Guide.Slideshow" xml:space="preserve"><value>幻灯片放映</value></data>
+  <data name="Guide.NoCards" xml:space="preserve"><value>不显示</value></data>
+  <data name="Guide.PickCards" xml:space="preserve"><value>选择要显示的内容</value></data>
+  <data name="Guide.ThisPC" xml:space="preserve"><value>此电脑</value></data>
+  <data name="Guide.Home" xml:space="preserve"><value>主页</value></data>
+  <data name="Guide.ManualSync" xml:space="preserve"><value>手动同步文本</value></data>
+  <data name="Guide.AutoSync" xml:space="preserve"><value>自动同步文本</value></data>
+  <data name="Guide.HiddenPage" xml:space="preserve"><value>组织策略已隐藏此设置页，请联系管理员。</value></data>
+  <data name="Guide.NoHistory" xml:space="preserve"><value>设备策略限制了剪贴板历史，相关选项可能不可用。请联系管理员。</value></data>
+  <data name="Guide.NoSync" xml:space="preserve"><value>设备策略已禁用跨设备剪贴板。请联系管理员。</value></data>
+  <data name="Guide.LockPolicy" xml:space="preserve"><value>学校或单位可能已指定锁屏背景，受管理的选项会变灰。</value></data>
+  <data name="Guide.TipsUnknown" xml:space="preserve"><value>请先在上方选择系统中看到的背景类型，查看对应提示。此选择不修改背景。</value></data>
+  <data name="Guide.TipsSpotlight" xml:space="preserve"><value>聚焦自带图片和推荐，可能没有提示开关。如需减少推荐，可另行考虑图片背景。</value></data>
+  <data name="Guide.TipsPicture" xml:space="preserve"><value>在图片下方检查「在锁屏界面上获取花絮、提示、技巧等」。未显示时可能受组织策略或系统版本限制。</value></data>
+  <data name="Guide.TipsSlides" xml:space="preserve"><value>展开幻灯片设置，检查是否显示花絮与提示。部分版本没有此开关，请保留原有图片目录。</value></data>
+  <data name="Guide.WidgetsNew" xml:space="preserve"><value>查找「小组件」，可按需移除卡片或关闭显示。若系统尚未提供新版控件，请改查「锁屏界面状态」。</value></data>
+  <data name="Guide.WidgetsOld" xml:space="preserve"><value>查找「锁屏界面状态」，选择「无」或需要的内容。较早版本可能只能选择单个应用。</value></data>
+  <data name="Guide.Build" xml:space="preserve"><value>Windows 11 内部版本 {0}　·　{1}</value></data>
+  <data name="Guide.QuickAccess" xml:space="preserve"><value>此版本可能把「主页」称为「快速访问」。</value></data>
+  <data name="Guide.FocusAssist" xml:space="preserve"><value>此版本使用「专注助手」。请在「系统 → 专注助手」中核对自动规则或优先列表。</value></data>
+  <data name="Guide.LaunchError" xml:space="preserve"><value>未能打开设置。请按详情中的路径手动检查，系统版本或组织策略可能限制此入口。</value></data>
+  <data name="Guide.PolicyHint" xml:space="preserve"><value>此设置由组织管理</value></data>
+  <data name="Guide.Goal" xml:space="preserve"><value>目标 · {0}</value></data>
+  <data name="taskbar.search.Title" xml:space="preserve"><value>任务栏搜索框样式</value></data>
+  <data name="taskbar.search.Hint" xml:space="preserve"><value>选择隐藏、仅图标、图标和标签或完整搜索框。</value></data>
+  <data name="taskbar.search.Keywords" xml:space="preserve"><value>任务栏偏好 搜索框 放大镜 搜索按钮 隐藏搜索 搜索图标</value></data>
+  <data name="taskbar.search.Steps" xml:space="preserve"><value>个性化 → 任务栏 → 任务栏项 → 搜索。只调整搜索样式。隐藏后仍可按 Win + S 搜索。版本或策略可能限制样式。</value></data>
+  <data name="taskbar.taskView.Title" xml:space="preserve"><value>任务栏任务视图</value></data>
+  <data name="taskbar.taskView.Hint" xml:space="preserve"><value>显示或隐藏任务视图按钮，保留虚拟桌面。</value></data>
+  <data name="taskbar.taskView.Keywords" xml:space="preserve"><value>任务栏偏好 任务视图 虚拟桌面 多桌面 Win+Tab</value></data>
+  <data name="taskbar.taskView.Steps" xml:space="preserve"><value>个性化 → 任务栏 → 任务栏项。只切换「任务视图」。若组织策略锁定了按钮，仍可尝试用 Win + Tab 切换桌面。</value></data>
+  <data name="taskbar.alignment.Title" xml:space="preserve"><value>任务栏对齐方式</value></data>
+  <data name="taskbar.alignment.Hint" xml:space="preserve"><value>将开始按钮和应用图标靠左或居中。</value></data>
+  <data name="taskbar.alignment.Keywords" xml:space="preserve"><value>任务栏偏好 开始菜单 左对齐 靠左 居中</value></data>
+  <data name="taskbar.alignment.Steps" xml:space="preserve"><value>个性化 → 任务栏 → 任务栏行为 → 任务栏对齐方式。选择靠左或居中，其他行为保持原样。若控件不可用，请核对组织策略。</value></data>
+  <data name="taskbar.autoHide.Title" xml:space="preserve"><value>自动隐藏任务栏</value></data>
+  <data name="taskbar.autoHide.Hint" xml:space="preserve"><value>按需释放屏幕空间，将指针移到屏幕边缘可再次显示。</value></data>
+  <data name="taskbar.autoHide.Keywords" xml:space="preserve"><value>任务栏偏好 任务栏自动隐藏 自动收起 底栏 常驻</value></data>
+  <data name="taskbar.autoHide.Steps" xml:space="preserve"><value>个性化 → 任务栏 → 任务栏行为。切换「自动隐藏任务栏」，移开鼠标再移回屏幕边缘验证。选项变灰时请检查组织策略。</value></data>
+  <data name="dnd.games.Title" xml:space="preserve"><value>游戏时自动勿扰</value></data>
+  <data name="dnd.games.Hint" xml:space="preserve"><value>玩游戏时减少通知横幅，保留重要提醒。</value></data>
+  <data name="dnd.games.Keywords" xml:space="preserve"><value>自动勿扰 游戏勿扰 游戏免打扰 游戏时 免打扰模式 专注助手 勿扰模式 请勿打扰</value></data>
+  <data name="dnd.games.Steps" xml:space="preserve"><value>系统 → 通知 → 自动开启勿扰模式。只切换「玩游戏时」，保留全屏和时间规则、优先通知及声音设置。若缺少规则，请先展开自动勿扰，部分版本或组织策略可能限制选项。</value></data>
+  <data name="dnd.fullScreen.Title" xml:space="preserve"><value>全屏时自动勿扰</value></data>
+  <data name="dnd.fullScreen.Hint" xml:space="preserve"><value>播放视频或全屏演示时减少弹窗。</value></data>
+  <data name="dnd.fullScreen.Keywords" xml:space="preserve"><value>自动勿扰 全屏勿扰 全屏应用 演示模式 看视频 免打扰 专注助手 勿扰模式 请勿打扰</value></data>
+  <data name="dnd.fullScreen.Steps" xml:space="preserve"><value>系统 → 通知 → 自动开启勿扰模式。只切换「以全屏模式使用应用时」。游戏和投屏规则独立，保留优先通知。若缺少规则，请先展开自动勿扰，部分版本或组织策略可能限制选项。</value></data>
+  <data name="dnd.schedule.Title" xml:space="preserve"><value>定时自动勿扰</value></data>
+  <data name="dnd.schedule.Hint" xml:space="preserve"><value>可记录跨午夜时段。保存时段会把清单目标设为开启。</value></data>
+  <data name="dnd.schedule.Keywords" xml:space="preserve"><value>自动勿扰 定时勿扰 时间段 指定时段 夜间免打扰 计划 专注助手 勿扰模式 请勿打扰</value></data>
+  <data name="dnd.schedule.Steps" xml:space="preserve"><value>系统 → 通知 → 自动开启勿扰模式。展开「在这些时间段内」，设置开始、结束和重复日期。可跨午夜。其他触发条件与优先通知单独保留。若缺少规则，请先展开自动勿扰，部分版本或组织策略可能限制选项。</value></data>
+  <data name="dnd.priority.Title" xml:space="preserve"><value>勿扰模式的优先通知</value></data>
+  <data name="dnd.priority.Hint" xml:space="preserve"><value>核对允许打断勿扰模式的来电、提醒和应用。</value></data>
+  <data name="dnd.priority.Keywords" xml:space="preserve"><value>自动勿扰 优先通知 重要联系人 应用例外 免打扰 白名单 专注助手 勿扰模式 请勿打扰</value></data>
+  <data name="dnd.priority.Steps" xml:space="preserve"><value>系统 → 通知 → 设置优先通知。检查需要保留的来电、提醒和应用，勿清空原有例外。联系人选项若未显示，请在通信应用内核对。无需关闭系统声音。</value></data>
+  <data name="lock.background.Title" xml:space="preserve"><value>锁屏背景</value></data>
+  <data name="lock.background.Hint" xml:space="preserve"><value>核对 Windows 聚焦、图片或幻灯片放映。</value></data>
+  <data name="lock.background.Keywords" xml:space="preserve"><value>锁屏内容 锁屏壁纸 锁屏界面 背景图片 聚焦 幻灯片</value></data>
+  <data name="lock.background.Steps" xml:space="preserve"><value>个性化 → 锁屏界面 → 个性化锁屏界面。核对背景类型，按 Win + L 查看效果。保留锁屏和登录验证。</value></data>
+  <data name="lock.tips.Title" xml:space="preserve"><value>锁屏提示与推荐</value></data>
+  <data name="lock.tips.Hint" xml:space="preserve"><value>根据正在使用的背景检查花絮、技巧和推荐内容。</value></data>
+  <data name="lock.tips.Keywords" xml:space="preserve"><value>锁屏内容 锁屏推荐 锁屏广告 锁屏资讯 花絮 提示 技巧 聚焦</value></data>
+  <data name="lock.tips.Steps" xml:space="preserve"><value>个性化 → 锁屏界面。查看当前背景并按下方说明检查提示选项。无需更改登录方式或登录保护。</value></data>
+  <data name="lock.status.Title" xml:space="preserve"><value>锁屏状态卡片</value></data>
+  <data name="lock.status.Hint" xml:space="preserve"><value>检查天气、资讯和其他锁屏卡片的显示。</value></data>
+  <data name="lock.status.Keywords" xml:space="preserve"><value>锁屏内容 锁屏状态 锁屏卡片 天气和更多内容 锁屏小组件</value></data>
+  <data name="lock.status.Steps" xml:space="preserve"><value>个性化 → 锁屏界面。只管理锁屏显示的内容。较早版本或受管理的设备可能没有独立卡片开关。保留登录保护。</value></data>
+  <data name="explorer.start.Title" xml:space="preserve"><value>资源管理器默认位置</value></data>
+  <data name="explorer.start.Hint" xml:space="preserve"><value>按 Win + E 打开「此电脑」或「主页」。</value></data>
+  <data name="explorer.start.Keywords" xml:space="preserve"><value>资源管理器默认打开位置 默认目录 默认首页 我的电脑 快速访问 默认磁盘 Win+E</value></data>
+  <data name="explorer.start.Steps" xml:space="preserve"><value>文件资源管理器选项 → 常规 → 打开文件资源管理器时打开。选择目标并应用，再按 Win + E 新开窗口验证。无需取消固定或清除历史记录。</value></data>
+  <data name="explorer.recent.Title" xml:space="preserve"><value>资源管理器最近文件</value></data>
+  <data name="explorer.recent.Hint" xml:space="preserve"><value>单独检查主页上是否显示最近使用的文件。</value></data>
+  <data name="explorer.recent.Keywords" xml:space="preserve"><value>资源管理器隐私 最近文件 最近使用的文件 快速访问 最近项目</value></data>
+  <data name="explorer.recent.Steps" xml:space="preserve"><value>文件资源管理器选项 → 常规 → 隐私。只核对「显示最近使用的文件」。不点击「清除」，保留固定目录和常用文件夹设置。若不可选，检查开始菜单的最近项目开关或组织策略。</value></data>
+  <data name="clipboard.history.Title" xml:space="preserve"><value>剪贴板历史记录</value></data>
+  <data name="clipboard.history.Hint" xml:space="preserve"><value>使用 Win + V 查看本机历史，跨设备同步单独管理。</value></data>
+  <data name="clipboard.history.Keywords" xml:space="preserve"><value>剪贴板历史 剪切板 粘贴板 复制粘贴 本机历史 Win+V 剪贴板历史与同步</value></data>
+  <data name="clipboard.history.Steps" xml:space="preserve"><value>系统 → 剪贴板。只核对「剪贴板历史记录」，按 Win + V 验证。本地历史无需开启跨设备同步。工具不会读取、清空或上传剪贴板内容。</value></data>
+  <data name="clipboard.sync.Title" xml:space="preserve"><value>剪贴板跨设备同步</value></data>
+  <data name="clipboard.sync.Hint" xml:space="preserve"><value>决定是否同步复制的文本，以及自动或手动同步。</value></data>
+  <data name="clipboard.sync.Keywords" xml:space="preserve"><value>云剪贴板 剪贴板同步 跨设备同步 剪切板 云同步 自动同步 手动同步 剪贴板历史与同步</value></data>
+  <data name="clipboard.sync.Steps" xml:space="preserve"><value>系统 → 剪贴板 → 跨设备同步。仅需本机历史时保持同步关闭。同步可能将文本传到云端。使用同步需在设备上登录同一受支持的账户，未登录或受管理时选项可能不可用。本工具不读取剪贴板。</value></data>
+  <data name="privacy.camera.Title" xml:space="preserve"><value>相机应用权限</value></data>
+  <data name="privacy.camera.Hint" xml:space="preserve"><value>检查摄像头授权，保留视频会议所需的访问权限。</value></data>
+  <data name="privacy.camera.Keywords" xml:space="preserve"><value>应用权限检查 隐私 摄像头权限 摄像头授权 相机权限 视频会议 桌面程序 应用授权</value></data>
+  <data name="privacy.camera.Steps" xml:space="preserve"><value>隐私和安全性 → 相机。检查设备的相机访问权限、应用访问总开关和各应用开关。传统桌面程序通常共用一个开关，不能逐个控制。保留会议应用所需授权。灰色控件可能由管理员管理。</value></data>
+  <data name="privacy.microphone.Title" xml:space="preserve"><value>麦克风应用权限</value></data>
+  <data name="privacy.microphone.Hint" xml:space="preserve"><value>为录音、会议和语音聊天保留必要授权。</value></data>
+  <data name="privacy.microphone.Keywords" xml:space="preserve"><value>应用权限检查 隐私 麦克风权限 麦克风授权 话筒 录音 语音聊天 桌面程序 应用授权</value></data>
+  <data name="privacy.microphone.Steps" xml:space="preserve"><value>隐私和安全性 → 麦克风。依次检查设备访问、允许应用访问，以及会议或录音应用的权限。桌面程序通常共用访问开关。无法单独管理时检查程序内设置。灰色控件可能受组织策略限制。</value></data>
+  <data name="privacy.location.Title" xml:space="preserve"><value>位置应用权限</value></data>
+  <data name="privacy.location.Hint" xml:space="preserve"><value>按需检查定位服务和应用权限，保留地图等必要功能。</value></data>
+  <data name="privacy.location.Keywords" xml:space="preserve"><value>应用权限检查 隐私 位置权限 位置授权 定位服务 地理位置 桌面程序 应用授权</value></data>
+  <data name="privacy.location.Steps" xml:space="preserve"><value>隐私和安全性 → 位置。分别检查设备定位服务、应用访问与单个应用权限。部分桌面程序无法在此单独限制，请核对程序自己的设置。保留依赖定位的应用授权。灰色控件可能受组织策略限制。</value></data>
+  <data name="Ui.A03" xml:space="preserve"><value>软件组合</value></data>
+  <data name="Ui.A03Hint" xml:space="preserve"><value>从备份勾选软件，或手动添加 WinGet 包。保存为游戏、办公或开发清单，下方可比较多套清单。</value></data>
+  <data name="A03.Search" xml:space="preserve"><value>A03 多套软件清单 多清单管理 软件包清单 游戏软件 办公软件 开发工具 组合安装 差异比较 合并清单 重复安装 去重 版本冲突 来源 包 ID</value></data>
+  <data name="Ui.ListSlot" xml:space="preserve"><value>保存位置</value></data>
+  <data name="Ui.ListGaming" xml:space="preserve"><value>游戏</value></data>
+  <data name="Ui.ListOffice" xml:space="preserve"><value>办公</value></data>
+  <data name="Ui.ListDevelopment" xml:space="preserve"><value>开发</value></data>
+  <data name="Ui.ListEdit" xml:space="preserve"><value>载入草稿</value></data>
+  <data name="Ui.ListBackup" xml:space="preserve"><value>从备份挑选</value></data>
+  <data name="Ui.ListImport" xml:space="preserve"><value>导入组合</value></data>
+  <data name="Ui.ListExport" xml:space="preserve"><value>导出已保存组合</value></data>
+  <data name="Ui.ListAdd" xml:space="preserve"><value>手动添加 WinGet 包</value></data>
+  <data name="Ui.ListId" xml:space="preserve"><value>包 ID</value></data>
+  <data name="Ui.ListSource" xml:space="preserve"><value>来源</value></data>
+  <data name="Ui.ListVersion" xml:space="preserve"><value>版本（可选）</value></data>
+  <data name="Ui.ListAppend" xml:space="preserve"><value>添加</value></data>
+  <data name="Ui.ListSave" xml:space="preserve"><value>保存勾选项至「{0}」</value></data>
+  <data name="Ui.ListClear" xml:space="preserve"><value>取消全选</value></data>
+  <data name="Ui.ListReset" xml:space="preserve"><value>清空草稿</value></data>
+  <data name="Ui.ListCompare" xml:space="preserve"><value>选择清单并比较差异</value></data>
+  <data name="Ui.ListPrepare" xml:space="preserve"><value>转到补装预览</value></data>
+  <data name="Ui.ListNoInstall" xml:space="preserve"><value>替换当前补装预览，仍需检查和确认。</value></data>
+  <data name="Lists.Latest" xml:space="preserve"><value>最新可用版本</value></data>
+  <data name="Lists.Resolve" xml:space="preserve"><value>请先处理所有版本冲突。</value></data>
+  <data name="Lists.Empty" xml:space="preserve"><value>勾选已保存的清单，可查看来源、包 ID 及所属组合。</value></data>
+  <data name="Lists.Counts" xml:space="preserve"><value>共 {0} 个包，{1} 个共用，{2} 个独有，{3} 个版本待选择。</value></data>
+  <data name="Lists.Saved" xml:space="preserve"><value>已保存。可以调整勾选项，再保存到其他组合。</value></data>
+  <data name="Lists.Draft" xml:space="preserve"><value>草稿尚未保存。请核对勾选项和上方的目标组合。</value></data>
+  <data name="Lists.Skipped" xml:space="preserve"><value>已跳过 {0} 条便携软件、手动补装或无效记录。请核对草稿后保存。</value></data>
+  <data name="Lists.Select" xml:space="preserve"><value>请至少勾选一个软件包。</value></data>
+  <data name="Lists.BadPackage" xml:space="preserve"><value>请核对包 ID、来源及版本，只填写对应值。</value></data>
+  <data name="Lists.Invalid" xml:space="preserve"><value>文件不可用。请核对清单格式、字段和软件包信息。</value></data>
+  <data name="Lists.Replace" xml:space="preserve"><value>要用当前勾选项替换已保存的「{0}」组合吗？</value></data>
+  <data name="Lists.SaveFailed" xml:space="preserve"><value>未能保存，请检查写入权限和内容。每套清单最多 2,000 条，文件上限 4 MB。</value></data>
+  <data name="Lists.Exported" xml:space="preserve"><value>已导出选中的已保存组合。</value></data>
+  <data name="Lists.MergeFailed" xml:space="preserve"><value>无法合并。请核对冲突及包数量，合并后最多 2,000 个包。</value></data>
+  <data name="Setup.Merged" xml:space="preserve"><value>已载入去重后的软件组合。点击「检查软件」查询软件源，再选择要安装的软件。</value></data>
+  <data name="Ui.A04" xml:space="preserve"><value>VC++ 运行库助手</value></data>
+  <data name="Ui.A04Hint" xml:space="preserve"><value>选择应用架构或读取 EXE 文件头，再检查本机 Visual C++ v14 运行库。不会运行所选文件。</value></data>
+  <data name="A04.Search" xml:space="preserve"><value>A04 VC++运行库 VC运行库 C++运行时 依赖 缺少 DLL 架构 32位 64位 微软官方下载 修复 闪退</value></data>
+  <data name="Ui.VcArch" xml:space="preserve"><value>应用架构未知</value></data>
+  <data name="Ui.VcChoose" xml:space="preserve"><value>选择应用 EXE</value></data>
+  <data name="Ui.VcScan" xml:space="preserve"><value>检查运行库</value></data>
+  <data name="Ui.VcDownload86" xml:space="preserve"><value>微软下载 x86 ↗</value></data>
+  <data name="Ui.VcDownload64" xml:space="preserve"><value>微软下载 x64 ↗</value></data>
+  <data name="Ui.VcHelp" xml:space="preserve"><value>微软版本说明与旧版入口 ↗</value></data>
+  <data name="Ui.VcHelpHint" xml:space="preserve"><value>检测结果仅说明本机 v14 注册情况。请对照应用要求和完整报错核对版本，保留并行安装的旧版。不要单独下载 DLL。下载后请自行确认安装，再重新检查。</value></data>
+  <data name="Vc.Pending" xml:space="preserve"><value>尚未检查</value></data>
+  <data name="Vc.Detected" xml:space="preserve"><value>已检测到</value></data>
+  <data name="Vc.NotDetected" xml:space="preserve"><value>未检测到 v14</value></data>
+  <data name="Vc.Unknown" xml:space="preserve"><value>无法确认，请核对已安装的应用</value></data>
+  <data name="Vc.UnknownHint" xml:space="preserve"><value>请按应用架构选择。仅知道系统位数或遇到 AnyCPU 等情况时，请先核对发行方说明。</value></data>
+  <data name="Vc.X86Hint" xml:space="preserve"><value>32 位应用请核对 x86 运行库，即使系统为 64 位。</value></data>
+  <data name="Vc.X64Hint" xml:space="preserve"><value>64 位 x64 应用请核对 x64 运行库。</value></data>
+  <data name="Vc.Unreadable" xml:space="preserve"><value>无法读取文件，请重新选择或手动指定架构。</value></data>
+  <data name="gaming.gpu.Title" xml:space="preserve"><value>应用显卡偏好</value></data>
+  <data name="gaming.gpu.Hint" xml:space="preserve"><value>检查显卡和程序路径，按应用记录图形偏好。</value></data>
+  <data name="gaming.gpu.Keywords" xml:space="preserve"><value>G01 应用显卡偏好 双显卡 独显 核显 集显 显卡切换 高性能显卡 节能 游戏路径 程序路径 显卡选择</value></data>
+  <data name="gaming.gpu.Steps" xml:space="preserve"><value>系统 → 屏幕 → 显示卡（图形）。重装后请重新选择游戏主程序，核对路径，避免误选启动器。在应用列表中添加或选择同一程序，打开「选项」。保存后重启游戏，在任务管理器中核对 GPU 引擎。恢复时选择「让 Windows 决定」。</value></data>
+  <data name="gaming.windowed.Title" xml:space="preserve"><value>窗口化游戏优化</value></data>
+  <data name="gaming.windowed.Hint" xml:space="preserve"><value>检查 DirectX 10/11 窗口与无边框模式，记录单个游戏的例外。</value></data>
+  <data name="gaming.windowed.Keywords" xml:space="preserve"><value>G02 窗口化游戏优化 无边框窗口 单游戏例外 窗口模式 输入延迟 自动 HDR 帧率 闪烁 还原体验</value></data>
+  <data name="gaming.windowed.Steps" xml:space="preserve"><value>系统 → 屏幕 → 显示卡（图形）。先记录原值，再调整默认图形设置中的「窗口化游戏优化」。单个游戏异常时，在该应用的选项里关闭此优化并重启游戏。用相同场景比较延迟和画面，效果因游戏而异。恢复时改回原开关和例外，再重启游戏。自动 HDR 可能联动开启此项。</value></data>
+  <data name="display.rememberWindows.Title" xml:space="preserve"><value>按显示器连接记忆窗口位置</value></data>
+  <data name="display.rememberWindows.Hint" xml:space="preserve"><value>接回外接屏或扩展坞后检查窗口是否回到原位。</value></data>
+  <data name="display.rememberWindows.Keywords" xml:space="preserve"><value>G03 多屏窗口位置 多显示器 双屏 扩展坞 外接显示器 记住窗口位置 窗口布局 重连</value></data>
+  <data name="display.rememberWindows.Steps" xml:space="preserve"><value>系统 → 屏幕 → 多显示器。单独检查「根据显示器连接记住窗口位置」。在扩展模式将窗口拖到外接屏。先保存工作并安全弹出扩展坞上的存储设备，断开再接回同一显示器，观察窗口是否归位后再确认。</value></data>
+  <data name="display.minimizeWindows.Title" xml:space="preserve"><value>断开显示器时最小化窗口</value></data>
+  <data name="display.minimizeWindows.Hint" xml:space="preserve"><value>单独检查拔掉外接屏时窗口的处理方式。</value></data>
+  <data name="display.minimizeWindows.Keywords" xml:space="preserve"><value>G03 多屏窗口位置 多显示器 外接显示器 扩展坞 断开时最小化 双屏 拔插</value></data>
+  <data name="display.minimizeWindows.Steps" xml:space="preserve"><value>系统 → 屏幕 → 多显示器。检查「断开显示器连接时最小化窗口」，保留窗口记忆选项。将测试窗口移到外接屏，保存工作并安全弹出扩展坞存储设备。拔下显示器或扩展坞检查窗口，再接回验证。</value></data>
+  <data name="Guide.OldGraphics" xml:space="preserve"><value>此版本可能没有窗口化游戏优化开关。请检查系统版本和显卡驱动支持。</value></data>
+  <data name="Game.Screens" xml:space="preserve"><value>当前检测到 {0} 台可见显示器。拔插后按 F5 刷新。</value></data>
+  <data name="Game.OneScreen" xml:space="preserve"><value>当前只有一个可见桌面。请接入外接屏，按 Win + P 选择「扩展」，再按 F5 检查。</value></data>
+  <data name="Game.NoScreenInfo" xml:space="preserve"><value>无法确认显示器数量，请在 Windows 中检查连接和扩展模式。</value></data>
+  <data name="Game.GpuEditor" xml:space="preserve"><value>检查显卡与应用路径</value></data>
+  <data name="Game.WindowedEditor" xml:space="preserve"><value>记录单游戏例外与体验</value></data>
+  <data name="Ui.GameLocal" xml:space="preserve"><value>仅在本机保存路径与记录。请在 Windows 中设置后返回清单确认。</value></data>
+  <data name="Ui.GameHint" xml:space="preserve"><value>选择已有记录或浏览到实际的游戏 EXE。工具不会启动程序。</value></data>
+  <data name="Ui.GameSave" xml:space="preserve"><value>保存记录</value></data>
+  <data name="Ui.GameBrowse" xml:space="preserve"><value>选择程序</value></data>
+  <data name="Ui.GameRelink" xml:space="preserve"><value>重新定位此程序</value></data>
+  <data name="Ui.GamePreference" xml:space="preserve"><value>显卡目标</value></data>
+  <data name="Ui.GpuSystem" xml:space="preserve"><value>让 Windows 决定</value></data>
+  <data name="Ui.GpuSaving" xml:space="preserve"><value>节能</value></data>
+  <data name="Ui.GpuPerformance" xml:space="preserve"><value>高性能</value></data>
+  <data name="Ui.GameException" xml:space="preserve"><value>此游戏的窗口化优化目标</value></data>
+  <data name="Ui.GameDefault" xml:space="preserve"><value>跟随系统默认设置</value></data>
+  <data name="Ui.GameExclude" xml:space="preserve"><value>仅为该游戏关闭优化</value></data>
+  <data name="Ui.GameBefore" xml:space="preserve"><value>调整前 · 原开关、延迟和画面</value></data>
+  <data name="Ui.GameAfter" xml:space="preserve"><value>调整后 · 重启游戏并比较相同场景</value></data>
+  <data name="Game.Multiple" xml:space="preserve"><value>检测到 {0} 个可用的 PCI 显卡设备。可为游戏选择高性能，或为轻量应用选择节能。请以系统列出的显卡名称为准。</value></data>
+  <data name="Game.Single" xml:space="preserve"><value>只检测到一个可用的 PCI 显卡设备。可跳过显卡选择。若预期有多块显卡，请检查设备和驱动。</value></data>
+  <data name="Game.Unknown" xml:space="preserve"><value>未能确认可用的显卡数量。请在设备管理器中核对显示适配器及驱动。</value></data>
+  <data name="Game.Missing" xml:space="preserve"><value>路径无效或程序已移动，请重新选择本机 EXE。</value></data>
+  <data name="Game.ReadFailed" xml:space="preserve"><value>无法读取本机游戏记录，请检查 games.json。</value></data>
+  <data name="Game.SaveFailed" xml:space="preserve"><value>保存失败。请检查程序路径、重复记录和目录权限。</value></data>
+  <data name="Ui.PickVersion" xml:space="preserve"><value>请选择版本</value></data>
+  <data name="Ui.DiagnosticsPage" xml:space="preserve"><value>系统诊断</value></data>
+  <data name="Ui.DiagnosticsIntro" xml:space="preserve"><value>按需检查本机，查看报告与设置入口。</value></data>
+  <data name="Ui.T01" xml:space="preserve"><value>电池容量报告</value></data>
+  <data name="Ui.T01Hint" xml:space="preserve"><value>对比设计容量与满充容量，查看最近 12 个有数据的时段。缺失值用横线标注。</value></data>
+  <data name="T01.Search" xml:space="preserve"><value>电池健康 损耗 续航 容量变化 趋势 电源诊断 笔记本</value></data>
+  <data name="Ui.DxBattery" xml:space="preserve"><value>生成容量报告</value></data>
+  <data name="Ui.DxPower" xml:space="preserve"><value>电源和电池</value></data>
+  <data name="Ui.T02" xml:space="preserve"><value>睡眠与唤醒排查</value></data>
+  <data name="Ui.T02Hint" xml:space="preserve"><value>单独检查当前请求、上次唤醒源与计划计时器。记录仅供排查，工具不会禁用设备或覆盖请求。</value></data>
+  <data name="T02.Search" xml:space="preserve"><value>睡眠与唤醒排查 电源请求 阻止休眠 无法睡眠 自动唤醒 半夜开机 唤醒计时器 最近一次唤醒 电源诊断</value></data>
+  <data name="Ui.DxRequests" xml:space="preserve"><value>阻止睡眠的请求</value></data>
+  <data name="Ui.DxLastWake" xml:space="preserve"><value>上次唤醒</value></data>
+  <data name="Ui.DxTimers" xml:space="preserve"><value>唤醒计时器</value></data>
+  <data name="Ui.T05" xml:space="preserve"><value>Wi-Fi 断线报告</value></data>
+  <data name="Ui.T05Hint" xml:space="preserve"><value>按会话查看断线时间、原因和网卡。报告只在本机打开，共享前检查网络名、计算机名及设备标识。</value></data>
+  <data name="T05.Search" xml:space="preserve"><value>无线网络报告 断网 掉线 断开连接 断线时间 原因 网卡信息 会话 网络诊断 无线网</value></data>
+  <data name="Ui.DxWifi" xml:space="preserve"><value>生成报告（需管理员权限）</value></data>
+  <data name="Ui.DxOpen" xml:space="preserve"><value>打开本机报告</value></data>
+  <data name="Ui.T06" xml:space="preserve"><value>磁盘清理预览</value></data>
+  <data name="Ui.T06Hint" xml:space="preserve"><value>仅统计文件大小。请先备份下载的文件。删除以前的 Windows 安装可能失去回退能力，打开系统页后请重新核对勾选项。</value></data>
+  <data name="T06.Search" xml:space="preserve"><value>清理建议 临时文件 以前的 Windows 安装 旧系统文件 下载目录 存储感知 C盘 空间 回退</value></data>
+  <data name="Ui.DxStorage" xml:space="preserve"><value>扫描大小</value></data>
+  <data name="Ui.DxCleanup" xml:space="preserve"><value>清理建议</value></data>
+  <data name="Ui.DxStorageSense" xml:space="preserve"><value>存储感知</value></data>
+  <data name="Ui.Tools" xml:space="preserve"><value>常用系统工具</value></data>
+  <data name="Ui.ToolsHint" xml:space="preserve"><value>打开 Windows 自带的管理工具和设备信息页。</value></data>
+  <data name="Tools.Search" xml:space="preserve"><value>任务管理器 设备管理器 系统信息 关于电脑 常用系统工具</value></data>
+  <data name="Ui.DxTaskManager" xml:space="preserve"><value>任务管理器</value></data>
+  <data name="Ui.DxDeviceManager" xml:space="preserve"><value>设备管理器</value></data>
+  <data name="Ui.DxInfo" xml:space="preserve"><value>系统信息</value></data>
+  <data name="Ui.Compatibility" xml:space="preserve"><value>兼容性报告</value></data>
+  <data name="Ui.CompatibilityHint" xml:space="preserve"><value>只导出下方预览中的系统版本、硬件概况与检查状态。省略用户名、路径、设备标识、网络名和原始报告。</value></data>
+  <data name="Compatibility.Search" xml:space="preserve"><value>脱敏诊断 导出兼容性报告 分享 隐私 反馈 系统版本 系统架构</value></data>
+  <data name="Ui.DxPreview" xml:space="preserve"><value>预览脱敏内容</value></data>
+  <data name="Ui.DxExport" xml:space="preserve"><value>导出预览文本</value></data>
+  <data name="Ui.DxBusy" xml:space="preserve"><value>正在检查，请稍候…</value></data>
+  <data name="Diag.Battery" xml:space="preserve"><value>电池容量</value></data>
+  <data name="Diag.Requests" xml:space="preserve"><value>电源请求</value></data>
+  <data name="Diag.LastWake" xml:space="preserve"><value>上次唤醒</value></data>
+  <data name="Diag.Timers" xml:space="preserve"><value>唤醒计时器</value></data>
+  <data name="Diag.Wifi" xml:space="preserve"><value>无线报告</value></data>
+  <data name="Diag.Storage" xml:space="preserve"><value>磁盘预览</value></data>
+  <data name="Diag.Ready" xml:space="preserve"><value>检查完成</value></data>
+  <data name="Diag.Partial" xml:space="preserve"><value>部分数据</value></data>
+  <data name="Diag.NoData" xml:space="preserve"><value>无可用数据</value></data>
+  <data name="Diag.Denied" xml:space="preserve"><value>权限不足</value></data>
+  <data name="Diag.Unsupported" xml:space="preserve"><value>不适用</value></data>
+  <data name="Diag.Failed" xml:space="preserve"><value>检查失败，请检查系统组件与权限后重试。</value></data>
+  <data name="Diag.Cancelled" xml:space="preserve"><value>已取消</value></data>
+  <data name="Diag.NotRun" xml:space="preserve"><value>尚未检查</value></data>
+  <data name="Diag.NoBattery" xml:space="preserve"><value>未检测到系统电池。</value></data>
+  <data name="Diag.NoWifi" xml:space="preserve"><value>未检测到无线适配器，请检查网卡及驱动。</value></data>
+  <data name="Diag.Admin" xml:space="preserve"><value>点击下方按钮单独授权，在管理员窗口查看 {0}，按任意键关闭。</value></data>
+  <data name="Diag.Sessions" xml:space="preserve"><value>在本机报告的 Wireless Sessions 中查看会话时间线和断开原因。</value></data>
+  <data name="Diag.Pair" xml:space="preserve"><value>电池 {0}　设计容量 / 满充容量　{1}</value></data>
+  <data name="Diag.Trend" xml:space="preserve"><value>最近 {1} 个时段满充容量变化 {0} mWh。</value></data>
+  <data name="Diag.ShortHistory" xml:space="preserve"><value>有效历史不足两个时段，无法判断趋势。</value></data>
+  <data name="Diag.Logical" xml:space="preserve"><value>统计逻辑大小，实际可释放空间可能更少。跳过链接、脱机文件和非固定盘，达到扫描上限时仅显示部分数据。</value></data>
+  <data name="Diag.Temp" xml:space="preserve"><value>当前用户临时文件</value></data>
+  <data name="Diag.Downloads" xml:space="preserve"><value>下载文件夹</value></data>
+  <data name="Diag.Previous" xml:space="preserve"><value>以前的 Windows 安装</value></data>
+  <data name="Diag.Selected" xml:space="preserve"><value>已选 {0:N1} MiB，仅供估算。不会删除文件或同步勾选状态。</value></data>
+  <data name="Diag.Yes" xml:space="preserve"><value>是</value></data>
+  <data name="Diag.No" xml:space="preserve"><value>否</value></data>
+  <data name="Diag.Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Diag.Build" xml:space="preserve"><value>Windows 内部版本 {0}　·　{1}</value></data>
+  <data name="Diag.Hardware" xml:space="preserve"><value>电池 {0}　·　无线网卡 {1}　·　显示器 {2}</value></data>
+  <data name="Diag.Settings" xml:space="preserve"><value>可读取的自动设置 {0}/{1}　·　策略隐藏的引导页 {2}</value></data>
+  <data name="Diag.OpenFailed" xml:space="preserve"><value>无法打开，请核对系统版本和组织策略。可在系统设置中搜索对应名称。</value></data>
+  <data name="Diag.ReportMissing" xml:space="preserve"><value>报告已移动或发生变化，请重新生成。</value></data>
+  <data name="Diag.ExportFailed" xml:space="preserve"><value>未能保存，请检查目标路径和写入权限。</value></data>
+  <data name="Diag.Classic" xml:space="preserve"><value>经典</value></data>
+  <data name="Diag.Enhanced" xml:space="preserve"><value>增强</value></data>
+  <data name="Diag.Auto" xml:space="preserve"><value>自动</value></data>
+  <data name="Diag.Manual" xml:space="preserve"><value>手动</value></data>
+  <data name="search.index.Title" xml:space="preserve"><value>搜索索引范围</value></data>
+  <data name="search.index.Hint" xml:space="preserve"><value>选择经典或增强模式，按需排除缓存和编译目录。</value></data>
+  <data name="search.index.Keywords" xml:space="preserve"><value>T03 搜索索引范围 搜索模式 索引选项 搜索 Windows 搜索不到文件 编译输出 排除文件夹</value></data>
+  <data name="search.index.Steps" xml:space="preserve"><value>隐私和安全性 → 搜索（搜索 Windows）→ 查找我的文件。经典模式侧重常用目录，可自定义位置。增强模式搜索范围更广。按需排除缓存或编译输出，保留 Windows Search 服务。索引更新后搜索常用文档名确认。</value></data>
+  <data name="updates.bandwidth.Title" xml:space="preserve"><value>传递优化下载限速</value></data>
+  <data name="updates.bandwidth.Hint" xml:space="preserve"><value>限制后台更新占用的带宽，手动下载可能不受限制。</value></data>
+  <data name="updates.bandwidth.Keywords" xml:space="preserve"><value>T04  下载限速 传递优化限速 网速 限制下载 上传速度 前台 后台 流量</value></data>
+  <data name="updates.bandwidth.Steps" xml:space="preserve"><value>Windows 更新 → 高级选项 → 传递优化 → 高级选项或下载选项。按连接情况设置绝对带宽或百分比。限速仅适用于传递优化自动下载。手动发起的更新和商店下载不受此限制。选项不可用时请核对版本与组织策略。</value></data>
+  <data name="updates.activeHours.Title" xml:space="preserve"><value>Windows 更新使用时段</value></data>
+  <data name="updates.activeHours.Hint" xml:space="preserve"><value>按日常使用时间减少更新自动重启的打扰。</value></data>
+  <data name="updates.activeHours.Keywords" xml:space="preserve"><value>T04 更新带宽与使用时段 活动时间 工作时间 自动重启 使用时段</value></data>
+  <data name="updates.activeHours.Steps" xml:space="preserve"><value>Windows 更新 → 高级选项 → 使用时段。可选择自动调整或手动设置起止时间。此项帮助安排重启，仍需关注重启截止时间和组织策略。</value></data>
+  <data name="network.metered.Title" xml:space="preserve"><value>按流量计费连接</value></data>
+  <data name="network.metered.Hint" xml:space="preserve"><value>为当前网络单独设置，注意可能影响更新和应用同步。</value></data>
+  <data name="network.metered.Keywords" xml:space="preserve"><value>T04  计量连接 流量限制 热点 同步受限 无线网络 以太网</value></data>
+  <data name="network.metered.Steps" xml:space="preserve"><value>网络和 Internet → 当前 Wi-Fi 或以太网 → 属性 → 按流量计费的连接。按网络单独核对。开启后部分更新、商店下载和云文件同步可能延迟。恢复正常连接后检查应用同步。</value></data>
+  <data name="Ui.DxDate" xml:space="preserve"><value>时段起始</value></data>
+  <data name="Ui.DxFull" xml:space="preserve"><value>满充容量 (mWh)</value></data>
+  <data name="Ui.DxDesign" xml:space="preserve"><value>设计容量 (mWh)</value></data>
+  <data name="Ui.AdminRequests" xml:space="preserve"><value>管理员窗口查看电源请求</value></data>
+  <data name="Ui.AdminTimers" xml:space="preserve"><value>管理员窗口查看计时器</value></data>
+  <data name="Ui.A05" xml:space="preserve"><value>旧版 DirectX 组件</value></data>
+  <data name="Ui.A05Hint" xml:space="preserve"><value>老游戏启动时报错时，按缺失文件核对依赖。旧版运行库只补充并行组件，不会升级或降级 Windows 自带的 DirectX。</value></data>
+  <data name="A05.Search" xml:space="preserve"><value>旧版 DirectX 组件指引 旧游戏兼容 老游戏缺少组件 游戏报错 运行库 缺少 DLL 手柄 音频 游戏启动 依赖</value></data>
+  <data name="Ui.DxDependency" xml:space="preserve"><value>游戏提示缺少哪个组件？</value></data>
+  <data name="Ui.DxUnknown" xml:space="preserve"><value>不确定或其他报错</value></data>
+  <data name="Ui.DxModern" xml:space="preserve"><value>DirectX 12、显卡功能级别或驱动问题</value></data>
+  <data name="DirectX.Unknown" xml:space="preserve"><value>先记录完整报错和文件名，核对游戏发行方的系统要求。可以先验证游戏文件或使用游戏自带的修复程序。请勿从第三方网站单独下载 DLL。</value></data>
+  <data name="DirectX.D3DX" xml:space="preserve"><value>D3DX 是旧版图形辅助库。若报错中包含 d3dx9_43.dll、d3dx10_43.dll 或 d3dx11_43.dll，请先验证游戏文件，再核对旧版组件。</value></data>
+  <data name="DirectX.Input" xml:space="preserve"><value>xinput1_3.dll 属于旧版手柄输入组件。先核对报错中的版本号，其他 XInput 版本可能需要不同的处理方式。</value></data>
+  <data name="DirectX.Audio" xml:space="preserve"><value>xaudio2_7.dll 属于旧版音频组件。请先确认游戏需要 XAudio 2.7，再检查发行方提供的运行库。</value></data>
+  <data name="DirectX.Modern" xml:space="preserve"><value>旧组件无法提升显卡功能级别或解决 DirectX 12 支持问题。请运行 dxdiag 核对显卡、驱动及功能级别，并对照游戏要求。</value></data>
+  <data name="Ui.DxCompatibility" xml:space="preserve"><value>微软下载页列出的是旧版系统，未列出 Windows 11。优先使用游戏随附的安装程序，确认发行方支持你的系统后再继续。</value></data>
+  <data name="Ui.DxConfirm" xml:space="preserve"><value>我已核对游戏依赖和系统兼容性</value></data>
+  <data name="Ui.DxOfficial" xml:space="preserve"><value>打开微软下载页 ↗</value></data>
+  <data name="display.hdrCalibration.Title" xml:space="preserve"><value>HDR 显示器校准</value></data>
+  <data name="display.hdrCalibration.Hint" xml:space="preserve"><value>逐屏检查 HDR 支持和开启状态，再校准亮度与色彩。</value></data>
+  <data name="display.hdrCalibration.Keywords" xml:space="preserve"><value>G04 HDR 校准 HDR校准 屏幕校色 色彩管理 屏幕发灰 颜色配置 亮度 色彩饱和度 多显示器 高动态范围</value></data>
+  <data name="display.hdrCalibration.Steps" xml:space="preserve"><value>系统 → 屏幕 → HDR。用「标识」核对所选显示器和型号。请分别校准每台屏幕，保留其他屏幕的颜色配置。</value></data>
+  <data name="Ui.HdrDisplay" xml:space="preserve"><value>选择显示器</value></data>
+  <data name="Ui.HdrScan" xml:space="preserve"><value>重新检测</value></data>
+  <data name="Ui.HdrCheck" xml:space="preserve"><value>已在 Windows 中确认此屏幕支持 HDR 游戏和应用，且 HDR 已开启</value></data>
+  <data name="Ui.HdrSteps" xml:space="preserve"><value>在微软商店安装或打开校准应用，将它移至目标屏幕并全屏运行。按图样调整明暗和饱和度，以屏幕名称保存新配置。</value></data>
+  <data name="Ui.HdrCalibration" xml:space="preserve"><value>Windows HDR Calibration · Microsoft Store ↗</value></data>
+  <data name="Hdr.Display" xml:space="preserve"><value>显示器 {0}</value></data>
+  <data name="Hdr.Unsupported" xml:space="preserve"><value>当前连接未报告 HDR 支持。可跳过，或检查显示器、接口和驱动。仅支持 HDR 视频的屏幕请使用系统的视频校准选项。</value></data>
+  <data name="Hdr.Off" xml:space="preserve"><value>支持 HDR，当前未启用。请在目标屏幕上开启「使用 HDR」，再点击「重新检测」。</value></data>
+  <data name="Hdr.Active" xml:space="preserve"><value>此屏幕的 HDR 已开启，可以开始校准。</value></data>
+  <data name="Hdr.Limited" xml:space="preserve"><value>当前高级颜色功能受系统策略限制。可跳过或联系管理员。</value></data>
+  <data name="Hdr.Verify" xml:space="preserve"><value>当前接口无法确认 HDR。请先在 Windows 中核对该显示器的 HDR 功能和开关。</value></data>
+  <data name="Hdr.Changed" xml:space="preserve"><value>显示器或 HDR 状态已变化，请重新核对。</value></data>
+  <data name="Hdr.Empty" xml:space="preserve"><value>未检测到活动屏幕。可跳过或接入显示器后重新检测。</value></data>
+  <data name="Hdr.Failed" xml:space="preserve"><value>无法读取显示配置。请在本机桌面重试，或打开系统设置手动检查。</value></data>
+  <data name="Hdr.OpenFailed" xml:space="preserve"><value>无法打开商店页面。请在 Microsoft Store 搜索 Windows HDR Calibration。</value></data>
+  <data name="Ui.SkipTool" xml:space="preserve"><value>跳过并移出清单</value></data>
+  <data name="desktop.workspaces.Title" xml:space="preserve"><value>PowerToys 工作区</value></data>
+  <data name="desktop.workspaces.Hint" xml:space="preserve"><value>检查 Workspaces 组件，一次启动常用应用并还原窗口布局。</value></data>
+  <data name="desktop.workspaces.Keywords" xml:space="preserve"><value>G05 工作区 办公桌面 开发环境 应用组合 窗口布局 恢复布局 多屏 一键启动 快捷方式 微软工具</value></data>
+  <data name="desktop.workspaces.Steps" xml:space="preserve"><value>应用组合与窗口布局保存在 PowerToys 中，设置清单仅保留检查提醒。</value></data>
+  <data name="Ui.WorkspaceGuide" xml:space="preserve"><value>微软指南</value></data>
+  <data name="Ui.WorkspaceAdd" xml:space="preserve"><value>加入软件组合草稿</value></data>
+  <data name="Ui.WorkspaceCheck" xml:space="preserve"><value>重新检查</value></data>
+  <data name="Ui.WorkspaceSteps" xml:space="preserve"><value>在 PowerToys 设置 → 工作区中启动编辑器，选择「创建工作区」。打开办公或开发应用并放好窗口，然后捕获桌面、命名并保存。通过编辑器的「启动」或创建的桌面快捷方式验证布局。</value></data>
+  <data name="Workspace.Missing" xml:space="preserve"><value>常见安装位置未找到 PowerToys。可跳过，或将 Microsoft.PowerToys 加入软件组合草稿。安装后请启动 PowerToys 并重新检查。</value></data>
+  <data name="Workspace.Incomplete" xml:space="preserve"><value>已找到 PowerToys，但未找到完整的工作区组件。请检查版本或更新 PowerToys，然后重试。</value></data>
+  <data name="Workspace.Disabled" xml:space="preserve"><value>已安装工作区组件，当前未启用。请在 PowerToys 设置中开启 Workspaces，或跳过此项。</value></data>
+  <data name="Workspace.Enabled" xml:space="preserve"><value>已检测到工作区组件和启用配置。请确保 PowerToys 正在运行。</value></data>
+  <data name="Workspace.Unconfirmed" xml:space="preserve"><value>已找到工作区组件，无法确认是否启用。请启动 PowerToys 并检查 Workspaces 开关。</value></data>
+  <data name="Workspace.Blocked" xml:space="preserve"><value>组织策略已禁用工作区，请跳过此项或联系管理员。</value></data>
+  <data name="Workspace.Unknown" xml:space="preserve"><value>未能检查 PowerToys 安装状态。请在开始菜单中查找 PowerToys 并手动核对。</value></data>
+  <data name="Workspace.Busy" xml:space="preserve"><value>装机助手正在执行任务，请等待任务结束后再添加。</value></data>
+  <data name="Lists.PowerToys" xml:space="preserve"><value>Microsoft.PowerToys 已加入草稿。请核对勾选项并保存到所选组合，安装前仍需预览和确认。</value></data>
+  <data name="Ui.Release" xml:space="preserve"><value>版本与兼容性</value></data>
+  <data name="Ui.ReleaseHint" xml:space="preserve"><value>稳定版面向 Windows 11 x64。应用与系统架构分别列出，方便核对兼容性。</value></data>
+  <data name="Release.Search" xml:space="preserve"><value>版本号 稳定版 关于本应用 系统版本 支持范围 兼容性矩阵 架构 处理器 构建号 代码签名 驱动验证 便携包</value></data>
+  <data name="Release.Build" xml:space="preserve"><value>Win11 Setup Kit  v{0}    ·    Windows 构建 {1}    ·    系统 {2}    ·    应用 {3}</value></data>
+  <data name="Release.Target" xml:space="preserve"><value>符合目标系统和架构要求。具体功能还取决于设备、权限和组织策略。</value></data>
+  <data name="Release.Arm" xml:space="preserve"><value>ARM64 尚未通过实机验收。请勿用此版本验证驱动安装。</value></data>
+  <data name="Release.Outside" xml:space="preserve"><value>此环境不在稳定版支持范围内。建议改用 Windows 11 x64。</value></data>
+  <data name="Release.Unknown" xml:space="preserve"><value>无法确认系统类型。请在「设置 → 系统 → 系统信息」核对 Windows 版本和架构。</value></data>
+  <data name="Ui.ReleaseHelp" xml:space="preserve"><value>普通模式仅检查驱动包。反馈问题时，可在「兼容性报告」中预览并导出脱敏信息。</value></data>
+  <data name="Ui.CheckZip" xml:space="preserve"><value>校验便携包</value></data>
+  <data name="Ui.CheckZipHint" xml:space="preserve"><value>将 ZIP 和同名的 .zip.sha256 文件放在一起，选择 ZIP 在本机比对 SHA-256。不会解压或运行包内程序。</value></data>
+  <data name="CheckZip.Search" xml:space="preserve"><value>发布校验 发布包 校验和 哈希值 散列值 校验码 完整性 校验文件 校验压缩包 下载验证 离线</value></data>
+  <data name="Ui.ChooseZip" xml:space="preserve"><value>选择 ZIP 并校验</value></data>
+  <data name="Ui.ChecksumNote" xml:space="preserve"><value>哈希一致只说明文件与校验值相符。请从可信来源获取校验值，另行核实发布者身份。</value></data>
+  <data name="Package.Match" xml:space="preserve"><value>校验通过，SHA-256 一致。</value></data>
+  <data name="Package.Mismatch" xml:space="preserve"><value>校验失败，SHA-256 不一致。请勿运行，重新获取发布包和校验文件。</value></data>
+  <data name="Package.MissingChecksum" xml:space="preserve"><value>未找到对应的 .zip.sha256 文件。请将两个文件放在同一目录。</value></data>
+  <data name="Package.InvalidChecksum" xml:space="preserve"><value>校验文件格式无效。应只有一行，包含 64 位十六进制值、两个空格和 ZIP 文件名。</value></data>
+  <data name="Package.WrongName" xml:space="preserve"><value>请使用校验文件中指定的原始 ZIP 文件名。</value></data>
+  <data name="Package.Unreadable" xml:space="preserve"><value>无法读取发布包或校验文件，请检查访问权限及文件是否被占用。</value></data>
+  <data name="Package.Cancelled" xml:space="preserve"><value>已取消校验。</value></data>
+</root>
